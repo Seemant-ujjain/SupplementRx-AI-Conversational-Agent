@@ -1,0 +1,341 @@
+{
+  "status": "passed",
+  "graph": "data/graph/full-graph-concepts-v1-08c99550a0fa0f86aca9",
+  "mode": "read_only",
+  "cases": [
+    {
+      "case": "DSLD ingredients",
+      "status": "passed",
+      "expected_rows": 26,
+      "returned_rows": 26,
+      "query": "MATCH (a:ProductLabel {id: $node_id})-[r:DECLARES_OCCURRENCE]->(b:IngredientOccurrence) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "snapshot:0004ed96288ba7d1e6f66f81afbb6b42cb79e448f9afb2f0707cb77ba9fa722c"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "occurrence:96953d920dbb5743744c8cd297e825b8a50cfd37ea48ddd8182debc65d39e915",
+          "confidence": "",
+          "evidence_ids": [
+            "evidence:77a21a859312d2913536012eb89af211392b94dedb137fedd2f99c85e2d9d4bd"
+          ],
+          "name": "Probiotic Blend",
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        },
+        {
+          "id": "occurrence:e38a998cd023b1ee0c08e48a1084135d7790b85de9694e198975a9f5a2205fcf",
+          "confidence": "",
+          "evidence_ids": [
+            "evidence:5642e3b6653cd977e2a3ef93e6404e71c4a64e95bf21283543edd0e0019fabcc"
+          ],
+          "name": "Alpha-Galactosidase",
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        }
+      ]
+    },
+    {
+      "case": "DSLD servings",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:ProductLabel {id: $node_id})-[r:DECLARES_SERVING]->(b:Serving) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "snapshot:0004ed96288ba7d1e6f66f81afbb6b42cb79e448f9afb2f0707cb77ba9fa722c"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "serving:723b3055cffe5b75816f2134c9986b32274fc6b49e6fcbe3c05e95ab14c7ced3",
+          "confidence": "",
+          "evidence_ids": [
+            "evidence:86214559023fc0cbd7ff5b6d018b85c99b33e07fcf424571dc1285950d48cdea"
+          ],
+          "name": null,
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        }
+      ]
+    },
+    {
+      "case": "DSLD label statements",
+      "status": "passed",
+      "expected_rows": 48,
+      "returned_rows": 48,
+      "query": "MATCH (a:ProductLabel {id: $node_id})-[r:HAS_ASSERTION]->(b:LabelAssertion) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "snapshot:0004ed96288ba7d1e6f66f81afbb6b42cb79e448f9afb2f0707cb77ba9fa722c"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "assertion:fd1477b4c1f1b9c6baf87918fcc44a1737aef087bfdf608a9f3767c454bac58d",
+          "confidence": "",
+          "evidence_ids": [
+            "evidence:9d33c7caf89e2a3b7768957924d3265d3cbdedb9c0d364ecd5d754035ba629e4"
+          ],
+          "name": null,
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        },
+        {
+          "id": "assertion:f890d1be42c49f48bce370a7b40e0339a8065b13b3be4131012b208abde364bb",
+          "confidence": "",
+          "evidence_ids": [
+            "evidence:326faaf0e43121d055463698d63be65255c8094ef369427e716a877e3c465165"
+          ],
+          "name": null,
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        }
+      ]
+    },
+    {
+      "case": "NatMed claims",
+      "status": "passed",
+      "expected_rows": 76,
+      "returned_rows": 76,
+      "query": "MATCH (a:Monograph {id: $node_id})-[r:HAS_PENDING_CLAIM]->(b:ClinicalClaim) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "natmed:1dcdcb859542de37540c85e3"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "claim:557d2923c7ff80ad68517ad3283df012d5debb826c126b2a5715020b27a0dea3",
+          "confidence": "",
+          "evidence_ids": [
+            "graph_evidence:cb688f21d9612c7395b9f5ad3886b2e498a9c1aab1dcbe25e2981cf0a3464db4"
+          ],
+          "name": null,
+          "review_state": "pending",
+          "clinical_approval": false,
+          "text_preview": "BIPOLAR DISORDER\nTheoretically, taking creatine might increase the chance of mania. Monitor for worsening symptoms of mania in patients with bipolar disorder taking creatine products. Two cases of hypomania or mania have been reported in bipolar pati"
+        },
+        {
+          "id": "claim:fd41d5f4443ece71dc2da65be08d5bbc6641258b537be18ff20fed652f39db58",
+          "confidence": "",
+          "evidence_ids": [
+            "graph_evidence:34c69bba2f1602c43e85714f4244d21ea0c79ffb4a298b3f0ca437b17ba996f6"
+          ],
+          "name": null,
+          "review_state": "pending",
+          "clinical_approval": false,
+          "text_preview": "Multiple sclerosis (MS).\nIt is unclear if oral creatine is beneficial in patients with MS.\nA very small clinical study shows that taking creatine 20 grams orally daily for 5 days does not improve exercise capacity in people with relapsing-remitting m"
+        }
+      ]
+    },
+    {
+      "case": "NatMed supporting excerpts",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:ClinicalClaim {id: $node_id})-[r:SUPPORTED_BY_EXCERPT]->(b:SourceExcerpt) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "claim:0008546782b7d059155b42c7a15629bafa6b5311d09a56ad8336ead82c210447"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "source_excerpt:24ec6ec0ddbe8f012f8a3845bac4aba673575d8a97532c292c0c56f306bd3555",
+          "confidence": "",
+          "evidence_ids": [
+            "graph_evidence:858f1f6b8b80b77a8d89b8e69e57f3c68d332c1a3396b47f2966cfbc9da81e66"
+          ],
+          "name": null,
+          "review_state": "pending",
+          "clinical_approval": false,
+          "text_preview": ""
+        }
+      ]
+    },
+    {
+      "case": "NatMed passages",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:SourcePassage {id: $node_id})-[r:PASSAGE_OF]->(b:Monograph) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "natmed:0d296c0daa1cccb456da568c:s0:w0"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "natmed:0d296c0daa1cccb456da568c",
+          "confidence": "",
+          "evidence_ids": [
+            "graph_evidence:23631dfc2cb7aad564b1b4365ce26b8d12fda3000d43e05535f466bf70b9ebe8"
+          ],
+          "name": "Ashwagandha",
+          "review_state": null,
+          "clinical_approval": false,
+          "text_preview": "Ashwagandha\nSCIENTIFIC NAME\nWithania somnifera (synonym: Physalis somnifera)\nFAMILY\nSolanaceae\nOTHER COMMON NAMES\nAjagandha, Amangura, Amukkirag, Asan, Asana, Asgand, Asgandh, Asgandha, Ashagandha, Ashvagandha, Ashwaganda, Ashwanga, Asoda, Asundha, A"
+        }
+      ]
+    },
+    {
+      "case": "RxNorm mappings",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:IngredientOccurrence {id: $node_id})-[r:DENOTES_CONCEPT]->(b:TerminologyConcept) WHERE b.source_source = $source RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "occurrence:016e3b539ae46c6ce060e745c3e2c081b24dc924a7d39ecd57f5c581ea2361ff",
+        "source": "rxnorm"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "prepared_record:c798837f25bb80da201ef41c3c3c0deb78087f0be78185f20a665d8408a1b1ae",
+          "confidence": "High",
+          "evidence_ids": [
+            "graph_evidence:35758d73246e0df6885fe873f3ae9965f604b71d996c2556eac828b654f5c8a4"
+          ],
+          "name": "creatine",
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        }
+      ]
+    },
+    {
+      "case": "MeSH mappings",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:IngredientOccurrence {id: $node_id})-[r:DENOTES_CONCEPT]->(b:TerminologyConcept) WHERE b.source_source = $source RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "occurrence:016e3b539ae46c6ce060e745c3e2c081b24dc924a7d39ecd57f5c581ea2361ff",
+        "source": "mesh"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "prepared_record:d9b2d5dbd003deaeaf12dae3a035621351f10d2addf5df0dacbed017f33cb015",
+          "confidence": "High",
+          "evidence_ids": [
+            "graph_evidence:9af270f5bd2775f7b86d6facc92f0fbbf7c6bb29cca0ed39cc2553c98e011b9f"
+          ],
+          "name": null,
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        }
+      ]
+    },
+    {
+      "case": "PubChem exact material mappings",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:IngredientOccurrence {id: $node_id})-[r:EXACT_MATERIAL_MATCH]->(b:ChemicalCompound) WHERE b.source_source = $source RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "occurrence:2418798b14ad51ed0ed10f5eb96e7de4fa955e2cda8a99ef45018a06eef2bc3e",
+        "source": "pubchem"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "prepared_record:c0cb763817d9e408565bc9f9ed18062daae92145b6c65c5beda6aa9afdd69938",
+          "confidence": "High",
+          "evidence_ids": [
+            "graph_evidence:29c40dc17756bde5b6050b3fb036147f7006a2ca40bedf31fe2a469be08b958e"
+          ],
+          "name": "Creatine Monohydrate",
+          "review_state": null,
+          "clinical_approval": null,
+          "text_preview": ""
+        }
+      ]
+    },
+    {
+      "case": "Reddit passage source",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:SourcePassage {id: $node_id})-[r:PASSAGE_OF]->(b:RedditComment) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "reddit:t1_19rg1ztatzi8z:s0:w0"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "reddit:t1_19rg1ztatzi8z",
+          "confidence": "",
+          "evidence_ids": [
+            "graph_evidence:84a744fdc226bfa42d9bd3c9d590d1a8e2fd87ae81ab19d6592dc6be328ad631"
+          ],
+          "name": "",
+          "review_state": null,
+          "clinical_approval": false,
+          "text_preview": "I vaporise CBN hash and it\u2019s wonderful"
+        }
+      ]
+    },
+    {
+      "case": "Reddit replies",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:RedditComment {id: $node_id})-[r:REPLY_TO]->(b) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "reddit:t1_19rg1ztatzi8z"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "reddit:t3_1xbme8k",
+          "confidence": "",
+          "evidence_ids": [
+            "graph_evidence:b3b3e60a1ef98a1b7d9229a0c300d66ecb0cf976db572c259e792f5ba896e84c"
+          ],
+          "name": "Legal-High Supplements",
+          "review_state": null,
+          "clinical_approval": false,
+          "text_preview": "Legal-High Supplements\n\nGood day, y'all,\n\n\nConsidering how harmful across the board alcohol is, and how legally dubious is THC, what are some of the supplements that people take, that is safe and has positive effects on the mood.\n\n\nI enjoy a glass of"
+        }
+      ]
+    },
+    {
+      "case": "Reddit thread context",
+      "status": "passed",
+      "expected_rows": 1,
+      "returned_rows": 1,
+      "query": "MATCH (a:RedditComment {id: $node_id})-[r:IN_THREAD]->(b:RedditPost) RETURN a.id AS start_id, r.id AS edge_id, b.id AS end_id, r.confidence AS confidence, r.evidence_ids AS evidence_ids, b.properties_json AS target_json ORDER BY edge_id",
+      "parameters": {
+        "node_id": "reddit:t1_19rg1ztatzi8z"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "id": "reddit:t3_1xbme8k",
+          "confidence": "",
+          "evidence_ids": [
+            "graph_evidence:72eff2e9d66a001853680a8498a1f87479fad487af561707c0369a3765943b41"
+          ],
+          "name": "Legal-High Supplements",
+          "review_state": null,
+          "clinical_approval": false,
+          "text_preview": "Legal-High Supplements\n\nGood day, y'all,\n\n\nConsidering how harmful across the board alcohol is, and how legally dubious is THC, what are some of the supplements that people take, that is safe and has positive effects on the mood.\n\n\nI enjoy a glass of"
+        }
+      ]
+    },
+    {
+      "case": "Missing ID returns no rows",
+      "status": "passed",
+      "query": "MATCH (n:SupplementRxEntity {id: $node_id}) RETURN n.id AS id",
+      "parameters": {
+        "node_id": "__supplementrx_deliberately_missing_query_test__"
+      },
+      "returned_rows": 0
+    }
+  ],
+  "scope": "Representative graph queries compared with frozen edges, endpoints, source JSON, evidence IDs and confidence. Not MedCPT integration, retrieval evaluation or clinical approval."
+}
