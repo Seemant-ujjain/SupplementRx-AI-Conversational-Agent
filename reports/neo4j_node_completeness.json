@@ -1,0 +1,29 @@
+{
+  "mode": "read_only_remote_audit",
+  "counts": {
+    "total_nodes": 35998,
+    "nodes_with_top_level_empty_or_null_source_field": 26940,
+    "nodes_with_top_level_null_source_field": 16500
+  },
+  "node_types": {
+    "ChemicalCompound": 239,
+    "ClinicalClaim": 1269,
+    "ExternalRecordReference": 1277,
+    "IngredientOccurrence": 5438,
+    "LabelAssertion": 11954,
+    "Monograph": 10,
+    "MonographSubject": 10,
+    "ProductLabel": 400,
+    "RedditComment": 4593,
+    "RedditPost": 287,
+    "ReferenceDocument": 10,
+    "Serving": 400,
+    "SourceExcerpt": 1204,
+    "SourcePassage": 6250,
+    "SupplementTopic": 10,
+    "TerminologyConcept": 2647
+  },
+  "issue_count": 0,
+  "issues": [],
+  "definition": "Empty source properties means missing/invalid JSON, an empty object, or all recursively empty values. False and zero are nonempty. Individual unknown fields are counted separately; this is not clinical completeness."
+}

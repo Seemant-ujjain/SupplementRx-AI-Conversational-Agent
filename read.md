@@ -2,7 +2,15 @@
 
 The POC graph is constructed for the ten supplement categories: Magnesium, Vitamin D, Ashwagandha, Melatonin, Omega-3, Vitamin B12, Iron, Turmeric, Probiotics and Creatine. It combines DSLD, PubChem, RxNorm, MeSH, NatMed and Reddit.
 
-**Latest graph: [full-graph-concepts-v1-08c99550a0fa0f86aca9](data/graph/full-graph-concepts-v1-08c99550a0fa0f86aca9/).** It contains **35,998 nodes, 74,122 relationships, 16 node types and 33 relationship types**. It has not yet been imported into Neo4j; [keyword and semantic search](#search-the-evidence) is available locally; the conversational answering system remains future work.
+**Latest graph: [full-graph-concepts-v1-08c99550a0fa0f86aca9](data/graph/full-graph-concepts-v1-08c99550a0fa0f86aca9/).** It contains **35,998 nodes, 74,122 relationships, 16 node types and 33 relationship types**. It is imported and validated in Neo4j AuraDB; [keyword and semantic search](#search-the-evidence) is available locally. Connecting search to Neo4j context and conversational answering remains future work.
+
+## Neo4j connection and import — completed
+
+- **Imported and validated (December 8, 2026):** all 35,998 nodes and 74,122 relationships match the frozen export's IDs, types, endpoints and imported properties. [Import report](reports/neo4j_import_result.json).
+- **Nonempty nodes:** all nodes have IDs, types, evidence IDs and nonempty source properties. Individual unknown fields remain preserved; 26,940 nodes have at least one empty/null top-level source field. [Completeness report](reports/neo4j_node_completeness.json).
+- **Query tests:** 13 read-only cases passed across DSLD, NatMed, PubChem/RxNorm/MeSH, Reddit and missing-ID handling. These are graph-query checks, not clinical approval or end-to-end search evaluation. [Results](reports/neo4j_query_tests.json) · [Aura examples](reports/neo4j_query_examples.cypher).
+- **Team access:** follow the [connection guide](docs/neo4j_setup.md); existing database users do not need to reimport. Credentials belong in a local, Git-ignored `.env`.
+- **Still separate:** embeddings/FAISS/BM25 and evidence-pointer files remain local. Raw data, frozen KG and pending review states are unchanged. The backend team will connect search-result graph IDs to Neo4j and integrate the LLM.
 
 ## Search the evidence
 
@@ -100,7 +108,7 @@ The graph's `input_manifest.json` records historical build lineage. Some build-t
 
 - Node columns: `id`, `type`, `properties_json`, `evidence_ids`.
 - Relationships also contain `start_id`, `end_id`, `mapping_id` and `confidence`.
-- Parse `properties_json` and `evidence_ids` as JSON. Nested objects are not automatically native Neo4j properties; define the import representation before loading.
+- In CSV files, parse `properties_json` and `evidence_ids` as JSON. In Neo4j, `properties_json` remains lossless JSON text, `evidence_ids` is a native list, and eligible simple source fields are exposed with `source_` prefixes. See the [import representation](docs/neo4j_setup.md#storage-and-semantics).
 - Example: an Ashwagandha root-extract occurrence can `DENOTES_CONCEPT` the RxNorm root-extract concept (1309279). The occurrence retains KSM-66/withanolide details; the link does not assert exact material or branded-product equivalence.
 - The graph preserves all 400 DSLD labels and 6,462 captured statements, including marketing/disclaimers, as attributed source text.
 
@@ -142,7 +150,7 @@ The graph's `input_manifest.json` records historical build lineage. Some build-t
 
 - The `preprocessing-kg-schema` branch retains construction notebooks, scripts, historical snapshots, audits and retrieval experiments. This handoff does not merge that branch wholesale.
 - Earlier Python retrieval evaluations used a previous graph and supplied categories/IDs, not general LLM answering; they do not establish this graph's clinical accuracy or end-to-end performance.
-- Next: reuse the current KG to build keyword and semantic indexes after the small indexing-preparation step below; compare BM25, MedCPT + FAISS and fusion/reranking; import Neo4j and add bounded graph retrieval; integrate the open-source LLM with citations, evidence checks and abstention.
+- Completed separately: local BM25/MedCPT/FAISS/reranking implementation and validated Neo4j import. Next for the backend team: resolve search compatibility/duplicate-collapsing issues, connect search IDs to bounded graph queries, evaluate retrieval, and integrate the open-source LLM with citations and abstention. No embedding regeneration is required solely because the KG is now in Neo4j.
 - Louvain is a separate broad-query experiment. Question-aware R-GCN ranking is an optional extension requiring checked training preferences and comparison against text/evidence baselines.
 - Further mappings can be addressed when evaluation identifies consequential gaps; no complete manual resolution of the pending pool is required before the POC.
 
