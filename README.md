@@ -4,6 +4,8 @@ The POC graph is constructed for the ten supplement categories: Magnesium, Vitam
 
 **Latest graph: [full-graph-concepts-v1-08c99550a0fa0f86aca9](backend/data/graph/full-graph-concepts-v1-08c99550a0fa0f86aca9/).** It contains **35,998 nodes, 74,122 relationships, 16 node types and 33 relationship types**. The local chat app uses [keyword and semantic evidence search](#search-the-evidence), read-only Neo4j Aura queries, and ASU Research Computing's OpenAI-compatible chat endpoint.
 
+Onkar pushed the local API, the photographic welcome screen, and the merge onto `main`.
+
 ## Run the chat app locally
 
 `backend/` contains the FastAPI routes, chat logic, model client, and `graph/` integration. `frontend/` contains the React app and Vite proxy. The backend also owns `scripts/` (search and graph tooling), `data/` (local evidence and graph artifacts), and its tests, notebooks, and documentation. Aura hosts the live graph. The search indexes and frozen source package are stored locally under `backend/data/`.
