@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SupplementRx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,640&family=Outfit:wght@340;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #17211c;
+      --muted: #5d675f;
+      --paper: #f6f1e8;
+      --card: rgba(255, 252, 247, 0.86);
+      --line: rgba(28, 40, 32, 0.12);
+      --green: #14382c;
+      --gold: #c4a574;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Outfit, "Avenir Next", sans-serif;
+      line-height: 1.5;
+    }
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      color: #f7f3ec;
+    }
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.08);
+      animation: drift 18s ease-in-out infinite alternate;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(16, 24, 18, 0.15) 0%, rgba(16, 24, 18, 0.28) 40%, rgba(16, 24, 18, 0.78) 100%);
+    }
+    .hero-inner, .page { position: relative; z-index: 1; width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .hero-inner { padding: 28px 0 54px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; animation: rise 0.8s ease both; }
+    .word { font-family: Fraunces, Palatino, serif; font-size: 22px; letter-spacing: -0.03em; }
+    .pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 250, 242, 0.16);
+      border: 1px solid rgba(255, 250, 242, 0.28);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+    h1 {
+      max-width: 12ch;
+      margin: 18vh 0 12px;
+      font-family: Fraunces, Palatino, serif;
+      font-weight: 500;
+      font-size: clamp(52px, 8vw, 92px);
+      line-height: 0.92;
+      letter-spacing: -0.045em;
+    }
+    h1 span { display: block; animation: rise 0.9s ease both; }
+    h1 span:nth-child(2) { animation-delay: 0.12s; }
+    h1 span:nth-child(3) { animation-delay: 0.24s; font-style: italic; color: #f0d7ae; }
+    .lede { max-width: 46ch; margin: 0 0 22px; color: rgba(247, 243, 236, 0.86); animation: rise 1s 0.3s ease both; }
+    form {
+      display: grid;
+      gap: 14px;
+      padding: 14px;
+      border-radius: 24px;
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.4);
+      box-shadow: 0 24px 60px rgba(16, 24, 18, 0.18);
+      color: var(--ink);
+      animation: rise 1s 0.4s ease both;
+      backdrop-filter: blur(16px);
+    }
+    .search-row { display: flex; gap: 10px; }
+    input[type="search"] {
+      flex: 1;
+      border: 0;
+      background: transparent;
+      font: inherit;
+      font-size: 18px;
+      padding: 12px 8px;
+      color: var(--ink);
+    }
+    input[type="search"]:focus { outline: none; }
+    button[type="submit"] {
+      border: 0;
+      border-radius: 16px;
+      background: var(--green);
+      color: #f6f1e7;
+      padding: 0 22px;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+    button[type="submit"]:hover { transform: translateY(-2px); background: #0e2b22; }
+    button[type="submit"]:disabled { opacity: 0.65; transform: none; }
+    .options { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center; color: var(--muted); font-size: 14px; }
+    .options label { display: flex; gap: 6px; align-items: center; }
+    select { font: inherit; border: 1px solid var(--line); border-radius: 8px; background: white; padding: 4px 8px; }
+    .page { padding: 42px 0 80px; }
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .section-title h2 { margin: 0; font-family: Fraunces, Palatino, serif; font-size: 32px; font-weight: 500; letter-spacing: -0.03em; }
+    .section-title p { margin: 0; color: var(--muted); }
+    .gallery { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .shot {
+      position: relative;
+      border: 0;
+      padding: 0;
+      height: 240px;
+      border-radius: 22px;
+      overflow: hidden;
+      cursor: pointer;
+      color: white;
+      text-align: left;
+      background: #20342b;
+      animation: rise 0.8s ease both;
+    }
+    .shot:nth-child(1) { animation-delay: 0.05s; }
+    .shot:nth-child(2) { animation-delay: 0.12s; }
+    .shot:nth-child(3) { animation-delay: 0.19s; }
+    .shot:nth-child(4) { animation-delay: 0.26s; }
+    .shot:nth-child(5) { animation-delay: 0.33s; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; }
+    .shot:hover img { transform: scale(1.08); }
+    .shot span {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      font-family: Fraunces, Palatino, serif;
+      font-size: 22px;
+      text-shadow: 0 8px 18px rgba(0,0,0,0.35);
+    }
+    .note { color: var(--muted); margin: 22px 0 0; }
+    #results { margin-top: 34px; display: grid; gap: 28px; }
+    section h3 { margin: 0 0 12px; letter-spacing: 0.14em; text-transform: uppercase; font-size: 12px; color: var(--green); }
+    article {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 16px;
+      padding: 16px;
+      border-radius: 20px;
+      background: white;
+      border: 1px solid var(--line);
+      animation: rise 0.55s ease both;
+    }
+    article img { width: 92px; height: 92px; object-fit: cover; border-radius: 16px; }
+    .context { margin: 0; font-family: Fraunces, Palatino, serif; font-size: 24px; letter-spacing: -0.03em; }
+    .meta { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+    .tag { border-radius: 999px; padding: 3px 8px; font-size: 12px; background: #e7f0ea; color: var(--green); }
+    .tag.moderate { background: #f8efd8; color: #8a5a12; }
+    .tag.weak { background: #eeeae3; color: var(--muted); }
+    .text { margin: 0; color: #322d26; }
+    .banner, .empty {
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: white;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      animation: rise 0.45s ease both;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes drift {
+      from { transform: scale(1.08) translate3d(0, 0, 0); }
+      to { transform: scale(1.16) translate3d(-2%, -1%, 0); }
+    }
+    @media (max-width: 900px) {
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      .shot:last-child { grid-column: 1 / -1; height: 200px; }
+      article { grid-template-columns: 1fr; }
+      article img { width: 100%; height: 160px; }
+    }
+    @media (max-width: 640px) {
+      .hero-inner, .page { width: min(100% - 24px, 1120px); }
+      .search-row { display: block; }
+      button[type="submit"] { width: 100%; height: 48px; margin-top: 8px; }
+      h1 { margin-top: 10vh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-photo" src="/media/hero.jpg" alt="Still life of turmeric, leaves, and an amber bottle in morning light">
+    <div class="hero-inner">
+      <div class="nav">
+        <div class="word">SupplementRx</div>
+        <div class="pills" id="status"><span class="pill">Checking the local API…</span></div>
+      </div>
+      <h1><span>Evidence,</span><span>held</span><span>quietly.</span></h1>
+      <p class="lede">Search NatMed, product labels, and public discussion. Passages return with their source. This does not write an answer or check safety.</p>
+      <form id="search">
+        <div class="search-row">
+          <input id="query" type="search" name="query" placeholder="Ask about a supplement" autocomplete="off" required aria-label="Question">
+          <button type="submit">Search</button>
+        </div>
+        <div class="options">
+          <label><input type="checkbox" name="source" value="natmed" checked> NatMed</label>
+          <label><input type="checkbox" name="source" value="dsld" checked> DSLD labels</label>
+          <label><input type="checkbox" name="source" value="reddit" checked> Reddit</label>
+          <label>Results
+            <select name="k" aria-label="Results per source">
+              <option value="3" selected>3</option>
+              <option value="5">5</option>
+              <option value="10">10</option>
+            </select>
+          </label>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="section-title">
+      <h2>Start from a subject</h2>
+      <p>Choose a photograph to fill the question.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <button class="shot" type="button" data-query="ashwagandha for stress">
+        <img src="/media/ashwagandha.jpg" alt="Dried ashwagandha roots and leaves">
+        <span>Ashwagandha</span>
+      </button>
+      <button class="shot" type="button" data-query="melatonin for jet lag">
+        <img src="/media/melatonin.jpg" alt="Pale flowers on a dark table at night">
+        <span>Melatonin</span>
+      </button>
+      <button class="shot" type="button" data-query="turmeric with warfarin">
+        <img src="/media/turmeric.jpg" alt="Cut turmeric roots on a cream plate">
+        <span>Turmeric</span>
+      </button>
+      <button class="shot" type="button" data-query="omega-3 fish oil">
+        <img src="/media/omega.jpg" alt="Golden capsules beside lemon peel">
+        <span>Omega-3</span>
+      </button>
+      <button class="shot" type="button" data-query="magnesium for sleep">
+        <img src="/media/magnesium.jpg" alt="Magnesium crystals and a green herb on stone">
+        <span>Magnesium</span>
+      </button>
+    </div>
+    <p class="note" id="disclaimer">Retrieved source text only. Match labels are a rough relevance guide, not a clinical judgment.</p>
+    <div id="results"></div>
+  </main>
+  <script>
+    const images = {
+      natmed: "/media/ashwagandha.jpg",
+      dsld: "/media/turmeric.jpg",
+      reddit: "/media/melatonin.jpg"
+    };
+    const headings = {
+      natmed: "NatMed · clinical reference, claims pending review",
+      dsld: "DSLD · what the product label says",
+      reddit: "Reddit · user-reported experience"
+    };
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[char]));
+    }
+
+    async function loadStatus() {
+      const box = document.querySelector("#status");
+      try {
+        const health = await fetch("/health").then((response) => response.json());
+        box.innerHTML = `
+          <span class="pill">Search ${health.search.ready ? "ready" : "not built"}</span>
+          <span class="pill">Graph ${health.graph.configured ? "connected" : "not configured"}</span>`;
+      } catch (error) {
+        box.innerHTML = `<span class="pill">API unreachable</span>`;
+      }
+    }
+
+    function hitCard(hit, index) {
+      const match = hit.match || "unscored";
+      return `<article style="animation-delay:${index * 70}ms">
+        <img src="${images[hit.source] || "/media/hero.jpg"}" alt="">
+        <div>
+          <p class="context">${escapeHtml(hit.context || hit.title || "Untitled passage")}</p>
+          <div class="meta"><span class="tag ${escapeHtml(match)}">${escapeHtml(match)}</span></div>
+          <p class="text">${escapeHtml(hit.text || "")}</p>
+        </div>
+      </article>`;
+    }
+
+    function render(payload) {
+      document.querySelector("#disclaimer").textContent = payload.disclaimer;
+      document.querySelector("#results").innerHTML = Object.entries(payload.results || {}).map(([source, hits]) => {
+        const body = hits.length
+          ? hits.map(hitCard).join("")
+          : `<p class="empty">No match in this source.</p>`;
+        return `<section><h3>${headings[source] || source}</h3>${body}</section>`;
+      }).join("") || `<p class="empty">No results.</p>`;
+      document.querySelector("#results").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.querySelector("#gallery").addEventListener("click", (event) => {
+      const shot = event.target.closest(".shot");
+      if (!shot) return;
+      const input = document.querySelector("#query");
+      input.value = shot.dataset.query;
+      input.focus();
+      document.querySelector("#search").requestSubmit();
+    });
+
+    document.querySelector("#search").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const button = form.querySelector("button");
+      const sources = [...form.querySelectorAll("input[name=source]:checked")].map((box) => box.value);
+      const root = document.querySelector("#results");
+      if (!sources.length) {
+        root.innerHTML = `<p class="banner">Choose at least one source.</p>`;
+        return;
+      }
+      button.disabled = true;
+      root.innerHTML = `<p class="empty">Searching the local indexes…</p>`;
+      try {
+        const response = await fetch("/v1/search", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            query: form.query.value,
+            sources,
+            k: Number(form.k.value),
+            mode: "hybrid",
+            rerank: true
+          })
+        });
+        const body = await response.json();
+        if (!response.ok) {
+          const detail = body.detail || "Search failed.";
+          root.innerHTML = `<p class="banner">${escapeHtml(typeof detail === "string" ? detail : JSON.stringify(detail))}</p>`;
+          return;
+        }
+        render(body);
+      } catch (error) {
+        root.innerHTML = `<p class="banner">The local API did not respond.</p>`;
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    loadStatus();
+  </script>
+</body>
+</html>

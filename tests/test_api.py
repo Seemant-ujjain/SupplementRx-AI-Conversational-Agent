@@ -22,6 +22,13 @@ class ApiTests(unittest.TestCase):
             else:
                 os.environ[name] = value
 
+    def test_home_page(self):
+        response = self.client.get("/")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("text/html", response.headers["content-type"])
+        self.assertIn("Supplement", response.text)
+        self.assertIn("/v1/search", response.text)
+
     def test_health_without_indexes(self):
         response = self.client.get("/health")
         self.assertEqual(response.status_code, 200)

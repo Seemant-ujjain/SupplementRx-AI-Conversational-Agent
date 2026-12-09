@@ -12,6 +12,8 @@ from pathlib import Path
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -164,6 +166,11 @@ class SearchRequest(BaseModel):
         return text
 
 
+@app.get("/", include_in_schema=False)
+def home():
+    return FileResponse(ROOT / "frontend" / "index.html")
+
+
 @app.get("/health")
 def health():
     return {
@@ -221,3 +228,6 @@ def graph_node(
     if node is None:
         raise HTTPException(status_code=404, detail="Graph node not found.")
     return json_safe(node)
+
+
+app.mount("/media", StaticFiles(directory=ROOT / "frontend" / "images"), name="media")
