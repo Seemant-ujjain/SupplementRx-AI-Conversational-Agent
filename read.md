@@ -45,7 +45,7 @@ At the prompt: `:source natmed`, `:k 10`, `:full on`, `:compare`, `:scores on`, 
 - **Match label:** strong (10 or more), moderate (0 to 10), weak (below 0). Rough guide to relevance only; it says nothing about medical truth and must not be used as a safety or abstention rule.
 - **Important results can rank below the top 3.** Use `-k 10`. Safety checks should read every interaction in the graph instead of relying on top results.
 - **After the graph or preparation code changes:** `rm -rf data/retrieval data/embeddings && ./setup.sh`. Both folders are generated, contain licensed NatMed text, and are git-ignored; do not commit them.
-- **"Search is not set up on this computer yet":** run `./setup.sh`. **"Permission denied":** run `chmod +x search setup.sh`.
+- **"Search is not set up on this computer yet":** run `./setup.sh`. **"Permission denied":** run `chmod +x search setup.sh backend`.
 - **Windows (not tested):** use WSL and the steps above, or run these natively after step 2:
 
 ```bat
@@ -65,6 +65,35 @@ Code: `scripts/prepare_indexing_inputs.py` and `scripts/prepare_terminology_look
 - Reddit: usernames are redacted, but other personal details are possible. `topics_inherited` comes from the thread, so do not use it as a filter. Do not show Reddit permalinks to users.
 - Many DSLD entries are off-market products (flagged, still searchable). Cite the label ID.
 - AI agents reviewed examples from each source; no person has yet, and none of this is clinical review.
+
+## Backend API
+
+The local server is [FastAPI](https://github.com/fastapi/fastapi) (MIT license) with [Uvicorn](https://github.com/encode/uvicorn). The graph client is the open-source [Neo4j Python driver](https://github.com/neo4j/neo4j-python-driver). Nothing here is a paid API product. The process runs on the computer that starts it and listens on `127.0.0.1` only.
+
+It returns source passages and graph records. It does not generate answers.
+
+**Run it on a new computer**
+
+```sh
+git clone https://github.com/Seemant-ujjain/SupplementRx-AI-Conversational-Agent.git
+cd SupplementRx-AI-Conversational-Agent
+git checkout ash-search
+python3 -m pip install -r requirements-api.txt
+cp .env.example .env
+# Put the team Neo4j URI, username, password, and database name in .env.
+# Send those values separately. Do not commit .env.
+./backend
+```
+
+Then open [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs). `GET /health` should show `"status": "ok"`.
+
+- `GET /health` — whether the search indexes and Neo4j settings are present.
+- `POST /v1/search` — body `{"query":"melatonin for jet lag","sources":["natmed"],"k":5}`. `mode` is `bm25`, `dense`, or `hybrid`. Results keep `chunk_id` separate from `kg_node_id`. This returns 503 until `./setup.sh` has built the indexes.
+- `GET /v1/graph/node?id=<kg_node_id>` — the node and a bounded set of relationships. A chunk id containing `#` is rejected.
+
+On macOS, if Python was installed from python.org and Neo4j fails with a certificate error, run that Python's `Install Certificates.command`, then start `./backend` again. Certificate checks stay enabled.
+
+Set `"include_graph": true` on a search request to attach Neo4j records for each hit's `kg_node_id`, `parent_node_id`, and `linked_node_ids`.
 
 ## Files to use
 
