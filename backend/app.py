@@ -11,7 +11,7 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from pydantic import BaseModel, Field, field_validator
 
 from .chat import ChatUnavailable, answer_chat
@@ -177,9 +177,23 @@ class SearchRequest(BaseModel):
         return text
 
 
-@app.get("/", include_in_schema=False)
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
 def home():
-    return FileResponse(ROOT / "frontend" / "index.html")
+    return """<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SupplementRx API</title>
+</head>
+<body>
+  <main>
+    <h1>SupplementRx API</h1>
+    <p><a href="http://127.0.0.1:5173/">Open the chat app</a></p>
+    <p><a href="/docs">Open API documentation</a> to try <code>POST /v1/search</code> and other endpoints.</p>
+  </main>
+</body>
+</html>"""
 
 
 @app.get("/health")
