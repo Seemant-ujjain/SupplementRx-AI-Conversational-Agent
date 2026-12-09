@@ -1,8 +1,0 @@
-# HTTP API. Search still needs requirements-search.txt and ./setup.sh.
-# Graph lookup needs the Neo4j driver below plus NEO4J_* in the environment or .env.
-fastapi==0.115.6
-uvicorn==0.34.0
-python-dotenv==1.0.1
-neo4j==5.27.0
-certifi>=2023.7.22
-httpx==0.28.1

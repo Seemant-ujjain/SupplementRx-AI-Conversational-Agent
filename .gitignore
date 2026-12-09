@@ -1,8 +1,8 @@
-supplementsrx_env/
+/backend/supplementsrx_env/
 .env
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .cache/
-data/retrieval/
-data/embeddings/
+/backend/data/retrieval/
+/backend/data/embeddings/
