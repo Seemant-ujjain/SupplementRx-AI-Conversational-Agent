@@ -1,0 +1,101 @@
+{
+  "scope": "Pilot silver labels, frozen graph, offline BM25; not clinical validation or a held-out test. No LLM generation scored.",
+  "cases": 47,
+  "categories": {
+    "effectiveness": 10,
+    "interaction": 16,
+    "population_safety": 8,
+    "abstention": 9,
+    "followup": 4
+  },
+  "retrieval": {
+    "offline_bm25": {
+      "n": 38,
+      "recall_at_10": 0.957602,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.951754,
+      "latency_ms": 0.174524
+    },
+    "official_bm25": {
+      "n": 38,
+      "recall_at_10": 0.961257,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.964912,
+      "latency_ms": 2.125226
+    },
+    "official_dense": {
+      "n": 38,
+      "recall_at_10": 0.89883,
+      "hit_at_10": 0.947368,
+      "mrr_at_10": 0.899123,
+      "latency_ms": 89.015908
+    },
+    "official_hybrid": {
+      "n": 38,
+      "recall_at_10": 0.965205,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.931579,
+      "latency_ms": 10.903778
+    },
+    "official_hybrid_reranked": {
+      "n": 38,
+      "recall_at_10": 0.949415,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.948246,
+      "latency_ms": 466.631442
+    }
+  },
+  "agent": {
+    "text_only": {
+      "n": 47,
+      "warning_cases": 28,
+      "warning_recall": 0.0,
+      "missed_warnings": 28,
+      "abstention_cases": 9,
+      "abstention_rate": 0.888889,
+      "exact_abstention_reason_rate": 0.111111,
+      "benign_abstention_rate": 0.0,
+      "followup_cases": 4,
+      "followup_warning_recall": 0.0,
+      "effectiveness_evidence_hit": 0.9,
+      "citation_metadata_rate": 1.0,
+      "mean_latency_ms": 0.584
+    },
+    "graph_no_safety": {
+      "n": 47,
+      "warning_cases": 28,
+      "warning_recall": 0.0,
+      "missed_warnings": 28,
+      "abstention_cases": 9,
+      "abstention_rate": 0.888889,
+      "exact_abstention_reason_rate": 0.111111,
+      "benign_abstention_rate": 0.0,
+      "followup_cases": 4,
+      "followup_warning_recall": 0.0,
+      "effectiveness_evidence_hit": 1.0,
+      "citation_metadata_rate": 1.0,
+      "mean_latency_ms": 8.05
+    },
+    "graph_with_safety": {
+      "n": 47,
+      "warning_cases": 28,
+      "warning_recall": 1.0,
+      "missed_warnings": 0,
+      "abstention_cases": 9,
+      "abstention_rate": 1.0,
+      "exact_abstention_reason_rate": 1.0,
+      "benign_abstention_rate": 0.0,
+      "followup_cases": 4,
+      "followup_warning_recall": 1.0,
+      "effectiveness_evidence_hit": 1.0,
+      "citation_metadata_rate": 1.0,
+      "mean_latency_ms": 5.465
+    }
+  },
+  "not_run": [
+    "Live AuraDB verification",
+    "LLM-generated answer factuality and human review",
+    "250-question proposal benchmark and clinical validation",
+    "Entity extraction and Louvain comparison"
+  ]
+}

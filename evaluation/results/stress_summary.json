@@ -1,0 +1,31 @@
+{
+  "scope": "Generated source-field stress test; not human annotated, not independent clinical validation. Pilot gold claim IDs excluded. Exact source terms make this an easier test than natural paraphrases.",
+  "n": 200,
+  "groups": {
+    "all_warning_cases": {
+      "n": 160,
+      "hits": 160,
+      "record_hit_rate": 1.0
+    },
+    "effectiveness": {
+      "n": 40,
+      "hits": 37,
+      "record_hit_rate": 0.925
+    },
+    "followup": {
+      "n": 20,
+      "hits": 20,
+      "record_hit_rate": 1.0
+    },
+    "interaction": {
+      "n": 90,
+      "hits": 90,
+      "record_hit_rate": 1.0
+    },
+    "population_safety": {
+      "n": 50,
+      "hits": 50,
+      "record_hit_rate": 1.0
+    }
+  }
+}
