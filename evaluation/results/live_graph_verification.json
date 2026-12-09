@@ -1,0 +1,9 @@
+{
+  "scope": "Read-only live graph adapter parity against frozen local graph",
+  "status": "passed",
+  "expected_claims": 1269,
+  "remote_claims": 1269,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "field_mismatches": []
+}

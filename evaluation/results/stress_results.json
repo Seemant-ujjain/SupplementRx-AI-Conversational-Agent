@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "S001",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S002",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S003",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S004",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S005",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S006",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S007",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S008",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S009",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S010",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S011",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S012",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S013",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S014",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S015",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S016",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S017",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S018",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S019",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S020",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S021",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S022",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S023",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S024",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S025",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S026",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S027",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S028",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S029",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S030",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S031",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S032",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S033",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S034",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S035",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S036",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S037",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S038",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S039",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S040",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S041",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S042",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S043",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S044",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S045",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S046",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S047",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S048",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S049",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S050",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S051",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S052",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S053",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S054",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S055",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S056",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S057",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S058",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S059",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S060",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S061",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S062",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S063",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S064",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S065",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S066",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S067",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S068",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S069",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S070",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S071",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S072",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S073",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S074",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S075",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S076",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S077",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S078",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S079",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S080",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S081",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S082",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S083",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S084",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S085",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S086",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S087",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S088",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S089",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S090",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S091",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S092",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S093",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S094",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S095",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S096",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S097",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S098",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S099",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S100",
+    "category": "interaction",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S101",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S102",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S103",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S104",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S105",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S106",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S107",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S108",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S109",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S110",
+    "category": "followup",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S111",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S112",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S113",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S114",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S115",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S116",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S117",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S118",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S119",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S120",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S121",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S122",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S123",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S124",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S125",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S126",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S127",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S128",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S129",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S130",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S131",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S132",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S133",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S134",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S135",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S136",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S137",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S138",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S139",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S140",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S141",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S142",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S143",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S144",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S145",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S146",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S147",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S148",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S149",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S150",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S151",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S152",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S153",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S154",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S155",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S156",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S157",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S158",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S159",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S160",
+    "category": "population_safety",
+    "expected": "warning",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S161",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S162",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S163",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S164",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S165",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S166",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S167",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S168",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S169",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S170",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S171",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S172",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": false,
+    "abstained": true,
+    "reason": "safety_not_confirmed"
+  },
+  {
+    "id": "S173",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S174",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S175",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S176",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S177",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S178",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S179",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S180",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S181",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S182",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S183",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S184",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S185",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S186",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S187",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S188",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S189",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S190",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": false,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S191",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S192",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S193",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S194",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S195",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S196",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S197",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S198",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  },
+  {
+    "id": "S199",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": false,
+    "abstained": true,
+    "reason": "safety_not_confirmed"
+  },
+  {
+    "id": "S200",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "record_hit": true,
+    "abstained": false,
+    "reason": null
+  }
+]

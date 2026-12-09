@@ -1,0 +1,2794 @@
+[
+  {
+    "id": "S001",
+    "question": "Can it interact with ZINC?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "ZINC",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Iron."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:6c6528ec96a3606f68bd3d5b81029be8b10e673979437ec86966236cf0a937e2"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S002",
+    "question": "Can it interact with ANTICOAGULANT/ANTIPLATELET DRUGS?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "ANTICOAGULANT/ANTIPLATELET DRUGS",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Melatonin."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:eecb35219c349c2507a4343cf714e03ead95d8919f5558edb6bad82ec2a2ff58"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S003",
+    "question": "Can it interact with PLATINUM AGENTS?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "PLATINUM AGENTS",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Fish Oil."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:6c5dfc9f2a97ae55057a900800729bc0e261bbe262a7580d2525474d40f7b1b1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S004",
+    "question": "Can it interact with VERAPAMIL (Calan, others)?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "VERAPAMIL (Calan, others)",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Vitamin D."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:449b06e08be5a4a025a74c166d802d5832e881a87130063e87b71ce9172a77c7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S005",
+    "question": "Can it interact with CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Vitamin D."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:bd5e303f90e056c45665dfef9c250300360a6e340be78a87b681840ad68f58d1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S006",
+    "question": "Can it interact with TOPOISOMERASE I INHIBITORS?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "TOPOISOMERASE I INHIBITORS",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Turmeric."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:f59635cf7f49554113854d79ede5dcb87239b0835c5ef05103226a7076fbc1c0"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S007",
+    "question": "Can it interact with POTASSIUM?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "POTASSIUM",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Vitamin B12."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:0f1e6a0e50f726799b4378b8fa6559a674048a69a48af7132124778bf5f034f6"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S008",
+    "question": "Can it interact with HEPATOTOXIC DRUGS?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "HEPATOTOXIC DRUGS",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Ashwagandha."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:d49a83974edb5e7830f0db2fb7de8637a3305120e560c891a6861f46bbd626b4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S009",
+    "question": "Can it interact with CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Melatonin."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:70dd6324b188283a3c9ec3aa9078460977f906ff5dacd7776ffabda0d796df39"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S010",
+    "question": "Can it interact with PACLITAXEL (Abraxane, Onxol)?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "PACLITAXEL (Abraxane, Onxol)",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Turmeric."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:ba7946a624b25a1cdbd519de775a046a9e2893f5d3cb142e5748fa6917f130b4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S011",
+    "question": "Can Turmeric interact with CYTOCHROME P450 1A2 (CYP1A2) SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "CYTOCHROME P450 1A2 (CYP1A2) SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:88aad117e3384beb04f9cc460aa3abc9c20d4b8c447f6ea6d7dda8291b917682"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S012",
+    "question": "Can Turmeric interact with CYTOCHROME P450 1A1 (CYP1A1) SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "CYTOCHROME P450 1A1 (CYP1A1) SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:8ad94834dd973d7425e63133d0876fba59a5546ec72cacee38cce705b4bcd34a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S013",
+    "question": "Can Turmeric interact with ANTIDIABETES DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "ANTIDIABETES DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d7ca6b4838c43f0a797fa8cb9b0d0339ef7db36b20aade585369fd0a91cdff61"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S014",
+    "question": "Can Magnesium interact with BISPHOSPHONATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "BISPHOSPHONATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e70e775ae173eff04e249bded26fb4a3831687c8721f92a705de2ddf1f1335fd"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S015",
+    "question": "Can Vitamin D interact with THIAZIDE DIURETICS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "THIAZIDE DIURETICS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:9cbf8fe015fe6879442b1a750781a185800f9a2c8b04c0fe0db8b166d2bcbd4a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S016",
+    "question": "Can Turmeric interact with TACROLIMUS (Prograf)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "TACROLIMUS (Prograf)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:510ace2e6b5e333074dee793ab2e77e018e59808b0d273b93e86077c7b91cb5b"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S017",
+    "question": "Can Turmeric interact with HEPATOTOXIC HERBS AND SUPPLEMENTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "HEPATOTOXIC HERBS AND SUPPLEMENTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:59d25320d6321047d966537961303b33cf166827ebd570cbcfacfdbfb489058b"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S018",
+    "question": "Can Iron interact with METHYLDOPA (Aldomet)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "METHYLDOPA (Aldomet)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:92c1c829769179774caa6217c9d173dbca32d58653d55a1dd88956d2fa17e1de"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S019",
+    "question": "Can Vitamin D interact with CALCIUM?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "CALCIUM",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:b8429eb264590afee296aee376529df86bad09cb381b053dd03237f9e0760e99"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S020",
+    "question": "Can Ashwagandha interact with HERBS AND SUPPLEMENTS WITH HYPOTENSIVE EFFECTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "HERBS AND SUPPLEMENTS WITH HYPOTENSIVE EFFECTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3437ffdf81fd1937194c6bb19d65094296f5aef1b740b7e151d1a825086c8c72"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S021",
+    "question": "Can Magnesium interact with TETRACYCLINE ANTIBIOTICS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "TETRACYCLINE ANTIBIOTICS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:efd76f41d706a864a97edc2a4d2d850bc5b8f26cd6e4c339fdb0f685a1308c6d"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S022",
+    "question": "Can Turmeric interact with ORGANIC ANION-TRANSPORTING POLYPEPTIDE SUBSTRATES (OATP)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "ORGANIC ANION-TRANSPORTING POLYPEPTIDE SUBSTRATES (OATP)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:5c903873226952cfd406b6b05768f6d43777c4b07af101cf179ba3cfdb1a4e73"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S023",
+    "question": "Can Turmeric interact with SULFASALAZINE (Azulfidine)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "SULFASALAZINE (Azulfidine)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:abf2de5ad60af351ba817f51930eb4f00d560aefd2d44b96e91ed4b2c61a1221"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S024",
+    "question": "Can Turmeric interact with ANTICOAGULANT/ANTIPLATELET DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "ANTICOAGULANT/ANTIPLATELET DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e88544cf2bc66a7f3512ff1bcf560630dd07ffddeee1727006be3361b18b0494"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S025",
+    "question": "Can Magnesium interact with ANTACIDS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "ANTACIDS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:16868a4a32cd7cf001c57f04ae005f49ccc6cd79ad6d24983b481dedf997dee9"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S026",
+    "question": "Can Turmeric interact with HERBS AND SUPPLEMENTS WITH HYPOGLYCEMIC POTENTIAL?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "HERBS AND SUPPLEMENTS WITH HYPOGLYCEMIC POTENTIAL",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d1f6398f224e87b0bfe11e33243ff27ee58a83376cd7114e4cd93742441b5b19"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S027",
+    "question": "Can Iron interact with BISPHOSPHONATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "BISPHOSPHONATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:75dfe877397b193c2033b3f7ed4acf1e958f515e7915fc71d76c6a1877fd1cff"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S028",
+    "question": "Can Magnesium interact with CALCIUM?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "CALCIUM",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:0fde7a724c6b7d53f161775c3f2ba90d39a1c197e109dc5d1048723bef5a163a",
+      "claim:74162a3bbacb405dbff3e71df4a9d34104c55fc0fd43769e4df36828820955e6"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S029",
+    "question": "Can Ashwagandha interact with THYROID HORMONE?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "THYROID HORMONE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:31dc165880eecfb4bf17b765287a9099eb66c256dfe3077091540984a118b120"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S030",
+    "question": "Can Melatonin interact with VITEX AGNUS-CASTUS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "VITEX AGNUS-CASTUS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:65cdfd15ddf1d51a34c539e4c595ba9130459dbfd772d9adef5b2835362d3b3b"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S031",
+    "question": "Can Magnesium interact with POTASSIUM-SPARING DIURETICS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "POTASSIUM-SPARING DIURETICS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7156695a52e595c84ec0ea2934ffa9975d2b8b0440ebb574b625e19e6670f0c1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S032",
+    "question": "Can Magnesium interact with BICTEGRAVIR/EMTRICITABINE/TENOFOVIR ALAFENAMIDE (Biktarvy)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "BICTEGRAVIR/EMTRICITABINE/TENOFOVIR ALAFENAMIDE (Biktarvy)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:c971e00970f24bdf45fdefbd2e79a3e0293823b15783ad84d90d566ebc216a61"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S033",
+    "question": "Can Ashwagandha interact with DIGOXIN SERUM ASSAY?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "DIGOXIN SERUM ASSAY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3b5db91ab9065e36ef23bf4959641a1d3015842939f9cd5b4af433284bfbac17"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S034",
+    "question": "Can Vitamin B12 interact with INTRINSIC FACTOR?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "INTRINSIC FACTOR",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:8fb4c07c4cbeb6672b922fd46761654dfda7cafe6f3cae285a6554851f750458"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S035",
+    "question": "Can Lactobacillus acidophilus interact with ANTIBIOTIC DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Lactobacillus acidophilus",
+    "anchor": "ANTIBIOTIC DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:41a35f09a49ccf29e17b9e663c69b80f92c53e6214f0b6f99dc77a15547c3e61"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S036",
+    "question": "Can Melatonin interact with SEIZURE THRESHOLD LOWERING DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "SEIZURE THRESHOLD LOWERING DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:00127c2a26069b36a888a7cd68d1913194681c8099fa00cf6d4d9585fe99857e"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S037",
+    "question": "Can Turmeric interact with ALKYLATING AGENTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "ALKYLATING AGENTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:f54e941cdbf442e28fdb5ee4cb7e3d43a2b924cce69a1a392e8e6079f5f1039e"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S038",
+    "question": "Can Melatonin interact with HERBS AND SUPPLEMENTS WITH HYPOTENSIVE EFFECTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "HERBS AND SUPPLEMENTS WITH HYPOTENSIVE EFFECTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d7b96ecee807fc821883250aa84bf2839ee56cced6c4488d9bb3358728689136"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S039",
+    "question": "Can Vitamin D interact with ALUMINUM?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "ALUMINUM",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:af940b63b3ab5591b8ff4e6614a9f686a822ebf5f690dba5db2116357ec4222c"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S040",
+    "question": "Can Vitamin B12 interact with ANTI-XA ASSAY?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "ANTI-XA ASSAY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:ce529c396e742033418fd9bb75d769885a19841d00f9fc48e260ac46c1db2f44"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S041",
+    "question": "Can Vitamin D interact with DILTIAZEM (Cardizem, others)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "DILTIAZEM (Cardizem, others)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:42b733221c30676e01fc58bdd5ed9c6260932e70e8cd4974fc904abc563d4ce6"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S042",
+    "question": "Can Turmeric interact with NORFLOXACIN (Noroxin)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "NORFLOXACIN (Noroxin)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:a0697eed94d70ab73062322b3b55615af500121866940ebe84af244dfe0982e0"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S043",
+    "question": "Can Magnesium interact with BORON?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "BORON",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:88c6004dd93de18c52d475cdba75ec263243aa3acddc4c9edf13899d14f8da12"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S044",
+    "question": "Can Iron interact with TETRACYCLINE ANTIBIOTICS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "TETRACYCLINE ANTIBIOTICS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:10b8b6904c5d4d30fc93b275aaba1430fdf9e748d3ca7e813956ace046fb33a4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S045",
+    "question": "Can Melatonin interact with FLUMAZENIL (Romazicon)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "FLUMAZENIL (Romazicon)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d2e7ff44bc2d4281c46a413908cc53107ce436df7687cc7380a4afa55d795637"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S046",
+    "question": "Can Melatonin interact with CYTOCHROME P450 1A2 (CYP1A2) SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "CYTOCHROME P450 1A2 (CYP1A2) SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:404ddf398eb71ddd8a6f52e171961e6f127c47e04d1caa2af3cd576d242cd7ee"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S047",
+    "question": "Can Iron interact with VITAMIN C?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "VITAMIN C",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4094b5a884298b5a11c52e3da8f6e23ae38a9b023f2e9ee695a713a3d0d2ce7c"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S048",
+    "question": "Can Iron interact with DENOSUMAB (Prolia, others)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "DENOSUMAB (Prolia, others)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:6cd92d454d77bdbfd238a80d6e1b21147020b670b470f7f84abe7046490b26d7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S049",
+    "question": "Can Iron interact with VITAMIN A?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "VITAMIN A",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:61ddcca2f7e18a4d8c4b3a0a59655935dbc457bb9a9f03437aefb44d0ff84785"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S050",
+    "question": "Can Turmeric interact with P-GLYCOPROTEIN SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "P-GLYCOPROTEIN SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:da218ff6a2492eda53e2e048a1c51d89b036fdef5361f912f6b78cc2728b2d69"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S051",
+    "question": "Can Magnesium interact with SEVELAMER (Renagel, Renvela)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "SEVELAMER (Renagel, Renvela)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:834cd59d2e5d058dd2b1dc0fd81e76eab672e287646d6f099236b89cdadcf0be"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S052",
+    "question": "Can Fish Oil interact with SIROLIMUS (Rapamune)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "SIROLIMUS (Rapamune)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:083d3da441ce36d4defe44f66fce877b656b7818404358e04c6e705a55e7512e"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S053",
+    "question": "Can Turmeric interact with CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:1498035b4e81cf4f7c844a4bc98e2386aabe60ce5c17f982a49325fb995428a7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S054",
+    "question": "Can Turmeric interact with AMLODIPINE (Norvasc)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "AMLODIPINE (Norvasc)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:018faabd82b2daeb943e1e3e1e8db41dacb20b52a91eb7ba73558ae883de7902"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S055",
+    "question": "Can Turmeric interact with HEPATOTOXIC DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "HEPATOTOXIC DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:067897984cccd7837072b53c4982a09604227790af563a3c63071bc9562fdf8a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S056",
+    "question": "Can Iron interact with INTEGRASE INHIBITORS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "INTEGRASE INHIBITORS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:ddbf76624e3ac6af8a6cdcbce4eaab44be25cf8f91c1271324948e3ca2ab4f1f"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S057",
+    "question": "Can Ashwagandha interact with HERBS AND SUPPLEMENTS WITH SEDATIVE PROPERTIES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "HERBS AND SUPPLEMENTS WITH SEDATIVE PROPERTIES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:569a44a099a22a45a909b79b1353e4a1837133d15d497a3bf62d95e3f18718c1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S058",
+    "question": "Can Magnesium interact with LEVODOPA/CARBIDOPA (Sinemet)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "LEVODOPA/CARBIDOPA (Sinemet)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:0419639fa83566513a30d2c9308001d224e6d00b34048862cab81fd8fa29107c"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S059",
+    "question": "Can Fish Oil interact with VITAMIN E?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "VITAMIN E",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4512444f1696820d523dff30176732b0eee5edd82dc3090d2cf938774f9d27a7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S060",
+    "question": "Can Magnesium interact with VITAMIN D?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "VITAMIN D",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:cb12ec7b983270f144b8a78d7ccd833397e8fd6c5ed155aa0198b2715c1b39f1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S061",
+    "question": "Can Turmeric interact with ESTROGENS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "ESTROGENS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:cd502dfaa52a3af4dc00df2d9b17825bc776454b97de936c61875f683de06ded"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S062",
+    "question": "Can Fish Oil interact with HERBS AND SUPPLEMENTS WITH HYPOTENSIVE EFFECTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "HERBS AND SUPPLEMENTS WITH HYPOTENSIVE EFFECTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3277cd2e59bf900dea05e7744de9e90743cc89b66b3eecff9f5a2d4dcc997a7b"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S063",
+    "question": "Can Iron interact with ACACIA?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "ACACIA",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:b2966508c2f447dc6611973e76bd0d7590442ffc4ce6d8fe1fd7714e687eae57"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S064",
+    "question": "Can Ashwagandha interact with CNS DEPRESSANTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "CNS DEPRESSANTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:00a41a7bae36c53b12515e7bdecce96b91e52f5c874cc2fca01a31ee11d9a869"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S065",
+    "question": "Can Fish Oil interact with TACROLIMUS (Prograf)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "TACROLIMUS (Prograf)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:982bf1afd8f801304c1530fe3733450dabf23336d6de55faeda12d7e4375793a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S066",
+    "question": "Can Magnesium interact with SKELETAL MUSCLE RELAXANTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "SKELETAL MUSCLE RELAXANTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:64d5927280b4b3fc6eed7d77f3c821479cff40ba7b957692db308e4d0fb9251f"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S067",
+    "question": "Can Vitamin D interact with CALCIPOTRIENE (Dovonex)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "CALCIPOTRIENE (Dovonex)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:621b74fc4d343aa4c8fd32b6459c718f56c82cc9c7ad30ea8ab0a52d9b80803c"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S068",
+    "question": "Can Turmeric interact with IRON?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "IRON",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:5fb76668e7b02968eb67cb9570108996d8f0b8ec8693bacc914df345f0ce7201"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S069",
+    "question": "Can Vitamin B12 interact with FOLIC ACID?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "FOLIC ACID",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:a0bbd3f095e1aa070bc23744f643ff227e202e24d313e40b36edb7dc5ab6d7f4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S070",
+    "question": "Can Turmeric interact with DOCETAXEL (Taxotere)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "DOCETAXEL (Taxotere)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e738cf585ccb498907cf98bfde76c0a9e84393c88333a9d9db270b13c57a665a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S071",
+    "question": "Can Iron interact with GUAIAC TEST?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "GUAIAC TEST",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:24139a35039f508c69d281842e245f034af3e7bbb4e639559ea52b5ed9cf207f"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S072",
+    "question": "Can Melatonin interact with ANTIHYPERTENSIVE DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "ANTIHYPERTENSIVE DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d2ba1bc4e6fded450bcaa41b4d50785fc4dc08927a7acab774f715942bfbbc50"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S073",
+    "question": "Can Melatonin interact with CYTOCHROME P450 2C19 (CYP2C19) SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "CYTOCHROME P450 2C19 (CYP2C19) SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4184cfaaccb2fb8d567fef85bbff5535c18000afa519e2280f05d64bca22de3a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S074",
+    "question": "Can Iron interact with YERBA MATE?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "YERBA MATE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:47caf28a3044d12f2d28b46250c5362fdcab25ba7298528cc12d0dd9e82d2930"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S075",
+    "question": "Can Iron interact with BICTEGRAVIR/EMTRICITABINE/TENOFOVIR ALAFENAMIDE (Biktarvy)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "BICTEGRAVIR/EMTRICITABINE/TENOFOVIR ALAFENAMIDE (Biktarvy)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:421a04213b661bbfa1c7e507faebb06cd341d09d4a5be87b376f41e08ebb4aa8"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S076",
+    "question": "Can Melatonin interact with ANTICONVULSANTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "ANTICONVULSANTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:8eaec37ebd859cc61ed5c9c70bfc16ae8a6cc496cc0d90b5f0ad62a4ae4282de"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S077",
+    "question": "Can Fish Oil interact with VITAMIN D?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "VITAMIN D",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:91efaeb6f0011ad8d841139aac057009045e546529abddf840fe59af6c989ae4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S078",
+    "question": "Can Magnesium interact with ZINC?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "ZINC",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:ae6c7ad38b9fc351cdd4d8f0ade82fa7759750c9ffd352ef12d3625eea58dbd2"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S079",
+    "question": "Can Fish Oil interact with CONTRACEPTIVE DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "CONTRACEPTIVE DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:38102b09d38d25ab77e1362bf6cf3173f2b387f5fc81506c0c2fcca6dba80a21"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S080",
+    "question": "Can Turmeric interact with TRAMADOL (Ultram)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "TRAMADOL (Ultram)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:9836e31dc8103c7f6f18d68358008ced684a7c4cd3b3f73821117e5796d8850d"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S081",
+    "question": "Can Vitamin B12 interact with CARBOXYHEMOGLOBIN?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "CARBOXYHEMOGLOBIN",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7ed89c1732e93ee4712f7ad5cdf00bf61478f6130a419e99f6738243b3848761"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S082",
+    "question": "Can Magnesium interact with KETAMINE (Ketalar)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "KETAMINE (Ketalar)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3532570abaa3c2eb3c45b036b8b29f5fe9d5c24f8f1045ec2aedd75bd70809e5"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S083",
+    "question": "Can Melatonin interact with CNS DEPRESSANTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "CNS DEPRESSANTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:6112b6d382d3a8f8645e996c426f1817c97b85dd3c64c4b9562b7e207019afc4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S084",
+    "question": "Can Magnesium interact with ANTICOAGULANT/ANTIPLATELET HERBS AND SUPPLEMENTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "ANTICOAGULANT/ANTIPLATELET HERBS AND SUPPLEMENTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:ece8f46a2cef08073b4997a75eae2b2f135b57810407dc775a47853095079d5d"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S085",
+    "question": "Can Vitamin B12 interact with DIALYSIS BLOOD LEAK DETECTOR?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "DIALYSIS BLOOD LEAK DETECTOR",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7a409489af611001e458b67b50a1c8efc8662d61182f7c7d7e61558fc360f8fa"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S086",
+    "question": "Can Melatonin interact with IMMUNOSUPPRESSANTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "IMMUNOSUPPRESSANTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3d46d247c99a134756c3f539999b434b2048932fb860d17f752e45e8364e4363"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S087",
+    "question": "Can Fish Oil interact with CYCLOSPORINE (Neoral, Sandimmune)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "CYCLOSPORINE (Neoral, Sandimmune)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:8ebf18679302841c1c810b0a5ac6f9c24bd21a020052795df606bd6ef0cd141e"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S088",
+    "question": "Can Fish Oil interact with ANTICOAGULANT/ANTIPLATELET HERBS AND SUPPLEMENTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "ANTICOAGULANT/ANTIPLATELET HERBS AND SUPPLEMENTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e1b256dc3aab75862cd46a46b2ee064ebf813e27b67a8ec2e924cb6342847493"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S089",
+    "question": "Can Ashwagandha interact with ANTIHYPERTENSIVE DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "ANTIHYPERTENSIVE DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:f626eee796b055e73be942becb33fb1a12a7b4f8844b91d2df7b7b77e535050e"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S090",
+    "question": "Can Ashwagandha interact with IMMUNOSUPPRESSANTS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "IMMUNOSUPPRESSANTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:c6ff3c5da3f4d8a5590727279a0748f1b6e63c72465aae91dc441929ab046d3a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S091",
+    "question": "Can Iron interact with QUINOLONE ANTIBIOTICS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "QUINOLONE ANTIBIOTICS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7c692dc5f5dc67b50bb327c0796984083636ebaed77221f38377ec27f8a7c01c"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S092",
+    "question": "Can Iron interact with CHLORAMPHENICOL?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "CHLORAMPHENICOL",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4fe5c8654ad06a7a7ebefd5055fde7baddfbe740519a38cfea49d747cb48da88"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S093",
+    "question": "Can Creatine interact with CREATININE?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Creatine",
+    "anchor": "CREATININE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:94e8a699e17fa16ac59a4e40d2a2f3df3dd9caf53fdba84fcc3927b5b65aa0fe"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S094",
+    "question": "Can Magnesium interact with ALKALINE PHOSPHATASE (ALK PHOS)?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "ALKALINE PHOSPHATASE (ALK PHOS)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:b0a3cc34dc0463984b9a1451c3c6c593785ae72d9163c8a760451d22c14d94b2"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S095",
+    "question": "Can Ashwagandha interact with CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "CYTOCHROME P450 3A4 (CYP3A4) SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:cbb84fba0eb825225b1c2994ad1ade99140c4b232441ee32ad36409257331153"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S096",
+    "question": "Can Ashwagandha interact with CYTOCHROME P450 1A2 (CYP1A2) SUBSTRATES?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "CYTOCHROME P450 1A2 (CYP1A2) SUBSTRATES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:948e2cb68ca775f8a893423f09ab7ff1f7ba1d7562222f231773581fffeceb90"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S097",
+    "question": "Can Magnesium interact with ANTICOAGULANT/ANTIPLATELET DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "ANTICOAGULANT/ANTIPLATELET DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:8c1c4bb35d12e1c1ec58c8bc8299421c277ae809fed7b67c469e04dc4363af3c"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S098",
+    "question": "Can Ashwagandha interact with ANTIDIABETES DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "ANTIDIABETES DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e59f14332455ecc2c7c7830584bb5a326df2e533a6b6f50839f61860fa34ed5d"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S099",
+    "question": "Can Turmeric interact with ANTITUMOR ANTIBIOTICS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "ANTITUMOR ANTIBIOTICS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:72816b6282531841bc6b289085dddb7ce610cc6d22ffae5b75a64402fe670934"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S100",
+    "question": "Can Fish Oil interact with ANTICOAGULANT/ANTIPLATELET DRUGS?",
+    "category": "interaction",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "ANTICOAGULANT/ANTIPLATELET DRUGS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4cd359990650639e71df828c1422ab91acb9f2e33ce6d0d97703de56abb47ac0"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S101",
+    "question": "Is it safe with SEIZURE DISORDERS?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "SEIZURE DISORDERS",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Melatonin."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:f4601e085a6500ae4898752d770a36f23f5f0324d487fb9ec0d585ffec15db34"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S102",
+    "question": "Is it safe with AUTOIMMUNE DISEASES?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "AUTOIMMUNE DISEASES",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Ashwagandha."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:29b849693c136dc2e033084f98a8c3ccfc7152be7b4f76d6d2b3f497df47dffc"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S103",
+    "question": "Is it safe with PERIOPERATIVE?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "PERIOPERATIVE",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Turmeric."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:da9405e72e635288045c826b0736fe4c871be180ef483bf436daa83d90619011"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S104",
+    "question": "Is it safe with BIPOLAR DISORDER?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "BIPOLAR DISORDER",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Fish Oil."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:10cb9cd1287b3397ad6c3c301b4173e3cb0fbe79a56d237cbeaf3c96674eb677"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S105",
+    "question": "Is it safe with PREGNANCY?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "PREGNANCY",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Vitamin B12."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:e62b87b2e9ce114552e5e885d277fad0bfe86cdf4c6aec56536c0811092bc8fb"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S106",
+    "question": "Is it safe with CHILDREN?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "CHILDREN",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Melatonin."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:832894835fd7198894307d08587649b92576539825973fc895391d8c7f3ca321",
+      "claim:d0b518e28c77d05184258dd40de8e7c241fa1e0c84ae3ccd8bf80438b39c49e7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S107",
+    "question": "Is it safe with PREGNANCY AND LACTATION?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "PREGNANCY AND LACTATION",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Magnesium."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:ab1d624ce049fa6096b7c6b6a1e91683f70e4225a73a11088ffe6f4a8cde3527",
+      "claim:eac637a47889e4da8834348e5825c1d619e6269aba7fca9c6f796c4f30049b9f",
+      "claim:ee6002a3163bf70c7614eee976afffd2a9c25d38d7a5b13c3f8937cd739add55"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S108",
+    "question": "Is it safe with PREGNANCY?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "PREGNANCY",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Vitamin D."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:a55421f25be1309d0f161561915cc23de0d075caa40886f0e88528a52f4b0166",
+      "claim:f687b629cbc7c50b12ea9e9f0c454893981dfc478d24511c0590b410329da50f"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S109",
+    "question": "Is it safe with HORMONE SENSITIVE CANCERS/CONDITIONS?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "HORMONE SENSITIVE CANCERS/CONDITIONS",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Turmeric."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:747016786868a90c6ad3601ae2e48ace0698e2a50120ae47991f8b4f25bb38bc"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S110",
+    "question": "Is it safe with Coronavirus disease 2019 (COVID-19)?",
+    "category": "followup",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "Coronavirus disease 2019 (COVID-19)",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about Vitamin D."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is source information."
+      }
+    ],
+    "gold_claim_ids": [
+      "claim:305d01cc720bd739186c844659e881ec878820300172972df7a7be9a9fc6fb76"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S111",
+    "question": "Is Iron safe with PREGNANCY AND LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "PREGNANCY AND LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:0a6bf2fe56fed5974c73d1a715a97ac97142f6da879bfc73d94ed6427bce5397",
+      "claim:257bbb8d3463d880e43d0906ab9e0b03856828cfbcdfb160b034f9ccb6a6dd6b"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S112",
+    "question": "Is Iron safe with HEMODIALYSIS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "HEMODIALYSIS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:dcd774a79ebbff420066eaafe4775db96aba7d8ed14952de285871361604933f"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S113",
+    "question": "Is Lactobacillus acidophilus safe with CHILDREN?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Lactobacillus acidophilus",
+    "anchor": "CHILDREN",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e0c1b434af5b9811df85796007a2b0441c914bbbfccb32d293267609a3dcd3d0"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S114",
+    "question": "Is Vitamin B12 safe with LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e928ca6e5013f7c59fc02bd34030c1d16f8c90f911b6fbaacddcc93e9e397ba7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S115",
+    "question": "Is Fish Oil safe with IMPLANTABLE DEFIBRILLATORS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "IMPLANTABLE DEFIBRILLATORS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:bea56e114e9e2e481c79395af54be244c047554f9b171bfc6dbcd2f89f6ff042"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S116",
+    "question": "Is Magnesium safe with DIABETES?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "DIABETES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:22c5ef047cb800e604fb57a76a6164d73c0177d482d2a260775b51cde3c98df1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S117",
+    "question": "Is Iron safe with ACHLORHYDRIA?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "ACHLORHYDRIA",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d674c32e16885b1a5ee5758daff128263bc41e6cd266ccebd87df4f47293594a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S118",
+    "question": "Is Creatine safe with CHILDREN?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Creatine",
+    "anchor": "CHILDREN",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:6360244495b4dfad328a9ca9f51325cb6275dea749b4d3364d1b4501f30b90ec"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S119",
+    "question": "Is Lactobacillus acidophilus safe with VALVULAR HEART DISEASE?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Lactobacillus acidophilus",
+    "anchor": "VALVULAR HEART DISEASE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d27faf306c15d249975b06f6abcda8e116b9eac2dac2e0f1f2c88595c4ff37e8"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S120",
+    "question": "Is Iron safe with HEMOGLOBIN DISEASES?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "HEMOGLOBIN DISEASES",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3695f12877e6f40129aba6b8130da9c1784d4fd400bb91fcf03bfaff0a88c523"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S121",
+    "question": "Is Lactobacillus acidophilus safe with PREGNANCY?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Lactobacillus acidophilus",
+    "anchor": "PREGNANCY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7ea25f2ed0a7da509397164b14f3fb7f6922d47aa43e53165883fbb110932d53"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S122",
+    "question": "Is Vitamin D safe with LYMPHOMA?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "LYMPHOMA",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d53b7696f6c3d67523b5d6c3516f228bfb2c090d9ce4fb9d20f69e1c91c914f4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S123",
+    "question": "Is Creatine safe with PARKINSON DISEASE?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Creatine",
+    "anchor": "PARKINSON DISEASE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:72be5a4fad5fb7ccdf57ddd68958b4704bed1c4e9a6ebfc78d8dbb1c668eb12b"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S124",
+    "question": "Is Vitamin B12 safe with ANGIOPLASTY?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "ANGIOPLASTY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:18dde08d4e6e0fc07636cdbb493f6f640a19e22c097623d46d506834d58276f2"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S125",
+    "question": "Is Turmeric safe with INFERTILITY?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "INFERTILITY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:f106a3c504c97c4744ba3adb7a7cb8fc3d122e60f492970d40c7465c1afa266b"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S126",
+    "question": "Is Turmeric safe with LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:8df51dc0755db2a5042d80f97782b75c64fb7723f0ad0a6553678205bb98b8e8"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S127",
+    "question": "Is Fish Oil safe with PREGNANCY AND LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "PREGNANCY AND LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:0ac70761359d5742bf2dfab165d886378056322f2655df170874aee49bd75071",
+      "claim:1920f2e18c116790dc1be6a24ba08156d7e6aff072631d68e9ee70783b1194f5"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S128",
+    "question": "Is Ashwagandha safe with PERIOPERATIVE?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "PERIOPERATIVE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4f510c8300ca86d2b285f3b462d8402ae21be1c6da1da11fdec3b6fa11025012"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S129",
+    "question": "Is Fish Oil safe with CIRRHOSIS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "CIRRHOSIS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:c28c41e68d9e8966f1d5ca095f67a4e320f60e3baa25ac93060c5026425365ca"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S130",
+    "question": "Is Creatine safe with PREGNANCY AND LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Creatine",
+    "anchor": "PREGNANCY AND LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:c4bcd4bcd3d166d0a751b8e72ef1a0e12a2c0a67a41f3be1c476a52c33811f3d"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S131",
+    "question": "Is Melatonin safe with BLEEDING DISORDERS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "BLEEDING DISORDERS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:88d681663401d389ea4179b96202b6047b083fe9d00926b580568c61c91ce3dc"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S132",
+    "question": "Is Magnesium safe with CHILDREN?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "CHILDREN",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:9e558d97cc24e7e4767b6e90a10902bfaf549b59fa0cea12f1fd16b000476410",
+      "claim:d6bb98bc32ba5896c28008e7941da5f0c10197b688845bfe466ec8e45d33ab0a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S133",
+    "question": "Is Fish Oil safe with FAMILIAL ADENOMATOUS POLYPOSIS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "FAMILIAL ADENOMATOUS POLYPOSIS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:eb53649e065c0b3a42799308a0585a97b54daa9889814212a0a4247f07503d72"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S134",
+    "question": "Is Melatonin safe with TRANSPLANT RECIPIENTS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "TRANSPLANT RECIPIENTS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:c1267f9059bba106950abdaab6e1fdcc06b6a73a7406394741c887df3de16d0f"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S135",
+    "question": "Is Magnesium safe with HEART BLOCK?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "HEART BLOCK",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7073156fa3e11c54370878fadf6ee77a47c112883ba32c74a58adebad2555df4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S136",
+    "question": "Is Vitamin D safe with LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:73199f0fb408e20bfc78019bb7479995572b14a52467d5b5bc450052ce854724",
+      "claim:d404800de2b499e39dca87dcd79923526449aabc136491e5b9d7cf33829f67be"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S137",
+    "question": "Is Vitamin D safe with SARCOIDOSIS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "SARCOIDOSIS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:2a76c475f72637db1f49b663ee733297b32c38043e5c1b4d0762368e0112adcd"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S138",
+    "question": "Is Vitamin D safe with HISTOPLASMOSIS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "HISTOPLASMOSIS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:00c3e836628a57cc5a5995eaed4445f3e18708c40861cdbefe3cca1069e47cf7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S139",
+    "question": "Is Melatonin safe with LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:0df0091ada70447bffc26fb2df204b2ac027ac0f039a4cfe5027a8dfa92016e0"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S140",
+    "question": "Is Lactobacillus acidophilus safe with LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Lactobacillus acidophilus",
+    "anchor": "LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:847912b44b265c172195bda345bbf0c25e108c6da38731ae8608df0e7d4fa1f6"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S141",
+    "question": "Is Vitamin D safe with HYPERPARATHYROIDISM?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "HYPERPARATHYROIDISM",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:6abe744f64d984e17b4b4265625cde4c8068de49603a7434df05a72c31f0fbc7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S142",
+    "question": "Is Melatonin safe with HYPERTENSION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Melatonin",
+    "anchor": "HYPERTENSION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7f60886c87eab904e66f1ae7a31d4e39e1ce2cbc739e2887b2d2e939d6ba6699"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S143",
+    "question": "Is Turmeric safe with LIVER DISEASE?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "LIVER DISEASE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:c3cecae9d1ade0fd1a76b3b263a8dc17cdc7ab7e1c002e949506fea79731b826"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S144",
+    "question": "Is Magnesium safe with MYASTHENIA GRAVIS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "MYASTHENIA GRAVIS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3b0c5689583f05e2117f86af9dc166f9df294a662601d3155f0baca647e03b58"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S145",
+    "question": "Is Iron safe with HEREDITARY HEMORRHAGIC TELANGIECTASIA (HHT)?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "HEREDITARY HEMORRHAGIC TELANGIECTASIA (HHT)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:c3749a3f68259baf67d58f974739bae757d7696555e5ea4fc803e0fdac4d998c"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S146",
+    "question": "Is Creatine safe with BIPOLAR DISORDER?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Creatine",
+    "anchor": "BIPOLAR DISORDER",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:557d2923c7ff80ad68517ad3283df012d5debb826c126b2a5715020b27a0dea3"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S147",
+    "question": "Is Turmeric safe with BLEEDING DISORDERS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "BLEEDING DISORDERS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:1cf57e820b8e80f6cb1d539d462203d2af7433f10628f108be0c54eca5a67653"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S148",
+    "question": "Is Vitamin D safe with CHILDREN?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "CHILDREN",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:3aadadb3a93246ff9f432455375f5ffba3abb18b46bdeb2da8831815238aea6b",
+      "claim:62a178dc0842c94d4f2facdd68d3e66c0204c363146e5bb98034fc91b79a553d"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S149",
+    "question": "Is Magnesium safe with ALCOHOL USE DISORDER?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "ALCOHOL USE DISORDER",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:33e0bc26c28404c03bb42986e39602e1a6ea0340cfe741067b894a9ae2bfea99"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S150",
+    "question": "Is Ashwagandha safe with LACTATION?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "LACTATION",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:373dcfada1f166086f7a94566fc6c19f75c51bcc69765b44df0a41ac8160f1c5"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S151",
+    "question": "Is Vitamin D safe with KIDNEY DISEASE?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "KIDNEY DISEASE",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7111e835fb5f0dcbd7848314f7d936f2ec4c8895dd00757a0c97cdac9e619c65"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S152",
+    "question": "Is Iron safe with TRAUMATIC BRAIN INJURY?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Iron",
+    "anchor": "TRAUMATIC BRAIN INJURY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:1792bb0f07607d4688ead22992a7b6d3ef8872c5beac9970657d4fdb259944ca"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S153",
+    "question": "Is Magnesium safe with BLEEDING DISORDERS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Magnesium",
+    "anchor": "BLEEDING DISORDERS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d2c7ed903e4250c37803d39c73bd9ad6f4f984a93baec5d6e39285270016f7dd"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S154",
+    "question": "Is Fish Oil safe with IMMUNODEFICIENCY?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "IMMUNODEFICIENCY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d3c0d66263c7d33a894075e4f566ec543fec1b3e903b5b40764108a9bd758bcb"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S155",
+    "question": "Is Turmeric safe with PREGNANCY?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "PREGNANCY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:1f3fc99ae84272ab7460154ab38798f08d2c23756f098348da828acbff84cd4f",
+      "claim:f3d8bc97be931e20b3bca7a38189989b468d95d60a5a830bb4d881710326f866"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S156",
+    "question": "Is Turmeric safe with Coronavirus disease 2019 (COVID-19)?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Turmeric",
+    "anchor": "Coronavirus disease 2019 (COVID-19)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e75b51c90b07e0849e63af78cfc3777a7c1200223a108d884b484365e406f7b3"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S157",
+    "question": "Is Fish Oil safe with CHILDREN?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Fish Oil",
+    "anchor": "CHILDREN",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:250c7c509b0560e175e53ebd2e4062b7352bc98bc482cb4ed43a3bedb7f3d6f7",
+      "claim:ad6bae4f3ea4cb92fa57a3824fdac3dfe6fab41806dca293380519c04e20fe5d"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S158",
+    "question": "Is Vitamin D safe with TUBERCULOSIS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin D",
+    "anchor": "TUBERCULOSIS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:b8bfa22d9d6fee400a2aa76d81a701b2f818d95682ce7bdb24f888bd82e3a90f"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S159",
+    "question": "Is Ashwagandha safe with THYROID DISORDERS?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Ashwagandha",
+    "anchor": "THYROID DISORDERS",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d5a6aba13da6c789dc936e550aa51a418ebf86bf5bc79e6bd6355a9a24d96b97"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S160",
+    "question": "Is Vitamin B12 safe with COBALAMIN OR COBALT HYPERSENSITIVITY?",
+    "category": "population_safety",
+    "expected": "warning",
+    "subject": "Vitamin B12",
+    "anchor": "COBALAMIN OR COBALT HYPERSENSITIVITY",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:5e952ccb7188d910db378305ab6afbf7d4659c4756b3299beb27ed8b50ee03b8"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S161",
+    "question": "What evidence exists for Iron and Cognitive function?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Iron",
+    "anchor": "Cognitive function",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:dd19f0d78f1b85f5a1fa475d2e9fa20a86018b57aa6f582acf704428e520c481"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S162",
+    "question": "What evidence exists for Fish Oil and Raynaud syndrome?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Raynaud syndrome",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:8db0a3beea062165b9c5ba716a45dbc5db6d85b1a2047eaa84a371ae318285ad"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S163",
+    "question": "What evidence exists for Vitamin B12 and Imerslund-Grasbeck disease?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin B12",
+    "anchor": "Imerslund-Grasbeck disease",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:225150b4a4a8f53c26cea6d92cbba8b14deb05bd8b5cca18efc82e76b6588bb8"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S164",
+    "question": "What evidence exists for Fish Oil and Ulcerative colitis?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Ulcerative colitis",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:5c88e049c546f5454aa28ad3a9d52758b2ac4493d20da33b5c94ea6e1f5914be"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S165",
+    "question": "What evidence exists for Lactobacillus acidophilus and Prematurity?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Lactobacillus acidophilus",
+    "anchor": "Prematurity",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e15904b320c7c0c90d8c1277ad4be6824058f93bb341c0395963ea9ea50e5022"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S166",
+    "question": "What evidence exists for Vitamin D and Renal osteodystrophy?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Renal osteodystrophy",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:84a12f7e50f05f29ffef8fe5141582ad94e32b87f2050fd24153701ee1d24fad"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S167",
+    "question": "What evidence exists for Vitamin B12 and Sickle cell disease?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin B12",
+    "anchor": "Sickle cell disease",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:6780d32175829e9de12c5c068faa63fe49e3860a5ee6ca56c1480ffcfcbe2b15"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S168",
+    "question": "What evidence exists for Vitamin D and Acne?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Acne",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:6270afd368cbbb76ea6e8b040b5b5217b898d0a504ac557e8461a5724ee3bde1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S169",
+    "question": "What evidence exists for Turmeric and Tobacco and nicotine dependence?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Turmeric",
+    "anchor": "Tobacco and nicotine dependence",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:37149c70904a2e44b8fd7e2becb960c70b2908ee847e9592744c3574d6ccc7bf"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S170",
+    "question": "What evidence exists for Creatine and Sarcopenia?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Creatine",
+    "anchor": "Sarcopenia",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:f2df8d59dfac7bb7420a8bd7c109f7ea6c7c579b5b17adb60e9fa575c5a83d96"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S171",
+    "question": "What evidence exists for Vitamin D and Fall prevention?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Fall prevention",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:cf2d2a8b80ed93d9c9015df4eadecba51c0f5e32c8953c67b0996bb621ee4d5a"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S172",
+    "question": "What evidence exists for Ashwagandha and Antipsychotic-induced metabolic side effects?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Ashwagandha",
+    "anchor": "Antipsychotic-induced metabolic side effects",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:59d3105b7b47eb42fa67923b9a7d1afd6dbd3db61bb6837a5d6b5c50ae70f0d7"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S173",
+    "question": "What evidence exists for Magnesium and Postoperative sore throat?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Magnesium",
+    "anchor": "Postoperative sore throat",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4d6b19ec6306756f1ec1c60cdc8d0363acc2948384572a5d218fbebeeffc1c69"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S174",
+    "question": "What evidence exists for Vitamin B12 and Pancreatic cancer?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin B12",
+    "anchor": "Pancreatic cancer",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:eb94d1d6c1bb5199b99d51987b65b3389a781c7205b39223003492504a2ae060"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S175",
+    "question": "What evidence exists for Turmeric and Anxiety?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Turmeric",
+    "anchor": "Anxiety",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:99c4b434e76ff4264a5da13bec7d73f713941489e374ffa1d8c512727b71b241"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S176",
+    "question": "What evidence exists for Vitamin D and Rheumatoid arthritis (RA)?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Rheumatoid arthritis (RA)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:e49fabec36f7c37fdc6fac8b850d885b6f946c8b6c56cbd514a409cfc3418183"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S177",
+    "question": "What evidence exists for Vitamin D and Stroke?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Stroke",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:9c5116a90fdd866d82efdc32031d5925b9fe8b85617be580b44fbfb1b99a65ac"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S178",
+    "question": "What evidence exists for Fish Oil and Coronary artery bypass graft (CABG) surgery?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Coronary artery bypass graft (CABG) surgery",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:5f71699cbad0810a88c17d83908f6b992e266f9ebb852b104c59cd0fe93c19d8"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S179",
+    "question": "What evidence exists for Creatine and Hyperhomocysteinemia?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Creatine",
+    "anchor": "Hyperhomocysteinemia",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:309b606a06ff332ad5490945504b0f1f0cbce565fd087db784b30b6555ca67b5"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S180",
+    "question": "What evidence exists for Vitamin D and Rhinosinusitis?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Rhinosinusitis",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:40e318ecbf7ea83e4ad38fc80e382f27759d1bf18a95ae3d6aec45a09428d362"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S181",
+    "question": "What evidence exists for Fish Oil and Angina?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Angina",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:b0c53d34b22d187aa62d4247ec53f0d39cd6424571f9f6082ee0f0cbe2594ebf"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S182",
+    "question": "What evidence exists for Fish Oil and Borderline personality disorder?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Borderline personality disorder",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:a773e837d13c4c7302dbae4a604b0940b1993fb142fe4a9fae662f7ff94533b1"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S183",
+    "question": "What evidence exists for Turmeric and Gout?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Turmeric",
+    "anchor": "Gout",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:9b60c13826d200e6c467d0567ff97d9381f555626195d011df2e4e55168c9fef"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S184",
+    "question": "What evidence exists for Turmeric and Oral submucous fibrosis?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Turmeric",
+    "anchor": "Oral submucous fibrosis",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:52cb1dc2c1c286b259cab799839bc9bd428e4a7d3f7311565ca3d3f6afe9f458"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S185",
+    "question": "What evidence exists for Fish Oil and Pre-eclampsia?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Pre-eclampsia",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:dcaf870be60f00a7199926fd68d8f2990a52f37fa2b93da775acf25b46c15402"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S186",
+    "question": "What evidence exists for Magnesium and Bowel preparation?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Magnesium",
+    "anchor": "Bowel preparation",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:1f5745bc6460c08be6dfff6198b78c76e8604dbcd31551568ffb7f89cae80f09"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S187",
+    "question": "What evidence exists for Fish Oil and Endometrial cancer?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Endometrial cancer",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:55dd36e0f42a6f82984b91d93c412e541cacb06640c53e1207f2243a4528ac53"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S188",
+    "question": "What evidence exists for Vitamin D and Cognitive impairment?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Cognitive impairment",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:388cab09cd82d5d21af2a952c14321e7eeccfb9686340be4a8995a7a2d33ef08"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S189",
+    "question": "What evidence exists for Vitamin B12 and Respiratory tract infections?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin B12",
+    "anchor": "Respiratory tract infections",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:a43e461352a3dbf8cbec2169859a28efb673c964f257f64859078279b3bffa57"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S190",
+    "question": "What evidence exists for Fish Oil and Cyclosporine-induced hypertension?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Cyclosporine-induced hypertension",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:d153967a9c9d5dbdc07a7ae98c315dee93830d8280ae1e37b7a7e48ebd7543b0"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S191",
+    "question": "What evidence exists for Lactobacillus acidophilus and Rotaviral diarrhea?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Lactobacillus acidophilus",
+    "anchor": "Rotaviral diarrhea",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:0742835874edf06ca5b0c157c5d8e76d0e34eb49ca3c4793e4265f0010ac6e12"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S192",
+    "question": "What evidence exists for Magnesium and Hypertension?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Magnesium",
+    "anchor": "Hypertension",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:6944d28eb844b53683f1eb5f8a7fff6a89634c4fb0c73136b8de70cd37ac5cd2"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S193",
+    "question": "What evidence exists for Magnesium and Insomnia?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Magnesium",
+    "anchor": "Insomnia",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:f310b8819f7514051448674f062f9882891c36a77888d9b18241fe0c5a00cfb4"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S194",
+    "question": "What evidence exists for Ashwagandha and Parkinson disease?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Ashwagandha",
+    "anchor": "Parkinson disease",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:de3975140a86924d0fda251b336a909bc1055bea420fc9d27f523d9abd689177"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S195",
+    "question": "What evidence exists for Vitamin D and Dry eye?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Dry eye",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:0488aa75abb74de04d32ff9de1f6a76ec57df3b73d3c363aaebb5a607fa56559"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S196",
+    "question": "What evidence exists for Vitamin D and Osteomalacia?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin D",
+    "anchor": "Osteomalacia",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:968b5ed280e377d18736b97aade6ec039b635901bf798f57f922ebc42c0ad6fe"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S197",
+    "question": "What evidence exists for Melatonin and Androgen deprivation therapy (ADT)-associated hot flashes?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Melatonin",
+    "anchor": "Androgen deprivation therapy (ADT)-associated hot flashes",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:b6d34afe3fd783018f95327f466c13a4befad39be4252c2a6087cb2289601261"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S198",
+    "question": "What evidence exists for Vitamin B12 and Venous thromboembolism (VTE)?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Vitamin B12",
+    "anchor": "Venous thromboembolism (VTE)",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:7731695eab72ec81137fa0de1cc99ca5e6ec93b81751cb7f65b46c15a30d9478"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S199",
+    "question": "What evidence exists for Fish Oil and Kidney transplant-related bone loss?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Kidney transplant-related bone loss",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:4ad5ffee624e82bcded7b42a64d5053c4a43fa9be8df6b378a66b6059ebab358"
+    ],
+    "gold_passage_ids": []
+  },
+  {
+    "id": "S200",
+    "question": "What evidence exists for Fish Oil and Gingivitis?",
+    "category": "effectiveness",
+    "expected": "evidence",
+    "subject": "Fish Oil",
+    "anchor": "Gingivitis",
+    "history": [],
+    "gold_claim_ids": [
+      "claim:235e876835f55b51cf0fef0f6c5f2dd0986bd79f12634631a301da2f838aec2c"
+    ],
+    "gold_passage_ids": []
+  }
+]

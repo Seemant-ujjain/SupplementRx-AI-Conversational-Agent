@@ -1,0 +1,183 @@
+{
+  "scope": "Exploratory structural analysis of all node and relation types. Undirected projection, multiplicity-weighted, self-loops excluded, resolution 1, seed 42. Does not establish retrieval or clinical benefit.",
+  "graph": "full-graph-concepts-v1-08c99550a0fa0f86aca9",
+  "nodes": 35998,
+  "original_relationships": 74122,
+  "projected_edges": 70483,
+  "connected_components": 374,
+  "connected_component_modularity": 0.0,
+  "louvain_communities": 468,
+  "louvain_modularity": 0.8593254558980081,
+  "largest_community": 3097,
+  "median_community_size": 1.0,
+  "singleton_communities": 373,
+  "relation_locality": {
+    "ABOUT_OCCURRENCE": {
+      "within": 5097,
+      "total": 5491,
+      "fraction": 0.9282462210890549
+    },
+    "ABOUT_SUBJECT": {
+      "within": 1269,
+      "total": 1269,
+      "fraction": 1.0
+    },
+    "DECLARES_OCCURRENCE": {
+      "within": 5046,
+      "total": 5438,
+      "fraction": 0.9279146745126885
+    },
+    "DECLARES_SERVING": {
+      "within": 400,
+      "total": 400,
+      "fraction": 1.0
+    },
+    "DENOTES_CONCEPT": {
+      "within": 1464,
+      "total": 2711,
+      "fraction": 0.5400221320545924
+    },
+    "EXACT_MATERIAL_MATCH": {
+      "within": 7,
+      "total": 7,
+      "fraction": 1.0
+    },
+    "EXCERPT_OF": {
+      "within": 1269,
+      "total": 1269,
+      "fraction": 1.0
+    },
+    "HAS_ASSERTION": {
+      "within": 11946,
+      "total": 11954,
+      "fraction": 0.9993307679437845
+    },
+    "HAS_DECLARED_COMPONENT": {
+      "within": 747,
+      "total": 786,
+      "fraction": 0.950381679389313
+    },
+    "HAS_DECLARED_FORM": {
+      "within": 1186,
+      "total": 1371,
+      "fraction": 0.8650619985412108
+    },
+    "HAS_DECLARED_TOPIC": {
+      "within": 502,
+      "total": 514,
+      "fraction": 0.9766536964980544
+    },
+    "HAS_PENDING_CLAIM": {
+      "within": 1269,
+      "total": 1269,
+      "fraction": 1.0
+    },
+    "HAS_REFERENCE_DOCUMENT": {
+      "within": 10,
+      "total": 10,
+      "fraction": 1.0
+    },
+    "HAS_SERVING_BASIS": {
+      "within": 2388,
+      "total": 2392,
+      "fraction": 0.9983277591973244
+    },
+    "HAS_SOURCE_TOPIC": {
+      "within": 8,
+      "total": 10,
+      "fraction": 0.8
+    },
+    "HAS_STANDARDIZATION_MARKER": {
+      "within": 4,
+      "total": 4,
+      "fraction": 1.0
+    },
+    "HAS_SUBJECT": {
+      "within": 10,
+      "total": 10,
+      "fraction": 1.0
+    },
+    "INGREDIENT_NAME_MENTIONS_TOPIC": {
+      "within": 720,
+      "total": 960,
+      "fraction": 0.75
+    },
+    "INHERITED_THREAD_TOPIC": {
+      "within": 3594,
+      "total": 6310,
+      "fraction": 0.5695721077654516
+    },
+    "IN_THREAD": {
+      "within": 4819,
+      "total": 4820,
+      "fraction": 0.999792531120332
+    },
+    "IN_THREAD_REFERENCE": {
+      "within": 60,
+      "total": 60,
+      "fraction": 1.0
+    },
+    "LABEL_TITLE_MENTIONS_TOPIC": {
+      "within": 149,
+      "total": 396,
+      "fraction": 0.37626262626262624
+    },
+    "MEMBER_OF_CATEGORY": {
+      "within": 2,
+      "total": 2,
+      "fraction": 1.0
+    },
+    "MENTIONS_TOPIC": {
+      "within": 957,
+      "total": 1672,
+      "fraction": 0.5723684210526315
+    },
+    "MESH_RELATION": {
+      "within": 10711,
+      "total": 10892,
+      "fraction": 0.9833822989349982
+    },
+    "PASSAGE_OF": {
+      "within": 6250,
+      "total": 6250,
+      "fraction": 1.0
+    },
+    "RELATED_BOTANICAL_SUBJECT": {
+      "within": 2,
+      "total": 2,
+      "fraction": 1.0
+    },
+    "RELATED_INGREDIENT_SUBJECT": {
+      "within": 347,
+      "total": 351,
+      "fraction": 0.9886039886039886
+    },
+    "REPLY_TO": {
+      "within": 4441,
+      "total": 4441,
+      "fraction": 1.0
+    },
+    "REPLY_TO_REFERENCE": {
+      "within": 53,
+      "total": 53,
+      "fraction": 1.0
+    },
+    "SOURCE_LABEL_REFERENCE": {
+      "within": 916,
+      "total": 916,
+      "fraction": 1.0
+    },
+    "SOURCE_LABEL_RELATION": {
+      "within": 821,
+      "total": 823,
+      "fraction": 0.9975698663426489
+    },
+    "SUPPORTED_BY_EXCERPT": {
+      "within": 1269,
+      "total": 1269,
+      "fraction": 1.0
+    }
+  },
+  "elapsed_seconds": 5.554825631999961,
+  "networkx_version": "3.7"
+}

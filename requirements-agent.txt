@@ -1,0 +1,5 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-dotenv>=1,<2
+# For remote AuraDB install requirements-neo4j.txt separately.
+# For MedCPT install requirements-search.txt and run setup.sh separately.
