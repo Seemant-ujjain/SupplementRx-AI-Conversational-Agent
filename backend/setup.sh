@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One-time setup: Python environment, prepared text, MedCPT models and search indexes. Safe to rerun.
+# Install backend dependencies and prepare the local search indexes. Safe to rerun.
 set -euo pipefail
 cd "$(dirname "$0")"
 python=supplementsrx_env/bin/python
@@ -16,13 +16,14 @@ if [ ! -x "$python" ]; then
 fi
 
 echo "1/3 Installing libraries"
+requirements=(-r requirements-search.txt -r requirements.txt)
 if "$python" -m pip --version >/dev/null 2>&1; then
-  "$python" -m pip install -q -r requirements-search.txt
+  "$python" -m pip install -q "${requirements[@]}"
 else  # environment made by uv without pip
-  uv pip install -q --python "$python" -r requirements-search.txt
+  uv pip install -q --python "$python" "${requirements[@]}"
 fi
 echo "2/3 Preparing text from the knowledge graph"
 "$python" scripts/prepare_indexing_inputs.py >/dev/null
 echo "3/3 Building search indexes (the first run downloads about 1.6 GB of models)"
 "$python" scripts/build_search_index.py
-echo "Done. Start searching with: ./search"
+echo "Done. Start searching from the repository root with: ./backend/search"

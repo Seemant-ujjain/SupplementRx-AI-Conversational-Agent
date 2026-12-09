@@ -1,27 +1,29 @@
 # Neo4j integration
 
-Status (December 8, 2026): AuraDB connection, import and remote validation completed. All 35,998 nodes and 74,122 relationships match the frozen export. Thirteen representative read-only query tests passed. Retrieval-to-Neo4j integration is not yet implemented.
+Status (December 8, 2026): AuraDB connection, import and remote validation completed. All 35,998 nodes and 74,122 relationships match the frozen export. Thirteen representative read-only query tests passed. The local chat backend uses the same instance for read-only evidence lookups.
 
 ## Setup
 
-Use a Python 3.12+ environment (the existing search environment is suitable):
+From the repository root, install the driver into the existing Python 3.12 search environment:
 
 ```sh
-python -m pip install -r requirements-neo4j.txt
+uv pip install --python backend/supplementsrx_env/bin/python -r backend/requirements-neo4j.txt
 ```
 
-Copy `.env.example` to `.env` only if `.env` does not exist; otherwise edit the existing file. Obtain authorized connection credentials from the instance administrator and enter the supplied URI, username and password locally. Do not assume the username is `neo4j`. Never commit credentials. Environment variables override `.env`; use the encrypted `neo4j+s://` URI and the actual database name (default `neo4j`). Console invitations and Python database credentials are separate access mechanisms.
+At the repository root, copy `.env.example` to `.env` only if `.env` does not exist; otherwise edit the existing file. Obtain authorized connection credentials from the instance administrator and enter the supplied URI, username and password locally. Do not assume the username is `neo4j`. Never commit credentials. Environment variables override `.env`; use the encrypted `neo4j+s://` URI and the actual database name (default `neo4j`). Console invitations and Python database credentials are separate access mechanisms.
 
 ## Connect to the existing team database
 
 No reimport is needed. From the project root:
 
 ```sh
-python scripts/neo4j_kg.py connect
-python scripts/test_neo4j_queries.py
+backend/supplementsrx_env/bin/python backend/scripts/neo4j_kg.py connect
+backend/supplementsrx_env/bin/python backend/scripts/test_neo4j_queries.py
 ```
 
 The first command should return `status: connected` and `writes: false`. The second runs 13 read-only graph tests, compares results with the local frozen export, and refreshes the query report/examples. It does not run MedCPT, FAISS or the LLM.
+
+These maintenance commands use the Neo4j Bolt driver. The chat backend also supports the Aura HTTPS Query API when Bolt routing is unavailable. See the [local app instructions](../../README.md#run-the-chat-app-locally) to start the backend and verify it against the populated instance.
 
 For Python 3.13 installed from python.org on macOS, a certificate verification failure may be resolved by running `/Applications/Python 3.13/Install Certificates.command`, then retrying. Keep certificate verification enabled; persistent failures require checking the local trust/network configuration.
 
@@ -30,10 +32,10 @@ For Python 3.13 installed from python.org on macOS, a certificate verification f
 From the project root, using that environment:
 
 ```sh
-python scripts/neo4j_kg.py plan --report reports/neo4j_import_plan.json
-python scripts/neo4j_kg.py connect
-python scripts/neo4j_kg.py import --report reports/neo4j_import_result.json
-python scripts/neo4j_kg.py validate --report reports/neo4j_validation.json
+backend/supplementsrx_env/bin/python backend/scripts/neo4j_kg.py plan --report backend/reports/neo4j_import_plan.json
+backend/supplementsrx_env/bin/python backend/scripts/neo4j_kg.py connect
+backend/supplementsrx_env/bin/python backend/scripts/neo4j_kg.py import --report backend/reports/neo4j_import_result.json
+backend/supplementsrx_env/bin/python backend/scripts/neo4j_kg.py validate --report backend/reports/neo4j_validation.json
 ```
 
 - `plan` is offline, uses only the standard library, and validates the frozen source package and evidence before producing an import plan.
@@ -75,13 +77,13 @@ MATCH (p:ProductLabel)-[r]->(linked)
 RETURN p.id, type(r), linked.id, r.evidence_ids LIMIT 10;
 ```
 
-Structural/source consistency is not clinical approval. Search-to-graph integration is a subsequent task.
+Structural and source consistency checks establish graph integrity. Claim review status remains available in the API.
 
 ## Test evidence and next owner
 
 - [Import report](../reports/neo4j_import_result.json): every imported node/relationship checked against the frozen export, including original JSON and evidence IDs.
 - [Node completeness](../reports/neo4j_node_completeness.json): all 35,998 nodes are nonempty; no missing IDs/types/evidence IDs or invalid/entirely empty source JSON. Individual missing fields are not import failures or clinical completeness guarantees.
 - [Query report](../reports/neo4j_query_tests.json) and [copyable queries](../reports/neo4j_query_examples.cypher): DSLD ingredients/servings/statements; NatMed claims/excerpts/passages; terminology mappings; Reddit sources/replies/threads; missing-ID behavior. In Aura Query, run each `:param` command separately before its associated query.
-- The backend owner should use each search chunk's `kg_node_id` (and applicable `parent_node_id`/`linked_node_ids`) to look up Neo4j's `id` property. A derived `chunk_id` such as `...#p0` is not itself a graph node ID. Use parameterized, bounded queries and preserve confidence and review status.
+- The chat backend uses each search chunk's `kg_node_id` and applicable `parent_node_id` / `linked_node_ids` to look up Neo4j's `id` property with bounded, parameterized reads. A derived `chunk_id` such as `...#p0` identifies a text chunk.
 - Search models and generated indexes remain local/Git-ignored: share them through an agreed artifact channel or rebuild them using the search setup. The database does not contain embeddings. Existing search compatibility and duplicate-collapsing issues still need resolution; these graph tests do not validate search behavior.
-- Neo4j connection/import is complete. Backend/frontend development, retrieval integration and LLM evaluation belong to subsequent team work.
+- The local app combines search, graph context, and ASU model access. Its end-to-end clinical evaluation remains future work.

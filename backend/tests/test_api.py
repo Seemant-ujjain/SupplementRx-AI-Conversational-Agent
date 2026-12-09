@@ -1,12 +1,14 @@
 """API checks that do not load MedCPT or contact Neo4j."""
 import os
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from fastapi.testclient import TestClient
 
-from api.app import app, hit_payload, json_safe
-from api.graph import check_node_id
+from backend.app import app, hit_payload, json_safe
+from backend.graph.client import check_node_id
 
 
 class ApiTests(unittest.TestCase):
@@ -23,7 +25,8 @@ class ApiTests(unittest.TestCase):
                 os.environ[name] = value
 
     def test_health_without_indexes(self):
-        response = self.client.get("/health")
+        with TemporaryDirectory() as directory, patch("backend.app.ROOT", Path(directory)):
+            response = self.client.get("/health")
         self.assertEqual(response.status_code, 200)
         body = response.json()
         self.assertEqual(body["status"], "ok")
@@ -39,7 +42,8 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(response.status_code, 422)
 
     def test_search_is_unavailable_until_indexes_exist(self):
-        response = self.client.post("/v1/search", json={"query": "melatonin for jet lag"})
+        with TemporaryDirectory() as directory, patch("backend.app.ROOT", Path(directory)):
+            response = self.client.post("/v1/search", json={"query": "melatonin for jet lag"})
         self.assertEqual(response.status_code, 503)
         self.assertIn("setup.sh", response.json()["detail"])
 
@@ -63,7 +67,7 @@ class ApiTests(unittest.TestCase):
                     "same_text": [],
                 }]}
 
-        with patch("api.app.get_searcher", return_value=Dummy()):
+        with patch("backend.app.get_searcher", return_value=Dummy()):
             response = self.client.post("/v1/search", json={"query": "melatonin for jet lag", "sources": ["natmed"]})
         self.assertEqual(response.status_code, 200, response.text)
         hit = response.json()["results"]["natmed"][0]

@@ -2,15 +2,67 @@
 
 The POC graph is constructed for the ten supplement categories: Magnesium, Vitamin D, Ashwagandha, Melatonin, Omega-3, Vitamin B12, Iron, Turmeric, Probiotics and Creatine. It combines DSLD, PubChem, RxNorm, MeSH, NatMed and Reddit.
 
-**Latest graph: [full-graph-concepts-v1-08c99550a0fa0f86aca9](data/graph/full-graph-concepts-v1-08c99550a0fa0f86aca9/).** It contains **35,998 nodes, 74,122 relationships, 16 node types and 33 relationship types**. It is imported and validated in Neo4j AuraDB; [keyword and semantic search](#search-the-evidence) is available locally. Connecting search to Neo4j context and conversational answering remains future work.
+**Latest graph: [full-graph-concepts-v1-08c99550a0fa0f86aca9](backend/data/graph/full-graph-concepts-v1-08c99550a0fa0f86aca9/).** It contains **35,998 nodes, 74,122 relationships, 16 node types and 33 relationship types**. The local chat app uses [keyword and semantic evidence search](#search-the-evidence), read-only Neo4j Aura queries, and ASU Research Computing's OpenAI-compatible chat endpoint.
+
+## Run the chat app locally
+
+`backend/` contains the FastAPI routes, chat logic, model client, and `graph/` integration. `frontend/` contains the React app and Vite proxy. The backend also owns `scripts/` (search and graph tooling), `data/` (local evidence and graph artifacts), and its tests, notebooks, and documentation. Aura hosts the live graph. The search indexes and frozen source package are stored locally under `backend/data/`.
+
+Use Python 3.12 and Node.js 22.12 or newer. Fill in the root `.env` using `.env.example` as a template. Include your Aura instance settings and database name, your ASU Research Computing API key, and the exact model ID from Voyager. [Aura setup](backend/docs/neo4j_setup.md) · [ASU Research Computing API](https://docs.rc.asu.edu/ai/api/)
+
+From the repository root, start the backend in the first terminal:
+
+```sh
+./backend/run.sh
+```
+
+The launcher creates the Python environment, installs dependencies, downloads MedCPT, and builds the local indexes when needed. Subsequent starts reuse the prepared environment and indexes. If `.env` is missing, it creates the template copy. Fill it in and restart to enable Aura and ASU access. Open **http://127.0.0.1:8000/docs** for the API explorer.
+
+In a second terminal, start the React, Tailwind CSS, and TypeScript frontend.
+
+```sh
+cd frontend
+npm ci
+npm run dev
+```
+
+Open **http://127.0.0.1:5173**. The Vite proxy forwards chat requests to the API on port 8000. If you use a different backend port, set `SUPPLEMENTRX_API_URL` when starting Vite. Conversations live in the open tab's memory. The UI shows the safety state with each answer and opens cited sources from the transcript.
+
+Try `Could my supplement interact with my prescription?` to see the clarification flow. Then name the supplement and medication. The assistant can surface available warnings and asks you to consult a pharmacist about personal medication decisions. An empty graph result cannot establish safety. The demo uses scoped supplement and medication matching and has incomplete interaction coverage.
+
+### API routes
+
+| Route | Purpose |
+|---|---|
+| `GET /health` | Local API and dependency configuration status. |
+| `GET /v1/models` | OpenAI-format model listing for the `supplementrx` alias. |
+| `POST /v1/chat/completions` | OpenAI-format, non-streaming chat completions. |
+| `POST /v1/search` | Existing source-specific ranked evidence search. |
+| `GET /v1/graph/node?id=…` | Existing read-only lookup by a stable KG node ID. |
+
+```sh
+curl -fsS http://127.0.0.1:8000/v1/chat/completions \
+  -H 'Content-Type: application/json' \
+  -d '{"model":"supplementrx","messages":[{"role":"user","content":"What serving size is listed for Creatine ATP SX-7 (DSLD label 38826)?"}],"stream":false}'
+```
+
+Standard clients read the answer from `choices[0].message.content`. The frontend also reads the `supplementrx` extension for the safety state and citations. Send up to 20 completed turns plus the current question, alternating user and assistant messages and ending with a user message. The limit is 41 messages and 48,000 characters total. Use `stream: false`. The backend resolves follow-ups from this window and sends only structured topic and intent context to the model for citation selection. Starting a new chat starts a new window.
+
+`backend/graph/` handles Aura reads. With the default `NEO4J_TRANSPORT=auto`, Aura hosts use the encrypted HTTPS Query API. You can set `NEO4J_TRANSPORT=bolt` to use the encrypted driver connection for Aura.
+
+The backend checks urgent exposures, personalized dosing, and insufficient details before model access. The model selects among verified evidence IDs for eligible questions. Verified label statements and interaction warnings are selected directly from the matched records. The server preserves pending NatMed review status and flags gaps in interaction coverage. The local demo has not undergone clinical validation.
+
+For a fast evidence selector on ASU Research Computing, use `ASU_LLM_MODEL=qwen36-27b` with `ASU_LLM_REASONING_EFFORT=none` if your Voyager account lists that model. Leaving the reasoning setting blank uses the selected model's default. Restart the backend after editing `.env`. [ASU model capabilities](https://docs.rc.asu.edu/ai/api/chat/)
+
+Run backend tests with `backend/supplementsrx_env/bin/python -m unittest discover -s backend/tests`. Build the frontend with `npm run build` from `frontend/`.
 
 ## Neo4j connection and import — completed
 
-- **Imported and validated (December 8, 2026):** all 35,998 nodes and 74,122 relationships match the frozen export's IDs, types, endpoints and imported properties. [Import report](reports/neo4j_import_result.json).
-- **Nonempty nodes:** all nodes have IDs, types, evidence IDs and nonempty source properties. Individual unknown fields remain preserved; 26,940 nodes have at least one empty/null top-level source field. [Completeness report](reports/neo4j_node_completeness.json).
-- **Query tests:** 13 read-only cases passed across DSLD, NatMed, PubChem/RxNorm/MeSH, Reddit and missing-ID handling. These are graph-query checks, not clinical approval or end-to-end search evaluation. [Results](reports/neo4j_query_tests.json) · [Aura examples](reports/neo4j_query_examples.cypher).
-- **Team access:** follow the [connection guide](docs/neo4j_setup.md); existing database users do not need to reimport. Credentials belong in a local, Git-ignored `.env`.
-- **Still separate:** embeddings/FAISS/BM25 and evidence-pointer files remain local. Raw data, frozen KG and pending review states are unchanged. The backend team will connect search-result graph IDs to Neo4j and integrate the LLM.
+- **Imported and validated (December 8, 2026):** all 35,998 nodes and 74,122 relationships match the frozen export's IDs, types, endpoints and imported properties. [Import report](backend/reports/neo4j_import_result.json).
+- **Nonempty nodes:** all nodes have IDs, types, evidence IDs and nonempty source properties. Individual unknown fields remain preserved; 26,940 nodes have at least one empty/null top-level source field. [Completeness report](backend/reports/neo4j_node_completeness.json).
+- **Query tests:** 13 read-only cases passed across DSLD, NatMed, PubChem/RxNorm/MeSH, Reddit and missing-ID handling. These are graph-query checks, not clinical approval or end-to-end search evaluation. [Results](backend/reports/neo4j_query_tests.json) · [Aura examples](backend/reports/neo4j_query_examples.cypher).
+- **Team access:** follow the [connection guide](backend/docs/neo4j_setup.md); existing database users do not need to reimport. Credentials belong in a local, Git-ignored `.env`.
+- **Local evidence artifacts:** embeddings, FAISS, BM25, and the evidence-pointer files are stored alongside the backend. Chat resolves search-result graph IDs against the Aura snapshot.
 
 ## Search the evidence
 
@@ -28,13 +80,13 @@ The POC graph is constructed for the ten supplement categories: Magnesium, Vitam
 3. Set up once. This installs the libraries, prepares the text, downloads the MedCPT models (about 1.6 GB on disk) and builds the indexes. It took 12 minutes on an M4 Mac; expect longer without a GPU. It is safe to rerun if interrupted.
 
    ```sh
-   ./setup.sh
+   ./backend/setup.sh
    ```
 
 4. Search:
 
    ```sh
-   ./search
+   ./backend/search
    ```
 
 5. Check that it works: type `melatonin for jet lag`. The first NatMed result should be `Melatonin | effectiveness | Jet lag…` with a strong match. Type `:quit` to leave.
@@ -42,9 +94,9 @@ The POC graph is constructed for the ten supplement categories: Magnesium, Vitam
 Other ways to search:
 
 ```sh
-./search "can I take turmeric with warfarin"          # one question
-./search "melatonin for jet lag" --source natmed -k 5 # one source, five results
-./search --help                                       # every option
+./backend/search "can I take turmeric with warfarin"          # one question
+./backend/search "melatonin for jet lag" --source natmed -k 5 # one source, five results
+./backend/search --help                                       # every option
 ```
 
 At the prompt: `:source natmed`, `:k 10`, `:full on`, `:compare`, `:scores on`, `:quit`.
@@ -52,11 +104,12 @@ At the prompt: `:source natmed`, `:k 10`, `:full on`, `:compare`, `:scores on`, 
 - **What it does:** finds source text with BM25 and MedCPT + FAISS, merges them with Reciprocal Rank Fusion, then reorders with the MedCPT cross-encoder. NatMed, DSLD and Reddit are searched separately. It does not generate answers or check safety.
 - **Match label:** strong (10 or more), moderate (0 to 10), weak (below 0). Rough guide to relevance only; it says nothing about medical truth and must not be used as a safety or abstention rule.
 - **Important results can rank below the top 3.** Use `-k 10`. Safety checks should read every interaction in the graph instead of relying on top results.
-- **After the graph or preparation code changes:** `rm -rf data/retrieval data/embeddings && ./setup.sh`. Both folders are generated, contain licensed NatMed text, and are git-ignored; do not commit them.
-- **"Search is not set up on this computer yet":** run `./setup.sh`. **"Permission denied":** run `chmod +x search setup.sh backend`.
+- **After the graph or preparation code changes:** `rm -rf backend/data/retrieval backend/data/embeddings && ./backend/setup.sh`. Both folders are generated, contain licensed NatMed text, and are git-ignored; do not commit them.
+- **"Search is not set up on this computer yet":** run `./backend/setup.sh`. **"Permission denied":** run `chmod +x backend/search backend/setup.sh backend/run.sh`.
 - **Windows (not tested):** use WSL and the steps above, or run these natively after step 2:
 
 ```bat
+cd backend
 py -3.12 -m venv supplementsrx_env
 supplementsrx_env\Scripts\python -m pip install -r requirements-search.txt
 supplementsrx_env\Scripts\python scripts\prepare_indexing_inputs.py
@@ -64,7 +117,7 @@ supplementsrx_env\Scripts\python scripts\build_search_index.py
 supplementsrx_env\Scripts\python scripts\search.py
 ```
 
-Code: `scripts/prepare_indexing_inputs.py` and `scripts/prepare_terminology_lookup.py` (prepare text), `scripts/build_search_index.py` (indexes), `scripts/retrieval.py` (search methods), `scripts/search.py` (command line).
+Code: `backend/scripts/prepare_indexing_inputs.py` and `backend/scripts/prepare_terminology_lookup.py` (prepare text), `backend/scripts/build_search_index.py` (indexes), `backend/scripts/retrieval.py` (search methods), `backend/scripts/search.py` (command line).
 
 **Known limitations**
 
@@ -76,29 +129,13 @@ Code: `scripts/prepare_indexing_inputs.py` and `scripts/prepare_terminology_look
 
 ## Backend API
 
-The local server is [FastAPI](https://github.com/fastapi/fastapi) (MIT license) with [Uvicorn](https://github.com/encode/uvicorn). The graph client is the open-source [Neo4j Python driver](https://github.com/neo4j/neo4j-python-driver). Nothing here is a paid API product. The process runs on the computer that starts it and listens on `127.0.0.1` only.
-
-It returns source passages and graph records. It does not generate answers.
-
-**Run it on a new computer**
-
-```sh
-git clone https://github.com/Seemant-ujjain/SupplementRx-AI-Conversational-Agent.git
-cd SupplementRx-AI-Conversational-Agent
-python3 -m pip install -r requirements-api.txt
-cp .env.example .env
-# Put the team Neo4j URI, username, password, and database name in .env.
-# Send those values separately. Do not commit .env.
-./backend
-```
-
-Then open [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs). `GET /health` should show `"status": "ok"`.
+Start the FastAPI server with [the backend instructions above](#run-the-chat-app-locally). It listens on `127.0.0.1`. `GET /health` should show `"status": "ok"`.
 
 - `GET /health` — whether the search indexes and Neo4j settings are present.
-- `POST /v1/search` — body `{"query":"melatonin for jet lag","sources":["natmed"],"k":5}`. `mode` is `bm25`, `dense`, or `hybrid`. Results keep `chunk_id` separate from `kg_node_id`. This returns 503 until `./setup.sh` has built the indexes.
+- `POST /v1/search` — body `{"query":"melatonin for jet lag","sources":["natmed"],"k":5}`. `mode` is `bm25`, `dense`, or `hybrid`. Results keep `chunk_id` separate from `kg_node_id`. This returns 503 until `./backend/setup.sh` has built the indexes.
 - `GET /v1/graph/node?id=<kg_node_id>` — the node and a bounded set of relationships. A chunk id containing `#` is rejected.
 
-On macOS, if Python was installed from python.org and Neo4j fails with a certificate error, run that Python's `Install Certificates.command`, then start `./backend` again. Certificate checks stay enabled.
+On macOS, if Python was installed from python.org and Neo4j fails with a certificate error, run that Python's `Install Certificates.command`, then start `./backend/run.sh` again. Certificate checks stay enabled.
 
 Set `"include_graph": true` on a search request to attach Neo4j records for each hit's `kg_node_id`, `parent_node_id`, and `linked_node_ids`.
 
@@ -111,24 +148,24 @@ Set `"include_graph": true` on a search request to attach Neo4j records for each
 | Latest graph `provenance/evidence.jsonl` | Source/decision evidence and file pointers |
 | Latest graph `review/` | Mapping decisions, exclusions and unresolved issues |
 | Latest graph manifests and validation report | Version, file integrity, lineage and validation |
-| [Release records](data/graph/poc-concepts-release-v1-9250419f3c2fc93805f9/) | Freeze reference for this graph |
-| [Current schema reference](schemas/current_kg_reference.json) | All node/relationship types, CSV columns, observed endpoint types and semantics |
-| [Package inventory](reports/kg_handoff_file_list.json) / [path list](reports/kg_handoff_file_list.txt) | 479 data/schema files, about 500.5 MB, needed for the evidence-preserving handoff |
-| Referenced `data/raw/` and `data/processed/` files | Resolve citations, original values, text spans and mapping decisions |
+| [Release records](backend/data/graph/poc-concepts-release-v1-9250419f3c2fc93805f9/) | Freeze reference for this graph |
+| [Current schema reference](backend/schemas/current_kg_reference.json) | All node/relationship types, CSV columns, observed endpoint types and semantics |
+| [Package inventory](backend/reports/kg_handoff_file_list.json) / [path list](backend/reports/kg_handoff_file_list.txt) | 479 data/schema files, about 500.5 MB, needed for the evidence-preserving handoff |
+| Referenced `backend/data/raw/` and `backend/data/processed/` files | Resolve citations, original values, text spans and mapping decisions |
 
-Keep relative paths intact. The 479-file inventory covers selected data and the current schema reference; this README, validator and inventory files are additional support files. Existing collection files on `main` are retained; not every existing repository file is part of the handoff inventory.
+Paths inside the handoff inventory and manifests are relative to `backend/`. Keep those paths intact. The 479-file inventory covers selected data and the current schema reference; this README, validator and inventory files are additional support files. Existing collection files on `main` are retained; not every existing repository file is part of the handoff inventory.
 
 ## Validate locally
 
 From the repository root, using Python 3 and its standard library:
 
 ```sh
-python3 scripts/validate_kg_handoff.py
+python3 backend/scripts/validate_kg_handoff.py
 ```
 
 The validator checks selected-file hashes, graph counts, unique IDs, endpoints, evidence references, **64,312 source pointers**, **1,269 claim excerpts**, and **2,923 field-support anchors**. It does not need the development virtual environment, earlier graph builds or exploratory notebooks.
 
-Only `schemas/current_kg_reference.json` is included on `main`. The six historical processing/mapping specifications remain on `preprocessing-kg-schema`; their frozen lineage references are intentionally preserved.
+Only `backend/schemas/current_kg_reference.json` is included on `main`. The six historical processing/mapping specifications remain on `preprocessing-kg-schema`; their frozen lineage references are intentionally preserved.
 
 The graph's `input_manifest.json` records historical build lineage. Some build-time inputs are intentionally excluded from this consumption package; rebuilding all stages requires the development branch. Structural/source-support validation is not clinical approval.
 
@@ -136,7 +173,7 @@ The graph's `input_manifest.json` records historical build lineage. Some build-t
 
 - Node columns: `id`, `type`, `properties_json`, `evidence_ids`.
 - Relationships also contain `start_id`, `end_id`, `mapping_id` and `confidence`.
-- In CSV files, parse `properties_json` and `evidence_ids` as JSON. In Neo4j, `properties_json` remains lossless JSON text, `evidence_ids` is a native list, and eligible simple source fields are exposed with `source_` prefixes. See the [import representation](docs/neo4j_setup.md#storage-and-semantics).
+- In CSV files, parse `properties_json` and `evidence_ids` as JSON. In Neo4j, `properties_json` remains lossless JSON text, `evidence_ids` is a native list, and eligible simple source fields are exposed with `source_` prefixes. See the [import representation](backend/docs/neo4j_setup.md#storage-and-semantics).
 - Example: an Ashwagandha root-extract occurrence can `DENOTES_CONCEPT` the RxNorm root-extract concept (1309279). The occurrence retains KSM-66/withanolide details; the link does not assert exact material or branded-product equivalence.
 - The graph preserves all 400 DSLD labels and 6,462 captured statements, including marketing/disclaimers, as attributed source text.
 
@@ -178,7 +215,7 @@ The graph's `input_manifest.json` records historical build lineage. Some build-t
 
 - The `preprocessing-kg-schema` branch retains construction notebooks, scripts, historical snapshots, audits and retrieval experiments. This handoff does not merge that branch wholesale.
 - Earlier Python retrieval evaluations used a previous graph and supplied categories/IDs, not general LLM answering; they do not establish this graph's clinical accuracy or end-to-end performance.
-- Completed separately: local BM25/MedCPT/FAISS/reranking implementation and validated Neo4j import. Next for the backend team: resolve search compatibility/duplicate-collapsing issues, connect search IDs to bounded graph queries, evaluate retrieval, and integrate the open-source LLM with citations and abstention. No embedding regeneration is required solely because the KG is now in Neo4j.
+- Built for the demo: local BM25/MedCPT/FAISS/reranking, validated Neo4j import, and chat combining bounded graph lookups with ASU model access, citations, and abstention. A held-out end-to-end evaluation and review of search deduplication remain useful follow-up work. Existing embeddings work with the matching frozen Aura snapshot.
 - Louvain is a separate broad-query experiment. Question-aware R-GCN ranking is an optional extension requiring checked training preferences and comparison against text/evidence baselines.
 - Further mappings can be addressed when evaluation identifies consequential gaps; no complete manual resolution of the pending pool is required before the POC.
 

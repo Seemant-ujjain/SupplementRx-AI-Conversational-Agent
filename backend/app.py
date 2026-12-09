@@ -1,24 +1,27 @@
-"""SupplementRx backend API.
-
-Retrieves source text with the local search indexes. It does not write answers or
-judge safety. Optional Neo4j lookups use graph node ids, never chunk ids.
-
-    python -m uvicorn api.app:app --host 127.0.0.1 --port 8000
-"""
-import sys
+"""SupplementRx API for evidence search, graph lookup, and guarded chat."""
+import os
 import threading
+import time
+from contextlib import asynccontextmanager
 from pathlib import Path
+from uuid import uuid4
 
 from dotenv import load_dotenv
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi.exception_handlers import request_validation_exception_handler
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-load_dotenv(ROOT / ".env", override=False)
+from .chat import ChatUnavailable, answer_chat
+from .graph import client as graph_api
+from .openai_api import CHAT_PATH, MODEL_ID, ChatCompletion, ChatCompletionRequest
+from .retriever import rank
 
-from . import graph as graph_api
+ROOT = Path(__file__).resolve().parent
+load_dotenv(ROOT.parent / ".env", override=False)
+os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
 DISCLAIMER = (
     "Retrieved source text only. This does not generate an answer or check safety. "
@@ -30,10 +33,20 @@ SOURCES = ("natmed", "dsld", "reddit")
 _searcher = None
 _search_lock = threading.Lock()
 
+
+@asynccontextmanager
+async def lifespan(_app):
+    try:
+        yield
+    finally:
+        graph_api.close()
+
+
 app = FastAPI(
     title="SupplementRx API",
-    version="0.1.0",
-    description=DISCLAIMER,
+    version="0.2.0",
+    description="Source-specific search, graph lookups, and evidence-grounded supplement chat.",
+    lifespan=lifespan,
 )
 app.add_middleware(
     CORSMiddleware,
@@ -46,7 +59,7 @@ app.add_middleware(
 def search_status():
     runs = sorted(p for p in (ROOT / "data/embeddings").glob("medcpt-bm25-v1-*") if p.is_dir())
     if len(runs) != 1 or not (runs[0] / "manifest.json").is_file():
-        return {"ready": False, "reason": "Search indexes are not built. Run ./setup.sh."}
+        return {"ready": False, "reason": "Search indexes are not built. Run ./backend/setup.sh from the repository root."}
     return {"ready": True, "run": runs[0].name}
 
 
@@ -57,7 +70,7 @@ def get_searcher():
         raise HTTPException(status_code=503, detail=status["reason"])
     with _search_lock:
         if _searcher is None:
-            import retrieval
+            from .scripts import retrieval
             try:
                 _searcher = retrieval.Searcher()
             except SystemExit as error:
@@ -124,8 +137,8 @@ def attach_graph(hits):
                 continue
             try:
                 seen[node_id] = graph_api.lookup(node_id, limit=10)
-            except Exception as error:
-                seen[node_id] = {"id": node_id, "error": str(error)}
+            except Exception:
+                seen[node_id] = {"id": node_id, "error": "Neo4j lookup failed."}
     return {"available": True, "nodes": seen}
 
 
@@ -170,6 +183,9 @@ def health():
         "status": "ok",
         "search": search_status(),
         "graph": {"configured": graph_api.configured()},
+        "chat": {"configured": all(os.environ.get(key) for key in (
+            "ASU_LLM_BASE_URL", "ASU_LLM_API_KEY", "ASU_LLM_MODEL",
+        ))},
     }
 
 
@@ -177,7 +193,7 @@ def health():
 def search(body: SearchRequest):
     searcher = get_searcher()
     try:
-        found = searcher.search(body.query, body.mode, body.sources, body.k, body.rerank)
+        found = rank(searcher, body.query, body.mode, body.sources, body.k, body.rerank)
     except ValueError as error:
         raise HTTPException(status_code=400, detail=str(error)) from error
     results = {
@@ -214,10 +230,68 @@ def graph_node(
         )
     try:
         node = graph_api.lookup(id, limit=limit)
-    except RuntimeError as error:
-        raise HTTPException(status_code=503, detail=str(error)) from error
     except Exception as error:
-        raise HTTPException(status_code=503, detail=f"Neo4j lookup failed: {error}") from error
+        raise HTTPException(status_code=503, detail="Neo4j lookup failed.") from error
     if node is None:
         raise HTTPException(status_code=404, detail="Graph node not found.")
     return json_safe(node)
+
+
+def completion_error(status, message, code, param=None, kind="invalid_request_error"):
+    return JSONResponse(
+        status_code=status,
+        content={"error": {"message": message, "type": kind, "param": param, "code": code}},
+    )
+
+
+@app.exception_handler(RequestValidationError)
+async def invalid_request(request: Request, error: RequestValidationError):
+    if request.url.path.rstrip("/") != CHAT_PATH:
+        return await request_validation_exception_handler(request, error)
+    first = error.errors()[0]
+    field = ".".join(str(part) for part in first["loc"][1:]) if first["type"] != "extra_forbidden" else None
+    return completion_error(400, first["msg"], "invalid_request", field or None)
+
+
+@app.get("/v1/models")
+def list_models():
+    return {
+        "object": "list",
+        "data": [{"id": MODEL_ID, "object": "model", "created": 0, "owned_by": "supplementrx"}],
+    }
+
+
+@app.post(CHAT_PATH, response_model=ChatCompletion)
+def complete_chat(body: ChatCompletionRequest):
+    if body.stream:
+        return completion_error(400, "This endpoint supports stream=false.", "unsupported_value", "stream")
+    if body.model not in {MODEL_ID, os.environ.get("ASU_LLM_MODEL")}:
+        return completion_error(404, "Select a model from GET /v1/models.", "model_not_found", "model")
+    try:
+        result = answer_chat(
+            messages=[message.model_dump() for message in body.messages],
+            get_searcher=get_searcher,
+            graph_context=graph_api.chat_context,
+        )
+    except ChatUnavailable as error:
+        return completion_error(503, str(error), "service_unavailable", kind="server_error")
+    except HTTPException:
+        return completion_error(503, "Evidence search is unavailable.", "search_unavailable", kind="server_error")
+    except Exception:
+        return completion_error(500, "SupplementRx could not complete the request.", "internal_error", kind="server_error")
+    return {
+        "id": f"chatcmpl-{uuid4().hex}",
+        "object": "chat.completion",
+        "created": int(time.time()),
+        "model": body.model,
+        "choices": [{
+            "index": 0,
+            "message": {"role": "assistant", "content": result["answer"]},
+            "finish_reason": "stop",
+        }],
+        "supplementrx": {
+            "status": result["status"],
+            "safety": result["safety"],
+            "citations": result["citations"],
+        },
+    }

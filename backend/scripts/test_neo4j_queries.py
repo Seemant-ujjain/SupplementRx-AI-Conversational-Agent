@@ -35,7 +35,7 @@ def main():
         ('Reddit replies', 'REPLY_TO', 'RedditComment', None, None),
         ('Reddit thread context', 'IN_THREAD', 'RedditComment', 'RedditPost', None),
     ]
-    load_dotenv(ROOT/'.env', override=False)
+    load_dotenv(ROOT.parent/'.env', override=False)
     results = []
     with GraphDatabase.driver(os.environ['NEO4J_URI'], auth=(os.environ['NEO4J_USERNAME'], os.environ['NEO4J_PASSWORD'])) as driver:
         with driver.session(database=os.environ.get('NEO4J_DATABASE', 'neo4j'), default_access_mode='READ') as session:

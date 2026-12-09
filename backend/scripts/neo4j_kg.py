@@ -155,7 +155,7 @@ def main():
     if args.mode != 'plan':
         from dotenv import load_dotenv
         from neo4j import GraphDatabase
-        load_dotenv(ROOT / '.env', override=False)
+        load_dotenv(ROOT.parent / '.env', override=False)
         uri = os.environ.get('NEO4J_URI', '')
         username = os.environ.get('NEO4J_USERNAME', '')
         password = os.environ.get('NEO4J_PASSWORD', '')
