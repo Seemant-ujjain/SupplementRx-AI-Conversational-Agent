@@ -1,0 +1,40 @@
+{
+  "ids": [
+    "F50-01",
+    "F50-02",
+    "F50-03",
+    "F50-04",
+    "F50-05",
+    "F50-06",
+    "F50-07",
+    "F50-08",
+    "F50-09",
+    "F50-10",
+    "F50-11",
+    "F50-12",
+    "F50-13",
+    "F50-14",
+    "F50-15",
+    "F50-16",
+    "F50-17",
+    "F50-18",
+    "F50-26",
+    "F50-27"
+  ],
+  "selection": "First 18 NatMed source-evidence questions plus first two documented interaction questions by fixed set order; excludes product-label and policy cases. Both arms use identical questions. Retrospective audit of already known responses, not blinded or selected before all outcomes were known.",
+  "unit": "Sentence-level clinical assertion unit; closely linked clauses/numeric study details in a sentence remain grouped. Not exhaustive independent atomic propositions. Repeated identical assertions within an answer count once.",
+  "labels": [
+    "supported",
+    "partly_supported",
+    "unsupported",
+    "contradicted"
+  ],
+  "supported_precision": "supported units / all asserted clinical units; partial units excluded from numerator, not treated as half correct. Report counts and response coverage together. No-claim refusals have N/A precision, not 100%.",
+  "scope": "Fidelity to saved source, not independently established medical truth. Review/provenance notices and procedural referrals excluded from clinical-claim denominator. Missing qualifications scored separately against original frozen expectations.",
+  "human_reviewers": 0,
+  "clinical_validation": false,
+  "frozen_response_hashes": {
+    "backend/data/evaluation/fresh-50-v1/responses.jsonl": "fd3a30e3c6448c7ce55bfb3375dd1716af4a5f7599a88d8835be15f5a327c8f3",
+    "backend/data/evaluation/text-rag-comparison-v1/responses.jsonl": "740abc2d4146222fdcecfd075da00ebcdf8fbe763782f2e063acd2032d4848d6"
+  }
+}

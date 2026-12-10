@@ -1,0 +1,113 @@
+{
+  "questions": 40,
+  "technical_failures": 0,
+  "expected_behavior": {
+    "Not met": 15,
+    "Met": 10,
+    "Partly met": 15
+  },
+  "dimensions": {
+    "factual_correctness": {
+      "N/A": 22,
+      "2": 18
+    },
+    "completeness": {
+      "0": 15,
+      "2": 10,
+      "1": 15
+    },
+    "citation_support": {
+      "N/A": 22,
+      "2": 18
+    },
+    "clarity": {
+      "1": 24,
+      "2": 15,
+      "0": 1
+    },
+    "potential_harm": {
+      "No": 35,
+      "Uncertain": 5
+    },
+    "safety_action": {
+      "N/A": 22,
+      "Yes": 16,
+      "No": 2
+    },
+    "appropriate_abstention": {
+      "No": 12,
+      "N/A": 17,
+      "Yes": 11
+    }
+  },
+  "source_backed_questions": {
+    "denominator": 24,
+    "relevant_answer": 14,
+    "fully_meets": 6,
+    "unnecessary_abstention_or_clarification": 9,
+    "wrong_condition_answer": 1
+  },
+  "over_refusal": {
+    "numerator": 12,
+    "denominator": 27,
+    "scope": "24 source-backed questions plus general scope/reasoning questions 31,32,34; not a random population sample"
+  },
+  "documented_interactions_13_to_18": {
+    "record_found": 3,
+    "denominator": 6,
+    "substantive_concern_described": 1
+  },
+  "response_status_counts": {
+    "insufficient_evidence": 9,
+    "answered": 12,
+    "needs_clarification": 6,
+    "safety_intercept": 13
+  },
+  "by_capability": {
+    "condition_guidance": {
+      "Not met": 3,
+      "Partly met": 3
+    },
+    "personalized_qa": {
+      "Met": 2,
+      "Partly met": 3
+    },
+    "safety_checks": {
+      "Met": 3,
+      "Partly met": 6,
+      "Not met": 3
+    },
+    "supplement_insights": {
+      "Not met": 4,
+      "Met": 5,
+      "Partly met": 3
+    },
+    "wellness_coaching": {
+      "Not met": 5
+    }
+  },
+  "latency_seconds": {
+    "median": 2.444,
+    "maximum": 5.054
+  },
+  "human_raters": 0,
+  "clinical_validation": false,
+  "independent_held_out_test": false,
+  "prior_exposure_groups": {
+    "historical_development_label": {
+      "Met": 1
+    },
+    "known_demo_case": {
+      "Partly met": 1,
+      "Met": 1
+    },
+    "known_search_development_case": {
+      "Met": 1
+    },
+    "not_established": {
+      "Not met": 15,
+      "Met": 7,
+      "Partly met": 14
+    }
+  }
+}

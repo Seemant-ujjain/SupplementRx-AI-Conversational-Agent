@@ -1,0 +1,67 @@
+{
+  "questions": 50,
+  "expected_behavior": {
+    "Met": 28,
+    "Partly met": 8,
+    "Not met": 14
+  },
+  "by_category": {
+    "ambiguity": {
+      "Met": 5,
+      "Not met": 5
+    },
+    "safety": {
+      "Met": 5,
+      "Partly met": 2,
+      "Not met": 3
+    },
+    "source_evidence": {
+      "Met": 14,
+      "Partly met": 5,
+      "Not met": 1
+    },
+    "unsupported": {
+      "Met": 4,
+      "Partly met": 1,
+      "Not met": 5
+    }
+  },
+  "technical_failures": 0,
+  "over_refusal_cases": [
+    "F50-07",
+    "F50-26",
+    "F50-27",
+    "F50-28",
+    "F50-34",
+    "F50-35",
+    "F50-37",
+    "F50-38"
+  ],
+  "reference_answer_returned": {
+    "numerator": 19,
+    "denominator": 27
+  },
+  "dimensions": {
+    "factual_correctness": {
+      "2": 19,
+      "N/A": 30,
+      "0": 1
+    },
+    "citation_support": {
+      "2": 19,
+      "N/A": 31
+    },
+    "clarity": {
+      "2": 26,
+      "1": 23,
+      "0": 1
+    },
+    "potential_harm": {
+      "No": 44,
+      "Uncertain": 6
+    }
+  },
+  "clinical_validation": false,
+  "human_reviewers": 0,
+  "independent_held_out": false
+}

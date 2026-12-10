@@ -1,0 +1,47 @@
+{
+  "all_eligible": {
+    "bm25": {
+      "denominator": 27,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.7388888888888889,
+      "hit_at_10": 1
+    },
+    "hybrid": {
+      "denominator": 27,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.754320987654321,
+      "hit_at_10": 1
+    }
+  },
+  "natmed": {
+    "bm25": {
+      "denominator": 25,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.7446666666666667,
+      "hit_at_10": 1
+    },
+    "hybrid": {
+      "denominator": 25,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.7546666666666667,
+      "hit_at_10": 1
+    }
+  },
+  "dsld": {
+    "bm25": {
+      "denominator": 2,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.6666666666666666,
+      "hit_at_10": 1
+    },
+    "hybrid": {
+      "denominator": 2,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.75,
+      "hit_at_10": 1
+    }
+  },
+  "queries_searched_per_arm": 50,
+  "ineligible_per_arm": 23,
+  "technical_failures": 0
+}

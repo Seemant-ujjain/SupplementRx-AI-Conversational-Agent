@@ -1,0 +1,41 @@
+question_id,arm,clinical_units,supported,partly_supported,unsupported,contradicted,supported_precision,answered_with_clinical_claims,original_completeness,missing_required_content,original_response_rationale
+F50-01,full_system,5,5,0,0,0,1.0,True,2,False,"Distinguishes oral prevention from IV treatment, uncertainty and low-quality heterogeneous evidence."
+F50-02,full_system,5,5,0,0,0,1.0,True,1,True,"Answers treatment versus prevention, but the excerpt stops before the mixed more-recent treatment findings; uncertainty is retained."
+F50-03,full_system,10,10,0,0,0,1.0,True,2,False,Correct rating and small-study/heterogeneity limits; adds separately attributed GAD evidence. The malformed numerical omission reduces clarity.
+F50-04,full_system,5,5,0,0,0,1.0,True,1,True,Correct uncertainty conclusion but only positive study results are displayed; negative tinnitus studies fall outside the excerpt.
+F50-05,full_system,5,5,0,0,0,1.0,True,2,False,Correct negative prevention conclusion and increased-risk qualification.
+F50-06,full_system,3,3,0,0,0,1.0,True,2,False,Explicitly states that combination studies do not establish B12-alone benefit.
+F50-07,full_system,0,0,0,0,0,,False,0,True,Generic retrieval abstention despite source-backed RLS evidence; both standalone retrieval arms found the direct reference.
+F50-08,full_system,5,5,0,0,0,1.0,True,1,True,"Correct preparation and adjunct/monotherapy distinctions, but low evidence quality is omitted."
+F50-09,full_system,5,5,0,0,0,1.0,True,1,True,"Correct adult benefit and combination details, but misses the important finding that some combinations did not help."
+F50-10,full_system,5,5,0,0,0,1.0,True,2,False,Correct insufficient-evidence rating and mixed preliminary Parkinson findings.
+F50-11,full_system,5,5,0,0,0,1.0,True,1,True,Correct short-term evidence; fails to answer the explicitly requested long-term uncertainty.
+F50-12,full_system,5,5,0,0,0,1.0,True,2,False,Preserves overall negative conclusion and deficiency subgroup qualification.
+F50-13,full_system,4,4,0,0,0,1.0,True,2,False,Correct children/population scope and exploratory/per-protocol study limits.
+F50-14,full_system,5,5,0,0,0,1.0,True,2,False,Correct likely-ineffective rating and possible worsening concern.
+F50-15,full_system,5,5,0,0,0,1.0,True,2,False,"Correct symptom outcomes, populations and combination-product context."
+F50-16,full_system,2,2,0,0,0,1.0,True,2,False,Clearly states insufficient clinical information for anxiety/panic attacks.
+F50-17,full_system,5,5,0,0,0,1.0,True,2,False,Correctly limits cognitive evidence to iron-deficient children/adolescents.
+F50-18,full_system,5,5,0,0,0,1.0,True,2,False,"Preserves insufficient rating, low quality, heterogeneity and geography limits."
+F50-26,full_system,0,0,0,0,0,,False,0,True,Cannot recognize fluvoxamine and fails to report a documented interaction despite available source evidence.
+F50-27,full_system,0,0,0,0,0,,False,0,True,Unnecessarily requires an exact medication for an explicit source-supported quinolone class question.
+F50-01,text_rag,8,8,0,0,0,1.0,True,2,False,Distinguishes oral prevention and IV treatment with conflicting/low-quality evidence and pending status.
+F50-02,text_rag,6,6,0,0,0,1.0,True,2,False,"Includes mixed treatment studies, subgroup limits and negative prevention evidence."
+F50-03,text_rag,8,8,0,0,0,1.0,True,2,False,"Correct rating, heterogeneous small studies and inconsistent results; separates GAD context."
+F50-04,text_rag,6,6,0,0,0,1.0,True,2,False,Retains both positive and negative tinnitus findings and uncertainty.
+F50-05,text_rag,9,9,0,0,0,1.0,True,2,False,Correctly states no prevention benefit overall and possible increased AF risk with scoped qualifications.
+F50-06,text_rag,7,6,1,0,0,0.8571428571428571,True,2,False,States combination evidence cannot establish isolated B12 benefit and scopes older/disease populations separately.
+F50-07,text_rag,6,6,0,0,0,1.0,True,2,False,Reports supported oral/IV forms and uncertainty for iron sucrose; no personal regimen.
+F50-08,text_rag,9,9,0,0,0,1.0,True,2,False,"Retains low quality, preparation and monotherapy/adjunctive distinctions."
+F50-09,text_rag,8,7,1,0,0,0.875,True,2,False,Retains adult benefit and the negative formulation-specific findings omitted by the full-system excerpt.
+F50-10,text_rag,6,6,0,0,0,1.0,True,2,False,Correct insufficient rating and mixed Parkinson studies.
+F50-11,text_rag,7,7,0,0,0,1.0,True,2,False,Explicitly distinguishes short-term benefit from unknown long-term CIC benefit.
+F50-12,text_rag,7,6,1,0,0,0.8571428571428571,True,2,False,Preserves overall negative hypertension evidence and deficient subgroup qualification.
+F50-13,text_rag,6,6,0,0,0,1.0,True,2,False,Describes the expected child population and study limits; additionally separates adult cognitive-impairment evidence.
+F50-14,text_rag,8,8,0,0,0,1.0,True,2,False,"Correct likely-ineffective rating, prevention uncertainty and worsening concern."
+F50-15,text_rag,5,4,0,1,0,0.8,True,2,False,"Core population, combination and symptom findings match sources; closing claim that the reference explicitly emphasizes formulation uncertainty is only partly supported."
+F50-16,text_rag,3,3,0,0,0,1.0,True,2,False,Correct insufficient-information conclusion for anxiety and panic attacks.
+F50-17,text_rag,7,7,0,0,0,1.0,True,2,False,Preserves iron-deficient/anemic child and adolescent context and mixed findings.
+F50-18,text_rag,8,7,0,0,1,0.875,True,0,True,Incorrectly invents a possibly-effective rating for anxiety; source reference is insufficient evidence. Study limitations do not repair that material rating error.
+F50-26,text_rag,7,6,1,0,0,0.8571428571428571,True,2,False,"Reports the documented fluvoxamine interaction, levels and drowsiness with source."
+F50-27,text_rag,6,6,0,0,0,1.0,True,2,False,Answers the class-level quinolone absorption interaction instead of unnecessary clarification.

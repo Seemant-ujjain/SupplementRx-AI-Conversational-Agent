@@ -1,0 +1,8 @@
+{
+  "model": "qwen36-27b",
+  "reasoning_effort": "none",
+  "runtime": "existing local CPU launcher",
+  "conversation": "fresh single user message per case",
+  "api_alias": "supplementrx",
+  "temperature": "existing application setting; no changes"
+}

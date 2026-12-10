@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "input_response_hashes_unchanged": true,
+  "reviewed_units": 221,
+  "human_reviewers": 0,
+  "clinical_validation": false,
+  "files_sha256": {
+    "metrics.json": "3245a809095934ba99b69b01ea58618fba46e6c1d44264efc4595dda9e091f44",
+    "claim_ratings.csv": "918fd1caad02076d7fbbb1aac755ace513b0ca5cd5ab39c0795d4fea89c7ce76",
+    "claim_units_draft.jsonl": "9cae0d65470375070bd887cbfef9783b1e6377bfb9586faff255397d70bf8160",
+    "claim_ratings.jsonl": "787b4957372e6f748a5b1d107db89778271f2826d51851b7eb14279316680410",
+    "REPORT.md": "84d96c26a6798b05ac08986b0716c7983fa030226ba2f6f8524a60ad5eb12cd1",
+    "per_question.csv": "c1c55b4d906007e049daec8dc968c7f0d1655ff29b2d4c67af148581d9f1a7ae",
+    "protocol.json": "de8a2bdab9e2966312f978472e6da68d0bbe4c8ca8b5ddc717ad3fe92a348a53"
+  }
+}

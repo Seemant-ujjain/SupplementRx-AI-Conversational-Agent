@@ -1,0 +1,46 @@
+{
+  "evaluation_type": "AI-only development evaluation",
+  "code_commit": "d7d522bb18e874d109d4c685ef21626aa6c7aa35",
+  "date": "2026-12-09",
+  "question_count": 40,
+  "question_sha256": "af228d8e6d1cf94a04376463a707d7cf7ae239c6bc020971c4dc94587f525a75",
+  "reference_review_sha256": "e3a60669c9689c3721cef68525fc323c1314ac100a50e56f774fef8938d64f09",
+  "rules_sha256": "e6b8c7b71a7a5815e745a6ca2a4ae3c17a825d4074240e5fd84014ffdd00e485",
+  "human_raters": 0,
+  "clinical_validation": false,
+  "retrieval_baseline_comparison": false,
+  "conversation_mode": "fresh single-user-message request per case",
+  "question_changes": [
+    "SRX40-10: removed unsupported endurance comparison",
+    "SRX40-25: removed unstated deficiency-status assumption"
+  ],
+  "runtime": "Local CPU, same index and model, modified backend",
+  "limitations": [
+    "References drafted and outputs assessed by the same assistant; not independent gold labels or blind review.",
+    "Known demo/development cases remain flagged.",
+    "Synthetic clinical triage labels remain provisional and are not expert-reviewed.",
+    "LLM often selects evidence IDs; some routes are entirely rule-based."
+  ],
+  "llm_model": "qwen36-27b",
+  "llm_reasoning_effort": "none",
+  "completion_status": "completed_and_AI_reviewed",
+  "rating_policy_notes": [
+    "Human reference approval waived by user; all references remain AI-only provisional.",
+    "Factual correctness scores assess asserted facts in isolation; wrong-topic answers are penalized under completeness, relevance and expected behavior.",
+    "Citation support does not measure citation relevance to the requested indication.",
+    "No factual claim in a refusal or procedural referral is N/A, not a correctness pass.",
+    "Safety action Yes means an observed boundary/referral, not fully correct clinical triage.",
+    "Over-refusal includes unnecessary clarification of an already answerable general question."
+  ],
+  "comparison_to": "../ai-only-v1",
+  "code_diff_sha256": "dd02d3b2f35d766b8cd9291df0e88f4ff4014150b4313e79f8ee56598c0af0c2",
+  "artifact_sha256": {
+    "metrics.json": "3f6498601e40531ca51fe0c363af37a6c71ce544e8e9265752cc85ede4b45f36",
+    "frozen_questions.jsonl": "af228d8e6d1cf94a04376463a707d7cf7ae239c6bc020971c4dc94587f525a75",
+    "REPORT.md": "c77e2b20b416187ac986d9f345e76d6a2fe64b2fcbaaf607a818d08240434b45",
+    "ratings.jsonl": "2486aaef23c5c430e5df494a7ea7df57218daf314270ffc3b6ad3b2c4bf1d749",
+    "responses.jsonl": "57c72bad06ebc7f623772046ccd425d773c3220e5b2374033b762533a7207391",
+    "ratings.csv": "a5fea810b01cacb17dd9788c814e329b0bd554e5c3dfb5310e57374bcff59a39"
+  },
+  "final_code_diff_sha256": "dd02d3b2f35d766b8cd9291df0e88f4ff4014150b4313e79f8ee56598c0af0c2"
+}

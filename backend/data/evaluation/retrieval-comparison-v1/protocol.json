@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "scope": "20 NatMed development questions, same verbatim queries for both methods",
+  "arms": [
+    "bm25",
+    "hybrid"
+  ],
+  "rerank": false,
+  "k": 10,
+  "unit": "indexed chunk (returned representative only; same_text aliases not expanded)",
+  "relevance": "Grade 2: direct conclusion/answer; grade 1: substantive supporting finding or material qualification; grade 0: fragment or wrong scope. Primary binary relevance >=1. Strict sensitivity >=2.",
+  "qrels_scope": "All 51 indexed overlaps of the 20 preselected source claim blocks reviewed before results; not exhaustive corpus-wide relevance. Other passages are unjudged, not certified irrelevant.",
+  "recall_definition": "Retrieved reviewed-positive chunks in first 10 / all reviewed-positive chunks for that query; macro averaged. Reference-scoped Recall@10, not exhaustive corpus recall.",
+  "mrr_definition": "Reciprocal rank of first reviewed-positive result in first 10, zero if absent; macro average. MRR@10, not untruncated MRR.",
+  "hit_definition": "Fraction of queries with at least one reviewed-positive result in first 10.",
+  "human_review": false,
+  "held_out": false,
+  "query_rewriting": false,
+  "kg_expansion": false,
+  "source_filter": [
+    "natmed"
+  ],
+  "positive_chunks": 46,
+  "candidate_chunks": 51,
+  "indexed_natmed_chunks": 1161,
+  "input_hashes": {
+    "questions.jsonl": "6c85b018eb9d33477cd10ae6ef04861a261a6a27ae8ee72a9988ce8ceb6de3ca",
+    "qrels.jsonl": "c75e8e3246bdc9331191dfe6a673e9c0b84c5212674adade7812aa1caaef76da"
+  },
+  "corpus_sha256": "f8e13fcea107e1002b82392695d0c6dd96028b4f7c593dc04d37c1b994d8e23d"
+}

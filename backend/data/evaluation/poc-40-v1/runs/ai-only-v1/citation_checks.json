@@ -1,0 +1,155 @@
+{
+  "graph_citations": [
+    {
+      "node_id": "claim:00ac8809516bd00d9ea8f75f1960855d01b1f03cdebc799f506923ca8df233e9",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:10bf09ac7af6ae74eaae1b13dbbed061a52f2e1bddcfce14077917457c796b5e",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:32c506ee25c47be3b19f604ecd4623f7443a60a74930d3c90acba2bae1c44eb0",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:37a14e2ac03104501a2e6523fde42feedeead75ba6a5af480741ee4eb590d69a",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:40d6ad4e90bc44bc39bb8366a5694fd3825a78a511c820f3f34eeab570040fbf",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:525e1acf44acc21b4bcc57de50863fd87e5333c3d7508f57ba5d4c7e00da287d",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:53f70bbcd0e5ecc683a97643606ca8d14a5fcd00eb8b2cea3ce72e69d1c91230",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:6059b494c9514c12ac10e20088f31d79074f94521fec6bf98a6a7ece88457551",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:6a3646296303db20a9c4b08f65d8f87eb834d0b3f7ff8019e17f815683258e33",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 5,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:7e557030659df62b595f5bb62c44626b1774685353e20389b5fcfc9de67b5ddf",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 5,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:8e4503a5f389b68042ec6dcbe89c6f56c2f1990cb475e8ec63c560c8cb511cdc",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:966d325dfbeb0dc45279364cf15028cdf882f98a20adc85e7f3055b8112de0c4",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:ce4d615fb72b8c71dc3148a30bc8d0d520cb6ce5c7fbaf66143df6ec2699c19d",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:cf2d2a8b80ed93d9c9015df4eadecba51c0f5e32c8953c67b0996bb621ee4d5a",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:d952e0a67ebbf43317a1176836b741e8d002d10976609528e8f42aa9a6a7c796",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 5,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:df351870384cb4730332ff3ac1a5cfc18abbc0d879bb90f27290d8c3d4faf753",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "claim:f89d81dbf3dadffa3b8ae79468b406e5f8b3e1329436028345fca88d0e171c23",
+      "resolved": true,
+      "excerpt_matches_raw": true,
+      "field_anchors_checked": 2,
+      "field_anchors_match_raw": true
+    },
+    {
+      "node_id": "serving:22d104de3d3739038baa9e95db05874dedbccd768a6d728ff38346833cf46e66",
+      "resolved": true,
+      "serving_attributes": {
+        "inSFB": true,
+        "maxDailyServings": 2,
+        "maxQuantity": 1,
+        "minDailyServings": 1,
+        "minQuantity": 1,
+        "order": 1,
+        "unit": "Tablet(s)"
+      }
+    },
+    {
+      "node_id": "serving:e1f9e3e089a30d1d7c9c4ae9b3cebd3c7047ffb45ca6bb48fca94bf58b3a6a0e",
+      "resolved": true,
+      "serving_attributes": {
+        "inSFB": true,
+        "maxDailyServings": 2,
+        "maxQuantity": 3,
+        "minDailyServings": 2,
+        "minQuantity": 3,
+        "order": 1,
+        "unit": "Caplet(s)"
+      }
+    }
+  ],
+  "external_citation": {
+    "url": "https://www.poison.org/articles/iron-poisoning",
+    "checked_on": "2026-12-09",
+    "supports_iron_poisoning_statement": true
+  },
+  "scope": "Citation resolution and source fidelity; does not establish relevance to the question or clinical correctness."
+}

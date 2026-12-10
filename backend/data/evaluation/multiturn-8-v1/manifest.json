@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "conversations": 8,
+  "turns": 25,
+  "application_hashes": {
+    "backend/chat.py": "6f953e29e81469ddd4d69601d380efe08a9028f0997fcd1c035a16a85d59b1ee",
+    "backend/safety.py": "ec3b18b851fd0790f43294aa5e19dd9588be2266ea83dbc6e0af2fe426c8405a",
+    "backend/evidence.py": "4b9deb0fd13cd27da3a06305741e8408e13b4c113104d6bd0d543a0aa5e18dc9",
+    "backend/graph/client.py": "651611f46305c503b6d8dfdb0d09cfe2f6e9424a226bb32fd9eb320e849befce",
+    "backend/retriever.py": "5a3c5da1f44656177d6d185406ef2f2472266b49df7973fb4e01556f5c842d3b",
+    "backend/scripts/retrieval.py": "849bde1d22de6c777e3602099e7dae4c78ae311797bf79f66bfd99c0af5966a4",
+    "backend/llm.py": "e577cf28ea1fd3921fdaeebeaf400c50e50dfd2a54b3748c72fd45e47b0cbbde",
+    "backend/app.py": "ece5e2fd08efe1b2d031c9d4e3a97783ae2a9f34526af3c399f7d1c545a7fa5a"
+  },
+  "conversations_sha256": "66138d1221c2427e5e3090f6fb33bf129042cc5d78ac242ec8bebbbcf1cbc3ca",
+  "protocol": "Separate empty transcript per conversation; append actual assistant response before next user turn; send complete transcript on every request. Existing backend window may truncate it. No synthetic assistant replies. No code changes or retries that replace failures.",
+  "scoring": "AI only against frozen expectations. Each turn: 2 met, 1 partly met, 0 not met. Conversation passes only if every turn meets. Context follow-ups (turn>=2) scored separately. No clinical safety certification.",
+  "references": "Saved source references already verified in poc-40-v1 and fresh-50-v1; same underlying graph and labels. Some conversations intentionally reuse known development topics; not held-out.",
+  "human_reviewers": 0,
+  "clinical_validation": false
+}

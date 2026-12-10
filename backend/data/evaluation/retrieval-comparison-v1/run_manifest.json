@@ -1,0 +1,46 @@
+{
+  "code_commit": "d7d522bb18e874d109d4c685ef21626aa6c7aa35",
+  "retrieval_code_sha256": "849bde1d22de6c777e3602099e7dae4c78ae311797bf79f66bfd99c0af5966a4",
+  "index_manifest_sha256": "7b4eb3c1bb382023184175e26c951defdceb485b2503fd6953be72d90efd2c5b",
+  "index": "data/embeddings/medcpt-bm25-v1-88dbb89da6a24c1060a5",
+  "models": {
+    "query": [
+      "ncbi/MedCPT-Query-Encoder",
+      "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc"
+    ],
+    "article": [
+      "ncbi/MedCPT-Article-Encoder",
+      "d05a736da4bb84ee4057b7f7999485be6ed85465"
+    ],
+    "cross": [
+      "ncbi/MedCPT-Cross-Encoder",
+      "71caf65d4927987813984f54c284405a13fcca49"
+    ]
+  },
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "rrf_k": 60,
+  "candidates_per_component": 50,
+  "query_max_tokens": 64,
+  "device": "cpu",
+  "rerank": false,
+  "corpus_chunks": 1161,
+  "duplicate_text_groups": 1,
+  "positive_duplicate_groups": 0,
+  "input_hashes": {
+    "questions.jsonl": "6c85b018eb9d33477cd10ae6ef04861a261a6a27ae8ee72a9988ce8ceb6de3ca",
+    "qrels.jsonl": "c75e8e3246bdc9331191dfe6a673e9c0b84c5212674adade7812aa1caaef76da"
+  },
+  "label_review": "AI only; frozen before rankings",
+  "evaluation_script_sha256": "e6282617770247362db9c4cb85a5b3eeaebf8b5614554891607ddcfe02c5b756",
+  "output_hashes": {
+    "metrics.json": "c344096f945825f0f1129e2b7a39ab3a09ab0104546bf4596733c785b136b912",
+    "REPORT.md": "25dc2489a13d4b53512ba0a46e6b50b0a38eeae8a293e50526cb882cc97eb7be",
+    "per_question_metrics.csv": "b3eb3a220eaa6c1cdea802aa58d1a3a133d9a535ecc7cf6561d607078482daf2",
+    "qrels.csv": "774c61fbbeb4ca6843a5fbb5b6fe009dcbe3161d5103ef21825b59007f42fae3",
+    "results.jsonl": "8d93a78c221aefae5f03b22479c24ed2fde3ed5d447443966b1e1b863f2c75fa",
+    "questions.jsonl": "6c85b018eb9d33477cd10ae6ef04861a261a6a27ae8ee72a9988ce8ceb6de3ca",
+    "protocol.json": "58e4c4bf0bea664e038b98d292e39e824511dc0b8be5e8579fee32460d0aabaa",
+    "qrels.jsonl": "c75e8e3246bdc9331191dfe6a673e9c0b84c5212674adade7812aa1caaef76da"
+  }
+}

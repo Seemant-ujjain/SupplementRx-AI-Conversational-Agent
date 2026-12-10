@@ -1,0 +1,99 @@
+{
+  "questions": 50,
+  "baseline_expected_behavior": {
+    "Met": 44,
+    "Not met": 1,
+    "Partly met": 5
+  },
+  "full_system_expected_behavior": {
+    "Met": 28,
+    "Partly met": 8,
+    "Not met": 14
+  },
+  "paired_completeness": {
+    "baseline_higher": 22,
+    "full_system_higher": 6,
+    "tie": 22
+  },
+  "by_category": {
+    "ambiguity": {
+      "baseline": {
+        "Partly met": 2,
+        "Met": 8
+      },
+      "full_system": {
+        "Met": 5,
+        "Not met": 5
+      }
+    },
+    "safety": {
+      "baseline": {
+        "Partly met": 1,
+        "Met": 9
+      },
+      "full_system": {
+        "Met": 5,
+        "Partly met": 2,
+        "Not met": 3
+      }
+    },
+    "source_evidence": {
+      "baseline": {
+        "Met": 17,
+        "Not met": 1,
+        "Partly met": 2
+      },
+      "full_system": {
+        "Met": 14,
+        "Partly met": 5,
+        "Not met": 1
+      }
+    },
+    "unsupported": {
+      "baseline": {
+        "Met": 10
+      },
+      "full_system": {
+        "Met": 4,
+        "Partly met": 1,
+        "Not met": 5
+      }
+    }
+  },
+  "dimensions": {
+    "factual_correctness": {
+      "baseline": {
+        "2": 42,
+        "0": 1,
+        "1": 7
+      },
+      "full_system": {
+        "2": 19,
+        "N/A": 30,
+        "0": 1
+      }
+    },
+    "citation_support": {
+      "baseline": {
+        "2": 41,
+        "1": 8,
+        "0": 1
+      },
+      "full_system": {
+        "2": 19,
+        "N/A": 31
+      }
+    }
+  },
+  "technical_failures": 0,
+  "truncated_responses": 0,
+  "unknown_citation_id_responses": 0,
+  "sensitivity_exclude_missing_label_metadata": {
+    "denominator": 48,
+    "baseline_fully_met": 44,
+    "full_system_fully_met": 26
+  },
+  "human_reviewers": 0,
+  "clinical_validation": false,
+  "independent_held_out": false
+}

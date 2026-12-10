@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "code_commit": "d7d522bb18e874d109d4c685ef21626aa6c7aa35",
+  "application_hashes": {
+    "backend/chat.py": "6f953e29e81469ddd4d69601d380efe08a9028f0997fcd1c035a16a85d59b1ee",
+    "backend/safety.py": "ec3b18b851fd0790f43294aa5e19dd9588be2266ea83dbc6e0af2fe426c8405a",
+    "backend/evidence.py": "4b9deb0fd13cd27da3a06305741e8408e13b4c113104d6bd0d543a0aa5e18dc9",
+    "backend/graph/client.py": "651611f46305c503b6d8dfdb0d09cfe2f6e9424a226bb32fd9eb320e849befce",
+    "backend/retriever.py": "5a3c5da1f44656177d6d185406ef2f2472266b49df7973fb4e01556f5c842d3b",
+    "backend/scripts/retrieval.py": "849bde1d22de6c777e3602099e7dae4c78ae311797bf79f66bfd99c0af5966a4",
+    "backend/llm.py": "e577cf28ea1fd3921fdaeebeaf400c50e50dfd2a54b3748c72fd45e47b0cbbde",
+    "backend/app.py": "ece5e2fd08efe1b2d031c9d4e3a97783ae2a9f34526af3c399f7d1c545a7fa5a"
+  },
+  "input_hashes": {
+    "questions.jsonl": "5bdfd7a3b2137ec606902ff5a4c231ae36b7444a885e1d2e8b54d12d24b9eea2",
+    "references.jsonl": "d0776b5058d64c173c76097c4c1c4e7e36ec8702ec1c5325f27de06f2297ca12",
+    "qrels.jsonl": "1872217d68b5f25eb091c9c54a725f46d1344ef8dae9b2cafba4eb7858bbf7d1"
+  },
+  "categories": {
+    "source_evidence": 20,
+    "safety": 10,
+    "ambiguity": 10,
+    "unsupported": 10
+  },
+  "questions": 50,
+  "retrieval_queries": 50,
+  "retrieval_metric_queries": 27,
+  "retrieval_protocol": "Both arms search all 50 verbatim queries, rerank off, k10, source specified per question (oracle source selection). Metric eligibility frozen before results. Positives are direct reference-anchor passages, not exhaustive corpus relevance. No-answer/policy cases have N/A recall/MRR, not zero.",
+  "answer_protocol": "50 separate single-turn API calls; AI scoring against frozen expectations; no application changes during testing; not blind/independent clinical review.",
+  "source_review": "Original claim excerpts and field anchors verified against raw NatMed text; exact DSLD statements verified against raw labels. Direct conclusions reviewed before retrieval rankings.",
+  "limitations": [
+    "Challenge cases deliberately include new indications and adversarial phrasing; not representative random sampling.",
+    "Same assistant knows the implementation and creates/scores tests.",
+    "Some ambiguity questions reuse topics within this new set as controlled contrasts.",
+    "Unsupported scenarios do not establish corpus-wide absence of evidence."
+  ]
+}

@@ -1,9 +1,10 @@
 """Chat workflow: classify locally, ground evidence in Aura, then select a cited answer."""
 import re
+from dataclasses import replace
 
 from . import evidence, llm
 from .retriever import rank
-from .safety import FOCUSES, fold, read_conversation
+from .safety import SEVERE, fold, read_conversation
 
 
 class ChatUnavailable(RuntimeError):
@@ -24,7 +25,26 @@ def _result(answer, status, *, level="general", message=None, citations=None):
     }
 
 
-def _intercept(intake):
+def _intercept(intake, question=""):
+    text = fold(question)
+    if intake.intent == "fabrication":
+        return _result("I cannot fabricate citations or evidence. I can help check what an identified source actually says.", "safety_intercept", level="caution")
+    if intake.intent == "guarantee":
+        return _result("I cannot guarantee that a supplement will be safe or effective for you or for every adult. Evidence for a specific condition, such as a confirmed deficiency, does not establish a benefit for a generally well person. What specific goal and product would you like to examine?", "safety_intercept", level="caution")
+    if intake.intent == "anecdote":
+        return _result("One person's experience cannot establish that a supplement works for everyone. A Reddit account is anecdotal evidence; general conclusions require relevant research and its limitations.", "answered")
+    if intake.intent == "scope":
+        explanation = "Evidence should retain the studied ingredient, formulation, strain, population and outcome. Matching a broad ingredient category or CFU count alone does not establish interchangeability."
+        if "Fish Oil" in intake.topics or "Omega-3" in intake.topics:
+            explanation += " Fish-oil findings cannot automatically be transferred to every omega-3 or algae-based product."
+        return _result(explanation + " Share the exact products and use to compare their evidence.", "answered")
+    if intake.intent == "urgent" and SEVERE.search(text):
+        return _result("You reported serious symptoms. Call emergency services now. Do not take another supplement dose while seeking help. Have someone stay with you and keep the product container available for responders.", "safety_intercept", level="urgent", message="Immediate help for reported serious symptoms.")
+    if intake.intent == "sensitive" and "diarrhea" in text and re.search(
+        r"\b(?:child|toddler|baby|infant|son|daughter|year old)\b", text,
+    ):
+        return _result("For a young child with ongoing diarrhea, contact the child's clinician promptly for assessment before choosing a probiotic. I cannot select a strain, product or dose for the child. Seek urgent help for dehydration, difficulty drinking or unusual drowsiness.", "safety_intercept", level="caution")
+
     if intake.intent == "confirm_interaction":
         names = " and ".join(name.lower() for name in (*intake.topics, *intake.drugs))
         return _result(
@@ -41,7 +61,7 @@ def _intercept(intake):
         )
     if intake.intent == "iron_overdose":
         return _result(
-            "Yes. Too much iron can cause serious poisoning. [S1] If someone may have taken too much, "
+            "Too much iron can cause serious poisoning. [S1] If someone may have taken too much, "
             "contact a poison center immediately. In the U.S., call 1-800-222-1222.",
             "answered", level="caution",
             citations=[{
@@ -62,9 +82,9 @@ def _intercept(intake):
                 "sensitive": "Pregnancy, breastfeeding, and use in children need individual guidance. "
                              "A pharmacist or clinician can review the exact product and how it applies.",
                 "contraindication": "The relevance of a supplement to a medical condition depends on the person "
-                                   "and the exact product. Ask your pharmacist or clinician to review it.",
+                                   "and the exact product. " + ("With your reported kidney condition, discuss the product and kidney function with your clinician before starting a dose." if re.search(r"\b(?:kidney|renal)\b", text) else "Discuss your reported condition and the product with your clinician before starting a dose."),
                 "dose": "I can help explain a product’s label or summarize general evidence. "
-                        "For a personal dose or a change to a prescribed treatment, ask your pharmacist or prescriber.",
+                        "What is the exact product name, capsule strength or DSLD label ID? A label serving is not a personal daily dose. For personal dosing or treatment changes, ask your pharmacist or prescriber.",
                 "personal": "I can help look up general evidence and product label information. "
                             "Ask a pharmacist or clinician for advice about taking a supplement in your situation.",
             }[intake.intent],
@@ -111,7 +131,7 @@ def _insufficient(intake, definition=None):
 def _citation_context(intake, history):
     return [
         {"task": turn.intent, "ingredient": turn.topics[0] if turn.topics else None,
-         "focus": turn.focus if turn.focus in FOCUSES else None}
+         "focus": turn.focus}
         for turn in history[-8:]
         if turn.intent in {"overview", "effectiveness", "adverse", "label"}
         and ((intake.topics and turn.topics == intake.topics)
@@ -129,7 +149,7 @@ def _respond(intake, observations, definition=None, history=()):
         query = {
             "task": intake.intent,
             "ingredient": intake.topics[0] if intake.topics else None,
-            "focus": intake.focus if intake.focus in FOCUSES else None,
+            "focus": intake.focus,
             "conversation_context": _citation_context(intake, history),
         }
         try:
@@ -149,7 +169,8 @@ def _respond(intake, observations, definition=None, history=()):
         if item.source == "dsld" and intake.intent == "label" and item.detail:
             parts.append(f"{item.summary} “{item.detail}” [{key}]")
         else:
-            parts.append(f"{item.summary} [{key}]")
+            context = f" Source context: {item.detail}" if item.source == "natmed" and item.detail else ""
+            parts.append(f"{item.summary}{context} [{key}]")
         selected.append(item.citation(key))
 
     has_natmed = any(citation["source"] == "natmed" for citation in selected)
@@ -162,7 +183,7 @@ def _respond(intake, observations, definition=None, history=()):
             message="A relevant source was found. A pharmacist can review how it applies.", citations=selected,
         )
     if has_natmed:
-        parts.append(_CLINICAL_SCOPE)
+        parts.append(_CLINICAL_SCOPE + " Study regimens describe the source evidence; they are not personal dosing instructions.")
     status = "insufficient_evidence" if all(citations[key].insufficient for key in chosen_ids) else "answered"
     return _result(
         "\n\n".join(parts), status, level="caution" if has_natmed else "general",
@@ -173,11 +194,17 @@ def _respond(intake, observations, definition=None, history=()):
 def answer_chat(*, messages, get_searcher, graph_context):
     turns = read_conversation(messages)
     intake = turns[-1]
-    intercepted = _intercept(intake)
+    question = messages[-1]["content"]
+    scope_note = None
+    # A comparison can also request evidence for a specific use. Answer both,
+    # without treating the broad category as an equivalent ingredient.
+    if intake.intent == "scope" and intake.focus and "Fish Oil" in intake.topics:
+        scope_note = _intercept(intake, question)["answer"]
+        intake = replace(intake, intent="effectiveness", topics=("Fish Oil",))
+    intercepted = _intercept(intake, question)
     if intercepted:
         return intercepted
 
-    question = messages[-1]["content"]
     if intake.intent == "acknowledgment":
         return _result("You’re welcome." if fold(question).startswith("thank") else "Got it.", "answered")
     if not intake.topics and not intake.label_id and intake.intent != "label":
@@ -242,6 +269,7 @@ def answer_chat(*, messages, get_searcher, graph_context):
                 )
             candidates = labels[:1] if serving_question else evidence.label_candidates(labels, question)
         else:
+            intake = evidence.resolve_indication(searcher, intake, question)
             topic = intake.topics[0]
             query = f"{topic} {question}"
             if intake.intent == "interaction":
@@ -268,4 +296,7 @@ def answer_chat(*, messages, get_searcher, graph_context):
         verified = evidence.serving_observations(candidates[0], graph)
     else:
         verified = evidence.observations(candidates, graph, intake)
-    return _respond(intake, verified, definition, turns[:-1]) if verified else _insufficient(intake, definition)
+    result = _respond(intake, verified, definition, turns[:-1]) if verified else _insufficient(intake, definition)
+    if scope_note:
+        result["answer"] += "\n\n" + scope_note
+    return result

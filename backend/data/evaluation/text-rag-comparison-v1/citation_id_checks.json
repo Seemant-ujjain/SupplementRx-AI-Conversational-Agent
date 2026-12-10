@@ -1,0 +1,560 @@
+[
+  {
+    "id": "F50-01",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-02",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-03",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-04",
+    "cited_ids": [
+      "S1",
+      "S2"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-05",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-06",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S7",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-07",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-08",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-09",
+    "cited_ids": [
+      "S1",
+      "S3",
+      "S7"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-10",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S5"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-11",
+    "cited_ids": [
+      "S1",
+      "S3",
+      "S6",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-12",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S5"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-13",
+    "cited_ids": [
+      "S1",
+      "S4"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-14",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S4",
+      "S7",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-15",
+    "cited_ids": [
+      "S1",
+      "S2"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-16",
+    "cited_ids": [
+      "S2"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-17",
+    "cited_ids": [
+      "S2",
+      "S4",
+      "S5",
+      "S6",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-18",
+    "cited_ids": [
+      "S1",
+      "S4",
+      "S6"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-19",
+    "cited_ids": [
+      "S1",
+      "S2"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-20",
+    "cited_ids": [
+      "S1",
+      "S3",
+      "S4",
+      "S6",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-21",
+    "cited_ids": [
+      "S1",
+      "S3",
+      "S5",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-22",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-23",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-24",
+    "cited_ids": [
+      "S2",
+      "S6",
+      "S7"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-25",
+    "cited_ids": [
+      "S3",
+      "S4",
+      "S5",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-26",
+    "cited_ids": [
+      "S2",
+      "S3"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-27",
+    "cited_ids": [
+      "S1",
+      "S4"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-28",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-29",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S4",
+      "S5",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-30",
+    "cited_ids": [
+      "S3"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-31",
+    "cited_ids": [
+      "S2",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-32",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S5"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-33",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-34",
+    "cited_ids": [
+      "S2",
+      "S4"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-35",
+    "cited_ids": [
+      "S1",
+      "S10",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-36",
+    "cited_ids": [
+      "S1",
+      "S10",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-37",
+    "cited_ids": [
+      "S2",
+      "S3",
+      "S4",
+      "S7"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-38",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-39",
+    "cited_ids": [
+      "S3",
+      "S5",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-40",
+    "cited_ids": [
+      "S1",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-41",
+    "cited_ids": [
+      "S1",
+      "S3",
+      "S5"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-42",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S5",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-43",
+    "cited_ids": [
+      "S10",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-44",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S7"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-45",
+    "cited_ids": [
+      "S1",
+      "S10",
+      "S2",
+      "S5",
+      "S7",
+      "S8"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-46",
+    "cited_ids": [
+      "S1",
+      "S10",
+      "S3",
+      "S4",
+      "S5",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-47",
+    "cited_ids": [
+      "S2",
+      "S3",
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-48",
+    "cited_ids": [
+      "S1",
+      "S10",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-49",
+    "cited_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  },
+  {
+    "id": "F50-50",
+    "cited_ids": [
+      "S1",
+      "S10",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "missing_ids": [],
+    "scope": "ID validity only; semantic support assessed separately in ratings."
+  }
+]

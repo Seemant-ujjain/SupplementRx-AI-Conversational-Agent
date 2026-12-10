@@ -1,0 +1,52 @@
+question_id,chunk_id,grade,relevant,reason,reviewer,clinical_approval,chunk_text_sha256
+SRX40-01,natmed:649e1db8b72c315fd46a0008:s5:w3960#p0,2,True,Complete negative cramp finding and evidence context.,AI_assistant,False,60daf1624b9dd534e6d2ee8690d74f01072b509a298b374476d96d8a2db219f5
+SRX40-02,natmed:8dd04c27d96778422b37b7f1:s6:w180#p0,2,True,States effectiveness for deficiency.,AI_assistant,False,421635246516154bb483cebfa9812256ef93db932e479102e6dcdbdee87650c1
+SRX40-02,natmed:8dd04c27d96778422b37b7f1:s6:w360#p0,2,True,Repeats effectiveness for deficiency with context.,AI_assistant,False,7eae8a0bd162ad2cd2e67d1663f69242484ab9c21ecc5ceba60ad12b2cbb4679
+SRX40-03,natmed:0d296c0daa1cccb456da568c:s6:w360#p0,2,True,Sleep benefit and specific preparations.,AI_assistant,False,794db242fb115b1b84fe38fdcb4f492307b8ebda2a319219431c736489f15358
+SRX40-03,natmed:0d296c0daa1cccb456da568c:s6:w540#p0,1,True,Heterogeneity and study/population limits.,AI_assistant,False,bfef6b89758a8eea0371bcec6ca378c37ab9ba37c7ce6559e09020b68fc5f3ed
+SRX40-03,natmed:0d296c0daa1cccb456da568c:s6:w720#p0,1,True,Combination-product and small-trial limitations.,AI_assistant,False,bc7a381c8a196a10a5d2bf167923ccd802f7cad788479d6e2eb11aa56a8ebe25
+SRX40-04,natmed:3684a1a282d205d7021e1e8c:s6:w2520#p0,2,True,Jet-lag benefits and uncertain sleep outcomes.,AI_assistant,False,8371b051a3faba811a4afdd08aaa48f7bfb9e23a226da0bd58b3e1aac241e87c
+SRX40-04,natmed:3684a1a282d205d7021e1e8c:s6:w2700#p0,1,True,Travel direction and preparation limitations.,AI_assistant,False,94738722e647dd649d522b4e0313420e70751578b828f7001b00dd1f3a73872e
+SRX40-05,natmed:9846bbe87087e6c66c605ff5:s6:w0#p0,2,True,Prescription-product triglyceride evidence; conflicting dose is not a target fact.,AI_assistant,False,4bf24177dc16a5e85c7529a4eaa596f7678cd6d40422446cdb86cff6d13d5d03
+SRX40-05,natmed:9846bbe87087e6c66c605ff5:s6:w180#p0,1,True,Adult severe-hypertriglyceridemia and prescription scope.,AI_assistant,False,39cadc5d4eb516dcdb6c2b1b113a0e8c886155a768754ec42e14e4442f1ae741
+SRX40-05,natmed:9846bbe87087e6c66c605ff5:s6:w360#p0,1,True,Nonprescription variability and adolescent evidence limits.,AI_assistant,False,718d4e66e5e724a054d5145e1d19d1246624276ba997c72f185a49b5c897c2c3
+SRX40-06,natmed:0e9f2262886c394a16e6a7b6:s5:w0#p0,2,True,Routes and effectiveness for confirmed deficiency.,AI_assistant,False,91c78ed552441ad224e1b2745d1d0cced2b2cdc3246d825f0fbb51ae498c7db6
+SRX40-06,natmed:0e9f2262886c394a16e6a7b6:s5:w180#p0,1,True,Route/population and post-surgical limitations.,AI_assistant,False,8b9c5793a8764fb0c4361a0ef6515379e657981673c5b12fbd03975c947ae423
+SRX40-06,natmed:0e9f2262886c394a16e6a7b6:s5:w360#p0,1,True,Post-surgical and dietary-population evidence context.,AI_assistant,False,fb35f49c8f9ff067f593bd185a22e0738d0c4e70a21212f7e84fe9c699f04826
+SRX40-07,natmed:fce9d033ff2ec6933e4775ba:s5:w1080#p0,0,False,Postoperative mixed populations do not establish the requested iron-deficiency-anemia rating.,AI_assistant,False,158c4d4f855887c8b8549bc85ec91b79a67e50c818ffbb24fb080e6551f12606
+SRX40-07,natmed:fce9d033ff2ec6933e4775ba:s5:w180#p0,2,True,Direct effectiveness conclusion for iron-deficiency anemia.,AI_assistant,False,d1bab9872ea22b5123eff568c56bc96a8a81a72add8821306ed0f1cd8e939c87
+SRX40-07,natmed:fce9d033ff2ec6933e4775ba:s5:w360#p0,1,True,Clinical anemia outcomes and regimen comparisons.,AI_assistant,False,8419f55a9c59b21853183c2c2b4e244036a08f0b65c8a2b535f684dc9f7214c5
+SRX40-07,natmed:fce9d033ff2ec6933e4775ba:s5:w540#p0,1,True,Anemia outcomes and heterogeneous regimen evidence.,AI_assistant,False,c6f65b479ad3122e05cd88ad1e4f836dcaaf35c30fe85877f07ee71f67adfdec
+SRX40-07,natmed:fce9d033ff2ec6933e4775ba:s5:w720#p0,1,True,Clinical outcomes in iron-deficiency anemia.,AI_assistant,False,2d35af98885f63c47f5d0aceed5cae7f939d10959ea77c93f4d95b3850290c55
+SRX40-07,natmed:fce9d033ff2ec6933e4775ba:s5:w900#p0,0,False,"Mostly treatment guidance, non-anemic deficiency and postoperative populations; no direct rating support.",AI_assistant,False,879199e7d386168354aeecb42caff7b67c1bbe95fc3730e5bf8cdfda655fe058
+SRX40-08,natmed:15e8a621cab69a1f3066f3e8:s6:w1800#p0,2,True,OA conclusion and uncertain NSAID comparison.,AI_assistant,False,4a6aeedb3b4df18c93e45fca5925abeff49c65b7c507ef9039228575d43b50dc
+SRX40-08,natmed:15e8a621cab69a1f3066f3e8:s6:w1980#p0,1,True,"Knee outcomes, heterogeneity and specific products.",AI_assistant,False,76a39a56e5bd62e243a60bd2530f8ef0ffdee02704d29d51717ef1c5516144e8
+SRX40-08,natmed:15e8a621cab69a1f3066f3e8:s6:w2160#p0,1,True,Mixed effects and preparation/comparator limits.,AI_assistant,False,13c63c63446eb9d0c4694c17f2c5c15df7ff78d822f3bbcbce6b5984024e0a1f
+SRX40-08,natmed:15e8a621cab69a1f3066f3e8:s6:w2340#p0,1,True,Topical and combination-product scope.,AI_assistant,False,7b09fbae29306c7f67e56313f5cd717b65ff08d3f5a1c7b2ec30620dfa63d92f
+SRX40-08,natmed:15e8a621cab69a1f3066f3e8:s6:w2520#p0,0,False,Trailing ingredient/product list without an interpretable outcome; inadequate standalone evidence.,AI_assistant,False,2ced9f0fb582d92147ab65f629d6934b860ba280845a14e5f6743bf55c0d8c14
+SRX40-09,natmed:6d4216fa13c50b0c8a12b73b:s6:w6840#p0,2,True,Complete statement of uncertain benefit despite short boundary overlap.,AI_assistant,False,cac98a97cd58a5e2a28e9d09cba71be2255e8ef348200ac9c58cb99a75388e09
+SRX40-09,natmed:6d4216fa13c50b0c8a12b73b:s6:w7020#p0,2,True,Mixed milk/strain studies and uncertain benefit.,AI_assistant,False,43c4526441f7dbba207b2375e694ffd07e926ef182955a200822a28e5a7ee2a6
+SRX40-09,natmed:6d4216fa13c50b0c8a12b73b:s6:w7200#p0,0,False,Truncated study tail lacks the strain/preparation needed to interpret the result.,AI_assistant,False,440ddb5735007c11e18fd1cb347c999c7d202b719751e73d01d9ffd5ce5487df
+SRX40-10,natmed:1dcdcb859542de37540c85e3:s6:w1260#p0,2,True,Direct oral strength conclusion.,AI_assistant,False,20894c2144ee1a7bbfd67ef4e64bb168c60fb10d610fb4be12520710466ea12e
+SRX40-10,natmed:1dcdcb859542de37540c85e3:s6:w1440#p0,1,True,Strength outcomes and study context.,AI_assistant,False,df6d1fa2e44c8e0ccd30644c196ee0d1ec8201e69c49c8bd84c1af73f732dcdd
+SRX40-10,natmed:1dcdcb859542de37540c85e3:s6:w1620#p0,1,True,Training/population limitations.,AI_assistant,False,286f915ec2d8663e66ec2a2bde008207a112b7eefda338a8b03b88b4bd191859
+SRX40-10,natmed:1dcdcb859542de37540c85e3:s6:w1800#p0,1,True,Oral strength methodological uncertainty before topical section.,AI_assistant,False,0ed09dadac609ebfa95541d16fba2dd097be91768c9026bf5ed1234d1131a2d2
+SRX40-10,natmed:1dcdcb859542de37540c85e3:s6:w1980#p0,0,False,Topical cream study tail does not answer revised oral-creatine question.,AI_assistant,False,33549207074e468221e478f388d9c39960dfb8c68fc10b91a00bbe4228c35200
+SRX40-13,natmed:15e8a621cab69a1f3066f3e8:s9:w2160#p0,2,True,Named pair and bleeding warning.,AI_assistant,False,06dba0140b56b1b61bbab49cc0b35d07ab396fc8ea0e69f3c450362e0ad6e04b
+SRX40-13,natmed:15e8a621cab69a1f3066f3e8:s9:w2340#p0,2,True,Named pair bleeding concern with case/in-vitro context.,AI_assistant,False,7cb8daf3e93f8a772ab3cc6d6bcc3687de56072443ecc3230ae683b823282712
+SRX40-14,natmed:3684a1a282d205d7021e1e8c:s9:w1440#p0,2,True,"Named pair, theoretical bleeding and mixed prothrombin reports.",AI_assistant,False,440205e9081dd7720d423bbc7367edf6ada05e1e577dcf387d5238eeea8425a4
+SRX40-15,natmed:fce9d033ff2ec6933e4775ba:s8:w540#p0,2,True,Named pair and reduced levothyroxine absorption.,AI_assistant,False,6e429082b3ea57654fd97e3ac5074e6cb8a4514fb2374a15c9a37ae898f36bbb
+SRX40-16,natmed:0d296c0daa1cccb456da568c:s9:w360#p0,2,True,Class-level thyroid-hormone interaction and preliminary evidence.,AI_assistant,False,a2089a0062ca1185ac91e05a8cc81a6b547d1050998944bbab1d45443d2f7931
+SRX40-25,natmed:0e9f2262886c394a16e6a7b6:s5:w4680#p0,2,True,Fatigue study and its dropout/outcome-measure limitations.,AI_assistant,False,896fb9fa600445a47f0374c31c5599a9e603539d7c80c8d6a5d3b4a03e21b63f
+SRX40-26,natmed:8dd04c27d96778422b37b7f1:s6:w12240#p0,2,True,Overall uncertainty and heterogeneous effects.,AI_assistant,False,b1bbbafaa75299a0904d5f24e1dc9a42684d4f3c20fd8ba4ccb1132e16ec34ba
+SRX40-26,natmed:8dd04c27d96778422b37b7f1:s6:w12420#p0,1,True,Baseline status and dosing-schedule qualifiers.,AI_assistant,False,fdab277eee85571cc47bdffd8d2f2b67ffdde4f36437a2ebd8f3b2a40e4bf495
+SRX40-26,natmed:8dd04c27d96778422b37b7f1:s6:w12600#p0,1,True,Negative and increased-fall-risk findings.,AI_assistant,False,32d94aa8de913515a2fa04b3b104ca0c0429532224ba0663365ea260baf9469a
+SRX40-26,natmed:8dd04c27d96778422b37b7f1:s6:w12780#p0,1,True,Conflicting pooled results and population limitations.,AI_assistant,False,39bf938eb505e05144a8225aedb5f17015b8704629917e8b73520a9a1390a329
+SRX40-26,natmed:8dd04c27d96778422b37b7f1:s6:w12960#p0,1,True,Outcome-reporting and study-size limitations.,AI_assistant,False,18d5883ebf5a20f6d1c078805ec8ca6dcd3c474bd3c4b61c7cd780fca0ab7301
+SRX40-27,natmed:0d296c0daa1cccb456da568c:s6:w3060#p0,2,True,Hypothyroidism uncertainty and subclinical/overt scope.,AI_assistant,False,f5dcadc51ba69552465a9fe9c92dc2843d5343f0ac65bf04aae264e5be1ebb6f
+SRX40-28,natmed:1dcdcb859542de37540c85e3:s6:w3600#p0,2,True,Cognitive uncertainty and mixed outcome findings.,AI_assistant,False,156dd053a8940bbc2f955a285160614f4543194712b0c03f71ae69b5c23c77a9
+SRX40-28,natmed:1dcdcb859542de37540c85e3:s6:w3780#p0,1,True,Explicit inconsistency conclusion; useful qualifier although opening is truncated.,AI_assistant,False,b22d741188b69c768169777d0c6876525350fe36b5b9f63a1ff1cac018dc006e
+SRX40-29,natmed:6d4216fa13c50b0c8a12b73b:s6:w540#p0,2,True,Adjunct/combination conclusion and formulation uncertainty.,AI_assistant,False,c733ac602722afe5e50b68f41a666e4ca8239b36e1bfef58d03b71d726a85191
+SRX40-29,natmed:6d4216fa13c50b0c8a12b73b:s6:w720#p0,1,True,Standard therapy and probiotic-combination scope.,AI_assistant,False,6ff77680e11197ba14b359c6be16ed756d7864ea95fee970f630bc734e38cfea
+SRX40-29,natmed:6d4216fa13c50b0c8a12b73b:s6:w900#p0,1,True,Negative combination studies and no-standard-therapy boundary.,AI_assistant,False,764d6271f5f524b61044897a190f970d175f69f32b705ba9f122fb77666d6206
+SRX40-30,natmed:649e1db8b72c315fd46a0008:s5:w2520#p0,2,True,Bone-density and bone-loss findings in postmenopausal patients.,AI_assistant,False,517ea3d03e3357ab17491aa5f02daae10a3c0bae8056832a68522507ec5da765

@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "explicit_transfer_approval": true,
+  "answers": 50,
+  "application_and_inputs_unchanged": true,
+  "retrieved_text_matches_frozen_corpus": true,
+  "human_reviewers": 0,
+  "clinical_validation": false,
+  "artifact_sha256": {
+    "metrics.json": "cef7c7280c16c8331f540f6339dea95208b61ce2fa1a4769f519d0803304c51f",
+    "REPORT.md": "61d6434d5a1771ad4df42e87f753b4d90cd09a01785d4d2778ed2f9843dc5d32",
+    "config.json": "36b0b8b1d22f5899b48936062653dccae8aff80311e3718f2b3ed7029a97948d",
+    "SCORING_NOTES.md": "0baf9c0a4e07b7e5132ee1cbf404c252d23ccbc17de71df31280e306d1eb701d",
+    "citation_id_checks.json": "1af60ba4e2c1d815671ea9c734a1050a0122e3e7e5e0a7519ec554c30bf2ee2c",
+    "responses.jsonl": "740abc2d4146222fdcecfd075da00ebcdf8fbe763782f2e063acd2032d4848d6",
+    "baseline_ratings.jsonl": "f6fb0dd78153815d8ea219270aee06e53eadd9433c9a86cffa9c67dc1b8a2d21",
+    "baseline_ratings.csv": "ad46ca147cdf98750740a910763ad2a3cd964449a89d40c9a9404b1fff55256e",
+    "PROTOCOL.md": "5ade0926d5f31acd9c3ea80452e9de7518d62b1ed05ae66c21181bba8bd6fbc8"
+  }
+}

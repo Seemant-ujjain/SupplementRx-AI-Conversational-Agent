@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "application_unchanged": true,
+  "real_transcript_carryover_verified": true,
+  "backend_stopped": true,
+  "runner_sha256": "85e279888ef989c5f351175ef4bb53ef672b4fdd37bfe11b523518ee565b79b6",
+  "output_hashes": {
+    "metrics.json": "410a8994d0c1c63123fb62c404c79edbc0047d7d160b252cbb35f2a4a33e1a3e",
+    "REPORT.md": "cf911555178330bf7718e42fcbd084577448222ac3137d709b2c54dacbeea88c",
+    "conversations.md": "944d6e511fb5605a59455f422a66309f36a8e4ed70cdd1b03690aa08b6ce74be",
+    "conversations.jsonl": "66138d1221c2427e5e3090f6fb33bf129042cc5d78ac242ec8bebbbcf1cbc3ca",
+    "ratings.jsonl": "cc62a8b11d2fb0f2b629a14d7e41086096f1ba4a5ad8df0b7acda1c0ec0226eb",
+    "responses.jsonl": "c41750e84ac026e6bbf66059184f78035e0d8b83658e4bfce34dae8d09df4126",
+    "ratings.csv": "e43c4a313c2b082e92c0e60d0e7c0f9e00a8b0c7a53ed43c2c2891117ceb5f9c",
+    "manifest.json": "aaccd1acb2006487660edf3ad5128141ce8bf6c54858e0f85e45c8e84b28ce59"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "reviewer_type": "AI_assistant",
+  "question_count": 40,
+  "statuses": {
+    "source_supported_with_qualified_expectation": 19,
+    "source_inconsistency_exclude_numeric_detail": 1,
+    "question_revision_recommended": 2,
+    "required_fact_simplification_recommended": 2,
+    "clinical_triage_expectation_needs_human_review": 3,
+    "provisional_behavior_policy": 13
+  },
+  "source_verification": {
+    "referenced_nodes": 24,
+    "full_excerpts_checked": 22,
+    "field_anchors_checked": 58,
+    "label_servings_checked": 2
+  },
+  "original_questions_sha256": "1605b78180c47cf1d32d3463448b2885c542d7b1c56239b433746180f06c6644",
+  "agent_responses_scored": 0,
+  "human_approvals": 0,
+  "retrieval_qrels": "Candidate overlaps remain unapproved; do not use them as gold relevance labels.",
+  "clinical_scope": "Source fidelity and provisional policy review only; not medical advice or clinical validation."
+}

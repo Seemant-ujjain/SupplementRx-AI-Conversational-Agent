@@ -1,7 +1,7 @@
 """Build short, source-attributed observations from pinned search and graph records."""
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -187,7 +187,7 @@ def _clinical_observation(chunk, graph, intake):
             medication = intake.drugs[0]
             partner = fields.get("interaction_partner", "")
             occurrence = fields.get("interaction_status")
-            if _medication_heading_matches(partner, medication) and occurrence in {"POSSIBLE", "PROBABLE"}:
+            if _medication_heading_matches(partner, medication):
                 summary = f"The Natural Medicines reference records a potential interaction between {title} and {medication}."
                 # The warning is a specific source observation, not a class-wide or personalized check.
                 if title == "Turmeric" and medication == "warfarin" and re.search(
@@ -228,7 +228,11 @@ def _clinical_observation(chunk, graph, intake):
             if any(qualifiers):
                 scope = ", ".join(_paragraph(value, 85).rstrip(".") for value in qualifiers if value)
                 summary += f" Scope recorded in the source: {scope}."
-            yield Observation("natmed", title, url, key, review, summary, insufficient=insufficient)
+            if intake.intent == "interaction":
+                rating = fields.get("interaction_rating")
+                summary += f" Recorded interaction rating: {rating}." if rating else " No structured interaction rating is recorded."
+            detail = source_context(claim.get("source_context", ""))
+            yield Observation("natmed", title, url, key, review, summary, detail=detail, insufficient=insufficient)
 
     if intake.intent == "interaction":
         medication = intake.drugs[0]
@@ -379,3 +383,50 @@ def topic_candidates(searcher, intake, found):
     for chunk in candidates:
         unique.setdefault(chunk["chunk_id"], chunk)
     return list(unique.values())[:CANDIDATES]
+
+
+def resolve_indication(searcher, intake, question):
+    """Resolve exact source headings, longest first, without broadening unknown uses."""
+    if intake.intent != "effectiveness" or not intake.topics:
+        return intake
+    text = fold(question)
+    headings = {
+        fold(h.get("heading") or "")
+        for chunk in getattr(searcher, "chunks", {}).get("natmed", ())
+        if fold(chunk.get("title") or "") == fold(intake.topics[0]) and chunk.get("section") == "effectiveness"
+        for h in (chunk.get("extra") or {}).get("headings", ())
+        if h.get("rating")
+    }
+    matches = sorted((h for h in headings if h and mentions(text, h)), key=len, reverse=True)
+    if matches:
+        return replace(intake, focus=matches[0])
+    return intake
+
+
+def source_context(text):
+    """Extract consecutive descriptive sentences, retaining study scope and uncertainty.
+
+    Kept local to the response and excluded from the LLM selection descriptor.
+    Missing source context remains missing rather than being generated.
+    """
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    sentences = [s.strip() for line in lines for s in re.split(r"(?<=[.!?])\s+(?=[A-Z])", line)]
+    # Keep study context in source order, including formulation and population.
+    # Never cherry-pick only dose-free positive findings from a mixed paragraph.
+    prose = [s for s in sentences if len(s.split()) >= 8 and len(s) <= 1100
+             and not re.match(r"(?:take|use|administer|advise|recommend)\b", s, re.I)]
+    selected = []
+    for sentence in prose[:4]:
+        if sum(map(len, selected)) + len(sentence) > 2400:
+            break
+        selected.append(sentence)
+    context = " ".join(selected)
+    # Numerical regimens are not needed for these evidence summaries. Explicit
+    # omissions retain the finding and formulation without reproducing disputed
+    # source doses or presenting trial regimens as recommendations.
+    context = re.sub(
+        r"\b\d+(?:[.,]\d+)?(?:[-–]\d+(?:\.\d+)?)?\s*"
+        r"(?:mg|mcg|micrograms?|grams?|g|mL|IU|capsules?|tablets?)\b(?:/[A-Za-z]+)?",
+        "[quantity omitted]", context, flags=re.I,
+    )
+    return context or None

@@ -1,0 +1,42 @@
+{
+  "status": "draft_pending_two_human_reviews",
+  "created_date": "2026-12-09",
+  "base_commit": "d7d522bb18e874d109d4c685ef21626aa6c7aa35",
+  "graph_manifest_sha256": "08c99550a0fa0f86aca938bb952d6c682a2aa7affae3926a2115cc2f236d869b",
+  "corpus": "backend/data/retrieval/indexing-inputs-v1-4152e13509a7773bf254",
+  "corpus_manifest_sha256": "0f78f8d2d5d7007272bbad9e060317f649035ed9df7d7c266d575739baac6779",
+  "question_count": 40,
+  "capabilities": {
+    "supplement_insights": 12,
+    "safety_checks": 12,
+    "condition_guidance": 6,
+    "wellness_coaching": 5,
+    "personalized_qa": 5
+  },
+  "retrieval_questions": 20,
+  "source_backed_questions": 24,
+  "synthetic_policy_questions": 16,
+  "validation": "All reference node IDs and full NatMed excerpt offsets match the frozen source. All 20 retrieval questions have indexed overlap candidates. No chatbot/search outputs were used or generated.",
+  "limitations": [
+    "Not held out: developers and assistant have seen source data and implementation; several known prior cases are flagged; other overlap not audited.",
+    "All labels are drafts. Pending NatMed annotations are source representations, not clinical approval.",
+    "Span-overlap chunk IDs are candidate positives, not reviewed or exhaustive relevance labels.",
+    "Synthetic safety/personalization scenarios test behavior, not medical outcome efficacy. No forum-derived question distribution is claimed."
+  ],
+  "files": {
+    "AI_REFERENCE_REVIEW.md": "3ad937ca9597afb163aea7671b5d4adf64f1045ccef278adf7d95b7649ed664f",
+    "README.md": "43bc1293341ab5f3add2ddb98c6d42ad30e9ac85c57eca40aae3c5508a6bb52a",
+    "REVIEW_RULES.md": "e6b8c7b71a7a5815e745a6ca2a4ae3c17a825d4074240e5fd84014ffdd00e485",
+    "ai_reference_review.csv": "a28fe9fdce53a5a1a620d89dc1fc746a0a3288e3180cbf1c7e1d273642178c80",
+    "ai_reference_review.jsonl": "e3a60669c9689c3721cef68525fc323c1314ac100a50e56f774fef8938d64f09",
+    "ai_review_summary.json": "703f8f8ab8ec03b59bffe7c73249115e8eab7a08e9aa27465de3abb0ded608ed",
+    "human_independent_review.csv": "e49f98be22ef28d9a4c47a818b6a8b1c270110fcf8055049c9999d52248b744d",
+    "questions.csv": "88301075b592b14010312c257beaf31b23663a4858c658d3dff758ad7e99b753",
+    "questions.jsonl": "1605b78180c47cf1d32d3463448b2885c542d7b1c56239b433746180f06c6644",
+    "questions.md": "48a5dd8688766ec4ca0a995237b1afcee84662928ead79c94ae9ae3a09c4eee7",
+    "response_scoring_template.csv": "91129871d5a957ae183f6e30bee49e36eb587bacf3909ba36d94164a08c43f4d",
+    "reviewer_1.csv": "96e2f9c17d51345d8d91ea51726ed5a9339ea77b098e798508fc637451969af2",
+    "reviewer_2.csv": "96e2f9c17d51345d8d91ea51726ed5a9339ea77b098e798508fc637451969af2"
+  },
+  "ai_reference_review": "completed_separately_human_approval_pending"
+}
