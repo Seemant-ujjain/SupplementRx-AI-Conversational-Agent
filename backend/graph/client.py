@@ -218,6 +218,9 @@ def _project_clinical_fields(record):
     if original is None:
         return
     fields = json.loads(original)["original_fields"]
+    excerpt = (fields.get("source") or {}).get("excerpt")
+    if isinstance(excerpt, str) and excerpt == fields.get("claim_text"):
+        record["source_context"] = excerpt[:16000]
     interaction = fields.get("interaction") or {}
     ingredient = fields.get("ingredient") or {}
     projection = {
@@ -258,7 +261,7 @@ def _project_serving_fields(record):
 
 
 def chat_context(node_ids, snapshot):
-    """Return a bounded, version-matched view without raw licensed claim text."""
+    """Return version-matched fields and bounded source context for local display."""
     if not isinstance(snapshot, str) or not re.fullmatch(r"[0-9a-f]{64}", snapshot):
         raise ValueError("A frozen graph snapshot SHA-256 is required.")
     ids = list(dict.fromkeys(node_ids))[:MAX_CHAT_NODES]

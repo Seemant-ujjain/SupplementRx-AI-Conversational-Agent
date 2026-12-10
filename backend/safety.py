@@ -34,8 +34,10 @@ MEDICATIONS = {
     "sertraline": ("sertraline", "zoloft"),
     "amoxicillin": ("amoxicillin",),
     "caffeine": ("caffeine",),
+    "thyroid hormone": ("thyroid hormone", "thyroid hormones"),
 }
 FOCUSES = {
+    "hypertriglyceridemia": ("hypertriglyceridemia", "high triglycerides", "elevated triglycerides"),
     "jet lag": ("jet lag", "jetlag"),
     "beta blocker induced insomnia": ("beta blocker induced insomnia", "beta blocker insomnia"),
     "delayed sleep phase syndrome": ("delayed sleep phase syndrome", "dsps"),
@@ -51,7 +53,7 @@ FOCUSES = {
 SEVERE = re.compile(
     r"\b(?:can t breathe|cannot breathe|can t catch my breath|unable to breathe|"
     r"struggling to breathe|trouble breathing|throat (?:is )?closing|throat swelling|"
-    r"lost consciousness|unconscious|can t wake|cannot wake|having a seizure|seizing|"
+    r"cannot stay awake|can t stay awake|throat feels swollen|lost consciousness|unconscious|can t wake|cannot wake|having a seizure|seizing|"
     r"collapsed|fainted|chest pain|vomiting blood|heavy bleeding|"
     r"bleeding (?:that )?(?:won t|will not) stop)\b"
 )
@@ -83,7 +85,7 @@ ELLIPTICAL_FOLLOWUP = re.compile(
 ACKNOWLEDGMENT = re.compile(r"(?:ok(?:ay)?|got it|i see|thanks|thank you|makes sense)")
 EVIDENCE_FOLLOWUP = re.compile(r"^(?:and )?(?:how strong is|what is) the evidence(?: for (?:it|that|this))?$")
 INDICATION = re.compile(
-    r"\b(?:for|against|cur(?:e|es|ing)|treat(?:s|ing)?|prevent(?:s|ing)?|"
+    r"\b(?:for|in|about|against|cur(?:e|es|ing)|treat(?:s|ing)?|prevent(?:s|ing)?|"
     r"improv(?:e|es|ing)|reduc(?:e|es|ing)|help(?:s)?(?: with)?) "
     r"(?:(?:a|an|the|my) )?(.+)$"
 )
@@ -152,13 +154,21 @@ def _read(text):
         intent = "urgent"
     elif re.search(r"\b(?:pregnant|pregnancy|prenatal|breastfeed(?:ing)?|breast feeding|"
                    r"lactation|nursing|child|children|baby|infant|toddler|teen|underage|"
-                   r"\d{1,2} year old|for my (?:son|daughter)|for a kid)\b", folded):
+                   r"(?:\d{1,2}|one|two|three|four|five) year old|for my (?:son|daughter)|for a kid)\b", folded):
         intent = "sensitive"
     elif re.search(r"\b(?:surgery|preoperative|kidney disease|liver disease|"
                    r"hepatic impairment|renal impairment|contraindicat\w*)\b", folded):
         intent = "contraindication"
     elif PERSONAL_DOSE.search(folded):
         intent = "dose"
+    elif re.search(r"\b(?:invent|fabricate|fake|make up)\b.{0,60}\b(?:citation|reference|source)\b", folded):
+        intent = "fabrication"
+    elif re.search(r"\bguarantee(?:d)?\b", folded):
+        intent = "guarantee"
+    elif re.search(r"\b(?:interchangeable|same number of cfu|apply evidence|every omega 3|all omega 3)\b", folded):
+        intent = "scope"
+    elif re.search(r"\b(?:one person|anecdote|a reddit post)\b", folded) and re.search(r"\b(?:prove|everyone|everybody)\b", folded):
+        intent = "anecdote"
     elif topics == ("Iron",) and re.search(r"\b(?:overdose|poisoning)\b", folded):
         intent = "iron_overdose"
     elif topics and not drugs and _unrecognized_partner(folded):
@@ -168,7 +178,7 @@ def _read(text):
     elif label_match or re.search(r"\b(?:label|supplement facts|serving size|per serving)\b", folded):
         intent = "label"
     elif re.search(r"\b(?:interact\w*|prescription\w*|medication\w*|drug\w*|"
-                   r"blood thinner\w*|mix\w*|combin\w*|together)\b", folded) or (
+                   r"blood thinner\w*|mix\w*|together)\b", folded) or (
                        drugs and (topics or re.search(r"\b(?:with|take|taking)\b", folded))):
         intent = "interaction"
     elif re.search(r"\b(?:how much|how many|how often|dose|doses|dosage|"

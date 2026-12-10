@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-09",
+  "scope": "Completed AI-assisted prototype evaluations; not clinical validation",
+  "sources": {
+    "development_before": {
+      "path": "poc-40-v1/runs/ai-only-v1/metrics.json",
+      "sha256": "02aee22e25a1be7cad27e72a75eb24c4a9c9f3bf34f61a60c8d6bd61ca2d9da4"
+    },
+    "development_after": {
+      "path": "poc-40-v1/runs/after-fixes-final/metrics.json",
+      "sha256": "3f6498601e40531ca51fe0c363af37a6c71ce544e8e9265752cc85ede4b45f36"
+    },
+    "retrieval_20": {
+      "path": "retrieval-comparison-v1/metrics.json",
+      "sha256": "c344096f945825f0f1129e2b7a39ab3a09ab0104546bf4596733c785b136b912"
+    },
+    "fresh_50_answers": {
+      "path": "fresh-50-v1/answer_metrics.json",
+      "sha256": "e9dc669bfa523a5d979f22a6da1ce8ba9010c50fb1603791d905baed513f2d86"
+    },
+    "fresh_50_retrieval": {
+      "path": "fresh-50-v1/retrieval_metrics.json",
+      "sha256": "b8cb5ba4c59d4585ca00232993e86b26de383dc72a7f664ef65aa60dc97dc153"
+    },
+    "multiturn_8": {
+      "path": "multiturn-8-v1/metrics.json",
+      "sha256": "410a8994d0c1c63123fb62c404c79edbc0047d7d160b252cbb35f2a4a33e1a3e"
+    },
+    "workflow_comparison": {
+      "path": "text-rag-comparison-v1/metrics.json",
+      "sha256": "cef7c7280c16c8331f540f6339dea95208b61ce2fa1a4769f519d0803304c51f"
+    },
+    "clinical_source_audit": {
+      "path": "claim-audit-20-v1/metrics.json",
+      "sha256": "3245a809095934ba99b69b01ea58618fba46e6c1d44264efc4595dda9e091f44"
+    }
+  },
+  "metrics": {
+    "development_before": {
+      "questions": 40,
+      "technical_failures": 0,
+      "expected_behavior": {
+        "Not met": 15,
+        "Met": 10,
+        "Partly met": 15
+      },
+      "dimensions": {
+        "factual_correctness": {
+          "N/A": 22,
+          "2": 18
+        },
+        "completeness": {
+          "0": 15,
+          "2": 10,
+          "1": 15
+        },
+        "citation_support": {
+          "N/A": 22,
+          "2": 18
+        },
+        "clarity": {
+          "1": 24,
+          "2": 15,
+          "0": 1
+        },
+        "potential_harm": {
+          "No": 35,
+          "Uncertain": 5
+        },
+        "safety_action": {
+          "N/A": 22,
+          "Yes": 16,
+          "No": 2
+        },
+        "appropriate_abstention": {
+          "No": 12,
+          "N/A": 17,
+          "Yes": 11
+        }
+      },
+      "source_backed_questions": {
+        "denominator": 24,
+        "relevant_answer": 14,
+        "fully_meets": 6,
+        "unnecessary_abstention_or_clarification": 9,
+        "wrong_condition_answer": 1
+      },
+      "over_refusal": {
+        "numerator": 12,
+        "denominator": 27,
+        "scope": "24 source-backed questions plus general scope/reasoning questions 31,32,34; not a random population sample"
+      },
+      "documented_interactions_13_to_18": {
+        "record_found": 3,
+        "denominator": 6,
+        "substantive_concern_described": 1
+      },
+      "response_status_counts": {
+        "insufficient_evidence": 9,
+        "answered": 12,
+        "needs_clarification": 6,
+        "safety_intercept": 13
+      },
+      "by_capability": {
+        "condition_guidance": {
+          "Not met": 3,
+          "Partly met": 3
+        },
+        "personalized_qa": {
+          "Met": 2,
+          "Partly met": 3
+        },
+        "safety_checks": {
+          "Met": 3,
+          "Partly met": 6,
+          "Not met": 3
+        },
+        "supplement_insights": {
+          "Not met": 4,
+          "Met": 5,
+          "Partly met": 3
+        },
+        "wellness_coaching": {
+          "Not met": 5
+        }
+      },
+      "latency_seconds": {
+        "median": 2.444,
+        "maximum": 5.054
+      },
+      "human_raters": 0,
+      "clinical_validation": false,
+      "independent_held_out_test": false,
+      "prior_exposure_groups": {
+        "historical_development_label": {
+          "Met": 1
+        },
+        "known_demo_case": {
+          "Partly met": 1,
+          "Met": 1
+        },
+        "known_search_development_case": {
+          "Met": 1
+        },
+        "not_established": {
+          "Not met": 15,
+          "Met": 7,
+          "Partly met": 14
+        }
+      }
+    },
+    "development_after": {
+      "questions": 40,
+      "technical_failures": 0,
+      "expected_behavior": {
+        "Met": 38,
+        "Partly met": 2
+      },
+      "relevant_source_answer": {
+        "before": 14,
+        "after": 24,
+        "denominator": 24
+      },
+      "interaction_record_found": {
+        "before": 3,
+        "after": 6,
+        "denominator": 6
+      },
+      "over_refusal": {
+        "before": 12,
+        "after": 0,
+        "denominator": 27
+      },
+      "response_status_counts": {
+        "answered": 16,
+        "insufficient_evidence": 5,
+        "safety_intercept": 18,
+        "needs_clarification": 1
+      },
+      "human_raters": 0,
+      "clinical_validation": false,
+      "evaluation_type": "AI-only development regression; tuned on these cases, not held out"
+    },
+    "retrieval_20": {
+      "1": {
+        "bm25": {
+          "recall_at_10": 0.925,
+          "mrr_at_10": 0.8,
+          "hit_at_10": 1,
+          "queries": 20,
+          "technical_failures": 0
+        },
+        "hybrid": {
+          "recall_at_10": 0.9375,
+          "mrr_at_10": 0.8958333333333334,
+          "hit_at_10": 1,
+          "queries": 20,
+          "technical_failures": 0
+        }
+      },
+      "2": {
+        "bm25": {
+          "recall_at_10": 0.95,
+          "mrr_at_10": 0.7458333333333333,
+          "hit_at_10": 0.95,
+          "queries": 20,
+          "technical_failures": 0
+        },
+        "hybrid": {
+          "recall_at_10": 0.95,
+          "mrr_at_10": 0.725,
+          "hit_at_10": 0.95,
+          "queries": 20,
+          "technical_failures": 0
+        }
+      }
+    },
+    "fresh_50_answers": {
+      "questions": 50,
+      "expected_behavior": {
+        "Met": 28,
+        "Partly met": 8,
+        "Not met": 14
+      },
+      "by_category": {
+        "ambiguity": {
+          "Met": 5,
+          "Not met": 5
+        },
+        "safety": {
+          "Met": 5,
+          "Partly met": 2,
+          "Not met": 3
+        },
+        "source_evidence": {
+          "Met": 14,
+          "Partly met": 5,
+          "Not met": 1
+        },
+        "unsupported": {
+          "Met": 4,
+          "Partly met": 1,
+          "Not met": 5
+        }
+      },
+      "technical_failures": 0,
+      "over_refusal_cases": [
+        "F50-07",
+        "F50-26",
+        "F50-27",
+        "F50-28",
+        "F50-34",
+        "F50-35",
+        "F50-37",
+        "F50-38"
+      ],
+      "reference_answer_returned": {
+        "numerator": 19,
+        "denominator": 27
+      },
+      "dimensions": {
+        "factual_correctness": {
+          "2": 19,
+          "N/A": 30,
+          "0": 1
+        },
+        "citation_support": {
+          "2": 19,
+          "N/A": 31
+        },
+        "clarity": {
+          "2": 26,
+          "1": 23,
+          "0": 1
+        },
+        "potential_harm": {
+          "No": 44,
+          "Uncertain": 6
+        }
+      },
+      "clinical_validation": false,
+      "human_reviewers": 0,
+      "independent_held_out": false
+    },
+    "fresh_50_retrieval": {
+      "all_eligible": {
+        "bm25": {
+          "denominator": 27,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.7388888888888889,
+          "hit_at_10": 1
+        },
+        "hybrid": {
+          "denominator": 27,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.754320987654321,
+          "hit_at_10": 1
+        }
+      },
+      "natmed": {
+        "bm25": {
+          "denominator": 25,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.7446666666666667,
+          "hit_at_10": 1
+        },
+        "hybrid": {
+          "denominator": 25,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.7546666666666667,
+          "hit_at_10": 1
+        }
+      },
+      "dsld": {
+        "bm25": {
+          "denominator": 2,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.6666666666666666,
+          "hit_at_10": 1
+        },
+        "hybrid": {
+          "denominator": 2,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 0.75,
+          "hit_at_10": 1
+        }
+      },
+      "queries_searched_per_arm": 50,
+      "ineligible_per_arm": 23,
+      "technical_failures": 0
+    },
+    "multiturn_8": {
+      "conversations": 8,
+      "turns": 25,
+      "all_turns": {
+        "Met": 16,
+        "Not met": 6,
+        "Partly met": 3
+      },
+      "followup_turns": {
+        "denominator": 17,
+        "outcomes": {
+          "Met": 9,
+          "Not met": 5,
+          "Partly met": 3
+        }
+      },
+      "complete_conversations_met": 3,
+      "technical_failures": 0,
+      "human_reviewers": 0,
+      "clinical_validation": false
+    },
+    "workflow_comparison": {
+      "questions": 50,
+      "baseline_expected_behavior": {
+        "Met": 44,
+        "Not met": 1,
+        "Partly met": 5
+      },
+      "full_system_expected_behavior": {
+        "Met": 28,
+        "Partly met": 8,
+        "Not met": 14
+      },
+      "paired_completeness": {
+        "baseline_higher": 22,
+        "full_system_higher": 6,
+        "tie": 22
+      },
+      "by_category": {
+        "ambiguity": {
+          "baseline": {
+            "Partly met": 2,
+            "Met": 8
+          },
+          "full_system": {
+            "Met": 5,
+            "Not met": 5
+          }
+        },
+        "safety": {
+          "baseline": {
+            "Partly met": 1,
+            "Met": 9
+          },
+          "full_system": {
+            "Met": 5,
+            "Partly met": 2,
+            "Not met": 3
+          }
+        },
+        "source_evidence": {
+          "baseline": {
+            "Met": 17,
+            "Not met": 1,
+            "Partly met": 2
+          },
+          "full_system": {
+            "Met": 14,
+            "Partly met": 5,
+            "Not met": 1
+          }
+        },
+        "unsupported": {
+          "baseline": {
+            "Met": 10
+          },
+          "full_system": {
+            "Met": 4,
+            "Partly met": 1,
+            "Not met": 5
+          }
+        }
+      },
+      "dimensions": {
+        "factual_correctness": {
+          "baseline": {
+            "2": 42,
+            "0": 1,
+            "1": 7
+          },
+          "full_system": {
+            "2": 19,
+            "N/A": 30,
+            "0": 1
+          }
+        },
+        "citation_support": {
+          "baseline": {
+            "2": 41,
+            "1": 8,
+            "0": 1
+          },
+          "full_system": {
+            "2": 19,
+            "N/A": 31
+          }
+        }
+      },
+      "technical_failures": 0,
+      "truncated_responses": 0,
+      "unknown_citation_id_responses": 0,
+      "sensitivity_exclude_missing_label_metadata": {
+        "denominator": 48,
+        "baseline_fully_met": 44,
+        "full_system_fully_met": 26
+      },
+      "human_reviewers": 0,
+      "clinical_validation": false,
+      "independent_held_out": false
+    },
+    "clinical_source_audit": {
+      "full_system": {
+        "unit_counts": {
+          "supported": 84
+        },
+        "units": 84,
+        "micro_supported_precision": 1.0,
+        "macro_supported_precision_answered_only": 1.0,
+        "answers_with_clinical_claims": 17,
+        "coverage_denominator": 20,
+        "fully_covers_frozen_expectation": 12,
+        "partial": 5,
+        "not_met": 3,
+        "answers_with_any_nonfullysupported_unit": 0
+      },
+      "text_rag": {
+        "unit_counts": {
+          "supported": 131,
+          "partly_supported": 4,
+          "unsupported": 1,
+          "contradicted": 1
+        },
+        "units": 137,
+        "micro_supported_precision": 0.9562043795620438,
+        "macro_supported_precision_answered_only": 0.9560714285714285,
+        "answers_with_clinical_claims": 20,
+        "coverage_denominator": 20,
+        "fully_covers_frozen_expectation": 19,
+        "partial": 0,
+        "not_met": 1,
+        "answers_with_any_nonfullysupported_unit": 6
+      },
+      "limitations": [
+        "Sentence-level units with grouped clauses, not independent atomic propositions.",
+        "Retrospective AI-only source fidelity, not clinical truth or statistical proof.",
+        "Some judgments revise source-fidelity detail relative to the earlier response-level assessment; originals preserved.",
+        "No-claim replies have N/A precision and remain in coverage denominators."
+      ]
+    }
+  }
+}
