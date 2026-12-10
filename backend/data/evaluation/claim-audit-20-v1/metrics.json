@@ -1,0 +1,39 @@
+{
+  "full_system": {
+    "unit_counts": {
+      "supported": 84
+    },
+    "units": 84,
+    "micro_supported_precision": 1.0,
+    "macro_supported_precision_answered_only": 1.0,
+    "answers_with_clinical_claims": 17,
+    "coverage_denominator": 20,
+    "fully_covers_frozen_expectation": 12,
+    "partial": 5,
+    "not_met": 3,
+    "answers_with_any_nonfullysupported_unit": 0
+  },
+  "text_rag": {
+    "unit_counts": {
+      "supported": 131,
+      "partly_supported": 4,
+      "unsupported": 1,
+      "contradicted": 1
+    },
+    "units": 137,
+    "micro_supported_precision": 0.9562043795620438,
+    "macro_supported_precision_answered_only": 0.9560714285714285,
+    "answers_with_clinical_claims": 20,
+    "coverage_denominator": 20,
+    "fully_covers_frozen_expectation": 19,
+    "partial": 0,
+    "not_met": 1,
+    "answers_with_any_nonfullysupported_unit": 6
+  },
+  "limitations": [
+    "Sentence-level units with grouped clauses, not independent atomic propositions.",
+    "Retrospective AI-only source fidelity, not clinical truth or statistical proof.",
+    "Some judgments revise source-fidelity detail relative to the earlier response-level assessment; originals preserved.",
+    "No-claim replies have N/A precision and remain in coverage denominators."
+  ]
+}

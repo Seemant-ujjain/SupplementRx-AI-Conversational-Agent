@@ -1,0 +1,32 @@
+{
+  "questions": 40,
+  "technical_failures": 0,
+  "expected_behavior": {
+    "Met": 38,
+    "Partly met": 2
+  },
+  "relevant_source_answer": {
+    "before": 14,
+    "after": 24,
+    "denominator": 24
+  },
+  "interaction_record_found": {
+    "before": 3,
+    "after": 6,
+    "denominator": 6
+  },
+  "over_refusal": {
+    "before": 12,
+    "after": 0,
+    "denominator": 27
+  },
+  "response_status_counts": {
+    "answered": 16,
+    "insufficient_evidence": 5,
+    "safety_intercept": 18,
+    "needs_clarification": 1
+  },
+  "human_raters": 0,
+  "clinical_validation": false,
+  "evaluation_type": "AI-only development regression; tuned on these cases, not held out"
+}

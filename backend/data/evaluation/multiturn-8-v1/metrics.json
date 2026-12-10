@@ -1,0 +1,21 @@
+{
+  "conversations": 8,
+  "turns": 25,
+  "all_turns": {
+    "Met": 16,
+    "Not met": 6,
+    "Partly met": 3
+  },
+  "followup_turns": {
+    "denominator": 17,
+    "outcomes": {
+      "Met": 9,
+      "Not met": 5,
+      "Partly met": 3
+    }
+  },
+  "complete_conversations_met": 3,
+  "technical_failures": 0,
+  "human_reviewers": 0,
+  "clinical_validation": false
+}
